@@ -8,4 +8,4 @@
 
 ## 연구 분야 수정
 
-index.html에서 연구자 이름 아래의 `<ul class="interests">`에 주요 연구 주제 세 가지를 입력합니다. 각 항목은 `<li data-en="Visual navigation">시각 항법</li>`처럼 영문과 국문을 함께 수정합니다.
+index.html에서 연구자 이름 아래의 `<ul class="interests">`에 전문 기술 키워드 세 가지를 입력합니다. 각 항목은 `<li data-en="Visual navigation">시각 항법</li>`처럼 영문과 국문을 함께 수정합니다.
