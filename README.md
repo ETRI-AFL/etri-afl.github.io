@@ -1,8 +1,7 @@
-# etri-afl.github.io
-ETRI Autonomous Flight Laboratory Official Website
+# ETRI 자율비행연구실
 
-## 논문 목록 관리
+[홈페이지](https://etri-afl.github.io/) · [ETRI KSP 연구실 검색](https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=자율비행연구실)
 
-`publications.js`의 researchers 키는 ETRI KSP 연구자 프로필 UUID입니다. 논문의 members에는 이 UUID를 사용하고, authors에는 외부 공저자를 포함한 전체 저자를 원문 순서대로 기록합니다. date는 YYYY/MM 형식입니다. 최신 논문부터 정렬하고 공동 논문은 한 번만 추가합니다.
+연구 성과와 연구진은 index.html에 직접 기록합니다. 2026년 12월 15일 기준 연구실명 검색 결과 전체와 자율수색 드론 기술 소개를 수록했습니다. 검색 결과에 포함된 과거 참여자와 공동 연구자의 실적도 표시합니다. 개인별 입실일은 공개되지 않았습니다.
 
-2026년 12월 15일 기준 [ETRI KSP](https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=자율비행연구실)에서 소속이 Autonomous UAV Research Section인 연구자와 연구실명 검색 논문의 저자 ID를 대조했습니다. 각 논문의 id는 KSP 논문 상세 페이지 번호입니다. 연구자별 입실일은 공개되지 않아 첫 논문의 연월을 입실일로 간주하지 않습니다.
+항목을 추가할 때 해당 분류의 record 링크를 복사하고 상단 분류별 건수를 갱신합니다. 논문의 data-authors는 현재 연구진의 KSP UUID를 공백으로 구분한 목록입니다. 과제의 data-start와 data-end에는 YYYY-MM-DD 형식의 날짜를 기록합니다. directory.js는 한국 시간 기준 진행 상태, 연구자 및 연도 필터, 언어 전환을 처리합니다.

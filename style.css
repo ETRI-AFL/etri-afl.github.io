@@ -36,34 +36,16 @@ h2{font-size:28px}
 @media(max-width:370px){.brand svg{display:none}nav{gap:7px;font-size:12px}}
 #work{padding:44px 0 64px;border-top:1px solid #2a3548}
 #work h2{margin-bottom:24px}
-#work a{display:grid;grid-template-columns:130px 1fr auto;align-items:center;padding:22px 0;border-top:1px solid #29354b}
-#work strong{font-size:20px;color:#f0f5ff}
-#work a:hover strong,#work a:focus strong{color:#63ceff}
-#work p{font-size:15px;margin:5px 0 0}
-#work span:last-child{font-size:24px}
-@media(max-width:600px){
-nav{flex-wrap:wrap;height:auto;padding:12px 0;justify-content:space-between}
-.brand{flex-basis:70%}
-button{order:-1;margin-left:auto}
-.brand{order:-2}
-nav a:not(.brand){width:30%;text-align:center;font-size:14px}
-#work a{grid-template-columns:1fr auto}
-#work span:first-child{grid-column:1/-1;font-size:14px}
-}
-#team,#publications{border-top:1px solid #2a3548;padding:46px 0}
-#team p,#publications p{font-size:15px}
+#team{border-top:1px solid #2a3548;padding:46px 0}
+#team p{font-size:15px}
 #members{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
 #members div,#filters{display:flex;align-items:center;justify-content:space-between;gap:10px}
 #members div{background:#181f30;padding:15px;border-radius:10px}
-#members a:first-child,#papers>div>a:first-child{color:white;font-weight:bold}
-#members a:last-child,#papers>div>a:last-child{font-size:14px}
+#members a:first-child{color:white;font-weight:bold}
+#members a:last-child{font-size:14px}
 #filters{flex-wrap:wrap;margin:24px 0;justify-content:start}
 select,#reset{font:inherit;color:inherit;background:#181f30;border:1px solid #445169;border-radius:7px;padding:8px}
 output{margin-left:auto}
-#papers h3{color:#63ceff;font-size:26px;margin-top:32px}
-#papers>div{padding:22px 0;border-bottom:1px solid #29354b;overflow-wrap:anywhere}
-#papers>div>a:first-child{font-size:19px;line-height:1.45}
-#papers p{margin:4px 0}
 main a:hover{text-decoration:underline}
 @media(max-width:760px){
 nav{flex-wrap:wrap;height:auto;padding:12px 0;justify-content:space-between;gap:10px 0}
@@ -72,3 +54,43 @@ nav button{order:-1}
 nav a:not(.brand){width:auto;font-size:13px}
 }
 @media(max-width:370px){nav a:not(.brand){font-size:12px}}
+[hidden]{display:none!important}
+#work p{font-size:16px;margin:8px 0 14px}
+.jump{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:24px 0}
+.jump a{display:flex;align-items:center;justify-content:space-between;padding:16px;background:#19243a;border:1px solid #304562;border-radius:10px;color:white}
+.jump b{color:#63ceff;font-size:24px}
+.collection{padding-top:30px;scroll-margin-top:12px}
+.collection h3{font-size:26px;margin:0 0 16px}
+.record{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 20px;padding:20px 12px;border-top:1px solid #2a3548;overflow-wrap:anywhere}
+.record strong,.record>span{grid-column:1}
+.record strong{font-size:18px;color:white}
+.record>span{color:#b5c1d4;font-size:15px}
+.record em{grid-area:1/2/3/3;align-self:center;font-size:14px;font-style:normal}
+.record:hover,.jump a:hover{background:#1b2941;text-decoration:none}
+.record:hover strong{color:#63ceff}
+#technology .record{background:#17253a;border-left:3px solid #63ceff}
+#projects .record{display:flex;flex-direction:column;border:1px solid #293b55;border-radius:12px;background:#171f30;padding:20px}
+#projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#projects h3{grid-column:1/-1;margin-bottom:0}
+#projects strong{margin-bottom:auto;padding-bottom:12px}
+#projects em{align-self:start;margin-top:6px}
+[data-end]{display:inline-block;font-size:13px;color:#bec9df;background:#303d56;padding:1px 8px;border-radius:5px}
+[data-end].active{color:#7df1d9;background:#12403e}
+@media(max-width:850px){
+.jump{grid-template-columns:repeat(3,1fr)}
+#projects{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+.brand{flex-basis:72%}
+.jump{grid-template-columns:repeat(2,1fr)}
+.jump a{padding:10px 14px}
+.jump a:last-child{grid-column:1/-1}
+.record{display:flex;flex-direction:column;padding:16px 0}
+.record em{align-self:start}
+#technology .record{padding:14px}
+#filters{gap:6px}
+select,#reset{font-size:14px;padding:7px}
+}
+header{position:sticky;top:0;z-index:2}
+html{scroll-padding-top:82px}
+@media(max-width:760px){html{scroll-padding-top:105px}}

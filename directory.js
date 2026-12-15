@@ -1,70 +1,53 @@
-const authorFilter = document.querySelector('#author')
-const yearFilter = document.querySelector('#year')
-const papers = document.querySelector('#papers')
-const members = document.querySelector('#members')
-const ksp = 'https://ksp.etri.re.kr/ksp/'
-const language = () => document.documentElement.lang
-const local = (ko, en) => language() === 'ko' ? ko : en
+const author = document.querySelector('#author')
+const year = document.querySelector('#year')
+const papers = document.querySelectorAll('#publications .record')
+const toggle = document.querySelector('nav button')
+const labels = document.querySelectorAll('[data-en]')
+for (const label of labels) label.dataset.ko = label.textContent
 
-function element(tag, text, href) {
-  const node = document.createElement(tag)
-  node.textContent = text
-  if (href) node.href = href
-  return node
-}
-
-function renderDirectory() {
-  const author = authorFilter.value
-  const year = yearFilter.value
-  authorFilter.replaceChildren(new Option(local('전체 연구자', 'All researchers'), ''))
-  yearFilter.replaceChildren(new Option(local('전체 연도', 'All years'), ''))
-  members.replaceChildren()
-  const byName = ([,a], [,b]) => a[language()].localeCompare(b[language()], language())
-  for (const [id, person] of Object.entries(researchers).sort(byName)) {
-    const name = person[language()]
-    authorFilter.add(new Option(name, id))
-    const card = document.createElement('div')
-    const link = element('a', name, '#publications')
-    link.onclick = () => {
-      authorFilter.value = id
-      yearFilter.value = ''
-      renderPapers()
-    }
-    card.append(link, element('a', 'KSP ↗', ksp + 'user/' + id))
-    members.append(card)
+function filterPapers() {
+  let count = 0
+  for (const paper of papers) {
+    paper.hidden = (author.value && !paper.dataset.authors.split(' ').includes(author.value)) ||
+      (year.value && year.value !== paper.dataset.year)
+    if (!paper.hidden) count++
   }
-  for (const y of new Set(publications.map(p => p.date.slice(0,4)))) {
-    yearFilter.add(new Option(y,y))
-  }
-  authorFilter.value = author
-  yearFilter.value = year
-  renderPapers()
+  document.querySelector('#count').textContent = count + (document.documentElement.lang === 'ko' ? '편' : ' papers')
+  document.querySelector('#empty').hidden = count !== 0
 }
 
-function renderPapers() {
-  const results = publications.filter(p =>
-    (!authorFilter.value || p.members.includes(authorFilter.value)) &&
-    p.date.startsWith(yearFilter.value))
-  papers.replaceChildren()
-  document.querySelector('#count').textContent = local(results.length + '편', results.length + ' papers')
-  if (!results.length) papers.append(element('p',local('선택한 조건의 논문이 없습니다.', 'No papers match these filters.')))
-  let year
-  for (const p of results) {
-    if (year !== p.date.slice(0,4)) {
-      year = p.date.slice(0,4)
-      papers.append(element('h3',year))
-    }
-    const row = document.createElement('div')
-    const record = ksp + 'article/read?id=' + p.id
-    row.append(element('a',p.title,record),element('p',p.authors),
-      element('p',p.date.replace('/','.') + ' · ' + p.venue),
-      element('a',local('ETRI KSP에서 보기 ↗', 'View on ETRI KSP ↗'),record))
-    papers.append(row)
+function selectResearcher(id = '') {
+  author.value = id
+  year.value = ''
+  filterPapers()
+}
+
+for (const link of document.querySelectorAll('a[href="#publications"]')) {
+  link.addEventListener('click', () => selectResearcher(link.dataset.person))
+}
+document.querySelector('#reset').onclick = () => selectResearcher()
+author.onchange = year.onchange = filterPapers
+document.querySelector('#filters').hidden = false
+
+function updateProjects() {
+  const today = new Date(Date.now() + 9 * 3600000).toISOString().slice(0,10)
+  const english = document.documentElement.lang === 'en'
+  for (const badge of document.querySelectorAll('[data-end]')) {
+    const active = today <= badge.dataset.end && today >= badge.dataset.start
+    badge.classList.toggle('active', active)
+    badge.textContent = active ? (english ? 'Ongoing' : '진행 중') :
+      today < badge.dataset.start ? (english ? 'Upcoming' : '예정') : (english ? 'Completed' : '종료')
   }
 }
-authorFilter.onchange = yearFilter.onchange = renderPapers
-document.querySelector('#reset').onclick = () => {
-  authorFilter.value = yearFilter.value = ''
-  renderPapers()
+
+toggle.onclick = () => {
+  const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko'
+  document.documentElement.lang = lang
+  document.title = 'ETRI-AFL · ' + (lang === 'ko' ? '자율비행연구실' : 'Autonomous Flight Laboratory')
+  toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
+  for (const label of labels) label.textContent = label.dataset[lang]
+  filterPapers()
+  updateProjects()
 }
-renderDirectory()
+filterPapers()
+updateProjects()
