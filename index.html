@@ -5,7 +5,22 @@
 <meta name="description" content="한국전자통신연구원 자율비행연구실의 드론 자율비행, 다중 드론 협력 및 실종자 수색 연구를 소개합니다.">
 <link rel="icon" href="flight.svg">
 <title>ETRI-AFL · 자율비행연구실</title>
-<link rel="stylesheet" href="style.css?v=3">
+<script>
+  // Apply the stored preference before rendering the first frame.
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
+  let themeMode = 'auto'
+  try {
+    const saved = localStorage.getItem('afl-theme')
+    if (saved === 'dark' || saved === 'light') themeMode = saved
+  } catch {}
+  function applyTheme() {
+    document.documentElement.dataset.theme = themeMode === 'auto'
+      ? (systemTheme.matches ? 'dark' : 'light') : themeMode
+  }
+  applyTheme()
+  systemTheme.addEventListener('change', applyTheme)
+</script>
+<link rel="stylesheet" href="style.css?v=4">
 <header><nav>
 <a class="brand" href="#about"><svg width="32" viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M0 27 18 2l18 25-18-12Z M10 28l8-9 8 9-8-3Z"/></svg> ETRI-AFL</a>
 <a href="#about" data-en="About">연구실 소개</a>
@@ -14,7 +29,14 @@
 <a href="#projects" data-en="Projects">과제</a>
 <a href="#publications" data-en="Papers">논문</a>
 <a href="#team" data-en="Team">구성원</a>
+<div class="settings">
+<select id="theme" aria-label="화면 테마 / Theme">
+<option value="auto" data-en="◐ System">◐ 자동</option>
+<option value="light" data-en="☀ Light">☀ 화이트</option>
+<option value="dark" data-en="☾ Dark">☾ 다크</option>
+</select>
 <button type="button">EN</button>
+</div>
 </nav></header>
 <main id="about">
 <section class="intro">
@@ -439,5 +461,5 @@
 </section>
 </main>
 <footer>ETRI · Autonomous Flight Laboratory</footer>
-<script src="directory.js?v=3"></script>
+<script src="directory.js?v=4"></script>
 </html>
