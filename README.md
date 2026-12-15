@@ -8,4 +8,4 @@
 
 ## 연구 분야 수정
 
-index.html에서 연구자 이름 옆의 `<p class="interests" data-en=""></p>`를 찾습니다. 예를 들어 `<p class="interests" data-en="Visual navigation">시각 항법</p>`처럼 두 언어를 입력합니다. 비어 있는 항목은 표시되지 않습니다.
+index.html에서 연구자 이름 아래의 `<ul class="interests">`에 주요 연구 주제 세 가지를 입력합니다. 각 항목은 `<li data-en="Visual navigation">시각 항법</li>`처럼 영문과 국문을 함께 수정합니다.
