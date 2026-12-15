@@ -20,14 +20,16 @@
   applyTheme()
   systemTheme.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 <header><nav>
 <a class="brand" href="#about"><svg width="32" viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M0 27 18 2l18 25-18-12Z M10 28l8-9 8 9-8-3Z"/></svg> ETRI-AFL</a>
+<div class="section-links">
 <a href="#about" data-en="About">연구실 소개</a>
 <a href="#research" data-en="Research">연구 분야</a>
 <a href="#team" data-en="Team">구성원</a>
 <a href="#work" data-en="Outputs">연구 성과</a>
 <a href="#press" data-en="Press">언론보도</a>
+</div>
 <div class="settings">
 <select id="theme" aria-label="화면 테마 / Theme">
 <option value="auto" data-en="◐ System">◐ 자동</option>
@@ -352,6 +354,10 @@
 <section class="collection" id="publications">
 <h3 data-en="Papers">논문</h3>
 <div id="filters" hidden>
+<label class="paper-search">
+<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" id="query" aria-label="논문 제목 또는 저자 검색 / Search by title or author" placeholder="논문 제목 또는 저자 검색">
+</label>
 <select id="author" aria-label="연구자 / Researcher"><option value="" data-en="All researchers">전체 연구자</option>
 <option value="c092e16d-28f6-45a7-a52c-a7df5ecd6123" data-en="Youngsun Kwon">권용선</option>
 <option value="b50704d9-f454-4791-94f0-de3edeb8d2db" data-en="Myungseok Ki">기명석</option>
@@ -905,5 +911,5 @@
 <footer><div><a href="https://www.etri.re.kr/" data-en="ETRI · Autonomous Flight Laboratory">한국전자통신연구원 · 자율비행연구실</a>
 <a href="#about" data-en="Back to top">맨 위로</a></div></footer>
 <script src="research.js?v=1"></script>
-<script src="directory.js?v=6"></script>
+<script src="directory.js?v=7"></script>
 </html>

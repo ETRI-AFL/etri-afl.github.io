@@ -1,28 +1,37 @@
 const author = document.querySelector('#author')
 const year = document.querySelector('#year')
+const query = document.querySelector('#query')
 const papers = document.querySelectorAll('#publications .record')
 const toggle = document.querySelector('nav button')
 const labels = document.querySelectorAll('[data-en]')
 for (const label of labels) label.dataset.ko = label.textContent
 
+// Match both languages even after a visitor switches the displayed language.
+const searchable = [...papers].map(paper => [...paper.querySelectorAll('strong,.authors')]
+  .map(label => label.dataset.ko + ' ' + label.dataset.en).join(' ').toLowerCase())
+
 function filterPapers() {
+  const terms = query.value.trim().toLowerCase().split(/\s+/)
   let count = 0
-  for (const paper of papers) {
+  for (const [i, paper] of papers.entries()) {
     paper.hidden = (author.value && !paper.dataset.authors.split(' ').includes(author.value)) ||
-      (year.value && year.value !== paper.dataset.year)
+      (year.value && year.value !== paper.dataset.year) ||
+      terms.some(term => !searchable[i].includes(term))
     if (!paper.hidden) count++
   }
-  document.querySelector('#count').textContent = count + (document.documentElement.lang === 'ko' ? '편' : ' papers')
+  document.querySelector('#count').textContent = count + (document.documentElement.lang === 'ko' ? '편' : count === 1 ? ' paper' : ' papers')
   document.querySelector('#empty').hidden = count !== 0
 }
 
 function selectResearcher(id = '') {
   author.value = id
+  query.value = ''
   year.value = ''
   filterPapers()
 }
 
 document.querySelector('#reset').onclick = () => selectResearcher()
+query.oninput = filterPapers
 author.onchange = year.onchange = filterPapers
 document.querySelector('#filters').hidden = false
 
@@ -41,6 +50,7 @@ toggle.onclick = () => {
   const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko'
   document.documentElement.lang = lang
   document.title = 'ETRI-AFL · ' + (lang === 'ko' ? '자율비행연구실' : 'Autonomous Flight Laboratory')
+  query.placeholder = lang === 'ko' ? '논문 제목 또는 저자 검색' : 'Search by title or author'
   toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
   for (const label of labels) label.textContent = label.dataset[lang]
   for (const portrait of document.querySelectorAll('#members .portrait')) {
@@ -82,7 +92,7 @@ for (const link of document.querySelectorAll('a[href^="#"]')) {
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
       event.preventDefault()
-      if (link.hash === '#publications') selectResearcher(link.dataset.person)
+      if (link.hash === '#publications' && !link.closest('.jump')) selectResearcher(link.dataset.person)
       if (location.hash !== link.hash) history.pushState(null, '', link.hash)
       showCollection(link.hash)
       if (!link.closest('.jump')) document.querySelector('.jump [aria-current]').focus({preventScroll:true})
@@ -96,3 +106,21 @@ window.addEventListener('hashchange', () => {
     document.querySelector('#work').scrollIntoView()
   }
 })
+
+// Mark the section that is actually in view, including when scrolling manually.
+const sectionLinks = [...document.querySelectorAll('.section-links a')]
+const sections = sectionLinks.map(link => document.querySelector(link.hash))
+let currentSection
+function markSection() {
+  const top = document.querySelector('header').offsetHeight + 50
+  const index = sections.findLastIndex(section => section.getBoundingClientRect().top <= top)
+  if (index === currentSection) return
+  currentSection = index
+  for (const [i, link] of sectionLinks.entries()) {
+    if (i === Math.max(0, index)) link.setAttribute('aria-current', 'location')
+    else link.removeAttribute('aria-current')
+  }
+}
+window.addEventListener('scroll', markSection, {passive:true})
+window.addEventListener('resize', markSection)
+markSection()
