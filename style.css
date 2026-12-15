@@ -253,3 +253,25 @@ select,#reset{font-size:14px;padding:7px}
   #publications .record>span{font-size:14px}
   #filters{align-items:center}
 }
+
+/* Lab head contact details */
+.lab-contact,.head-contact{font-style:normal}
+.lab-contact{width:fit-content;border-left:3px solid #77efda;padding-left:16px;margin-top:28px}
+.lab-contact strong{display:block;font-size:15px;line-height:1.5}
+.lab-contact div{display:flex;align-items:center;flex-wrap:wrap;gap:0 22px}
+.lab-contact a{color:#92f6e4;font-size:17px;font-weight:600;padding:3px 0}
+.lab-contact a:focus-visible{outline-color:#fff}
+.head-contact{border-top:1px solid var(--line);margin-top:6px;padding-top:7px;font-size:14px;font-weight:600}
+.head-contact a{display:block;padding:3px 0}
+@media(max-width:940px){
+  .lab-contact{max-width:50%}
+  .lab-contact a{font-size:16px}
+}
+@media(max-width:680px){
+  .lab-contact{max-width:100%;padding-left:12px;margin-top:22px}
+  .lab-contact div{column-gap:16px}
+  .lab-contact a{font-size:15px}
+}
+@media(max-width:380px){
+  .head-contact{font-size:12px;letter-spacing:-.03em}
+}
