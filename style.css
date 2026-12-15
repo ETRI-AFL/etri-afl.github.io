@@ -80,7 +80,7 @@ h2{font-size:28px}
 #work h2{margin-bottom:24px}
 #team,#alumni{border-top:1px solid var(--line);padding:46px 0}
 #alumni ul{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;list-style:none;padding:0;margin:24px 0 0}
-#alumni a{display:block;padding:14px 0;text-align:center;font-weight:bold;background:var(--tint);border-radius:8px}
+#alumni li{padding:14px 0;text-align:center;font-weight:bold;color:var(--title)}
 @media(max-width:680px){#alumni ul{grid-template-columns:repeat(2,1fr)}}
 #team p{font-size:15px}
 #members{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:12px;margin-top:24px}
