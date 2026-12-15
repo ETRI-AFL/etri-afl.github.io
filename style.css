@@ -34,3 +34,19 @@ p{font-size:16px}
 h2{font-size:28px}
 }
 @media(max-width:370px){.brand svg{display:none}nav{gap:7px;font-size:12px}}
+#work{padding:44px 0 64px;border-top:1px solid #2a3548}
+#work h2{margin-bottom:24px}
+#work a{display:grid;grid-template-columns:130px 1fr auto;align-items:center;padding:22px 0;border-top:1px solid #29354b}
+#work strong{font-size:20px;color:#f0f5ff}
+#work a:hover strong,#work a:focus strong{color:#63ceff}
+#work p{font-size:15px;margin:5px 0 0}
+#work span:last-child{font-size:24px}
+@media(max-width:600px){
+nav{flex-wrap:wrap;height:auto;padding:12px 0;justify-content:space-between}
+.brand{flex-basis:70%}
+button{order:-1;margin-left:auto}
+.brand{order:-2}
+nav a:not(.brand){width:30%;text-align:center;font-size:14px}
+#work a{grid-template-columns:1fr auto}
+#work span:first-child{grid-column:1/-1;font-size:14px}
+}
