@@ -20,7 +20,7 @@
   applyTheme()
   systemTheme.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=26">
 <header><nav>
 <a class="brand" href="#about"><svg width="32" viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M0 27 18 2l18 25-18-12Z M10 28l8-9 8 9-8-3Z"/></svg> ETRI-AFL</a>
 <div class="section-links">
@@ -366,6 +366,12 @@
 <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
 <input type="search" id="query" aria-label="논문 제목 또는 저자 검색 / Search by title or author" placeholder="논문 제목 또는 저자 검색">
 </label>
+<select id="paper-type" aria-label="논문 분류 / Publication type"><option value="" data-en="All types">전체 분류</option>
+<option value="international-journal" data-en="International Journals">국제 저널</option>
+<option value="international-conference" data-en="International Conferences">국제 학회</option>
+<option value="domestic-journal" data-en="Domestic Journals">국내 저널</option>
+<option value="domestic-conference" data-en="Domestic Conferences">국내 학회</option>
+</select>
 <select id="author" aria-label="연구자 / Researcher"><option value="" data-en="All researchers">전체 연구자</option>
 <option value="c092e16d-28f6-45a7-a52c-a7df5ecd6123" data-en="Youngsun Kwon">권용선</option>
 <option value="b50704d9-f454-4791-94f0-de3edeb8d2db" data-en="Myungseok Ki">기명석</option>
@@ -385,6 +391,31 @@
 <button id="reset" data-en="Reset">초기화</button><output id="count" aria-live="polite"></output>
 </div>
 <p id="empty" hidden data-en="No matching papers.">조건에 맞는 논문이 없습니다.</p>
+<div class="paper-group" data-type="international-journal">
+<h4><span data-en="International Journals">국제 저널</span> <b>5</b></h4>
+<button type="button" class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69907" aria-haspopup="dialog">
+<strong data-en="Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments">산림 환경에서 무인항공기의 안전하고 효율적인 탐사 경로 계획</strong>
+<span class="authors" data-en="Youkyung Hong, Suseong Kim, Youngsun Kwon, Sanghyouk Choi, Jihun Cha">홍유경, 김수성, 권용선, 최상혁, 차지훈</span><span>2024.07 · AEROSPACE</span>
+</button>
+<button type="button" class="record" data-year="2023" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66479" aria-haspopup="dialog">
+<strong data-en="Extensions of Receding Horizon Task Assignment for Area Coverage in Dynamic Environments">동적 환경에서 영역 커버리지를 위한 이동 시계 임무 할당 기법의 확장</strong>
+<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2023.06 · IEEE Transactions on Aerospace and Electronic Systems</span>
+</button>
+<button type="button" class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64730" aria-haspopup="dialog">
+<strong data-en="Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation">A* 탐색 알고리즘과 최소 스냅 궤적 생성을 이용한 쿼드로터 경로 계획</strong>
+<span class="authors" data-en="Youkyung Hong, Suseong Kim, Yookyung Kim, Jihun Cha">홍유경, 김수성, 김유경, 차지훈</span><span>2021.12 · ETRI Journal</span>
+</button>
+<button type="button" class="record" data-year="2021" data-authors="" data-source="article-64014" aria-haspopup="dialog">
+<strong data-en="Collision‐free local planner for unknown subterranean navigation">미지의 지하 환경에서 충돌을 회피하는 국소 경로 계획기</strong>
+<span class="authors" data-en="Sunggoo Jung, Hanseob Lee, David Hyunchul Shim, Ali-akbar Agha-mohammadi">정성구, 이한섭, 심현철, 알리악바르 아가모하마디</span><span>2021.08 · ETRI Journal</span>
+</button>
+<button type="button" class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64698" aria-haspopup="dialog">
+<strong data-en="Autonomous Mission of Multi-UAV for Optimal Area Coverage">최적 영역 커버리지를 위한 다중 무인항공기의 자율 임무 수행</strong>
+<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2021.04 · Sensors</span>
+</button>
+</div>
+<div class="paper-group" data-type="international-conference">
+<h4><span data-en="International Conferences">국제 학회</span> <b>13</b></h4>
 <button type="button" class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-73825" aria-haspopup="dialog">
 <strong data-en="Class-wise LoRA Anchoring for Continual Post-Training of Open-Vocabulary Detectors">개방형 어휘 탐지기의 지속적 사후 학습을 위한 클래스별 LoRA 앵커링</strong>
 <span class="authors" data-en="Deokyun Kim, Giyoung Lee, Yookyung Kim, Jihun Cha">김덕윤, 이기영, 김유경, 차지훈</span><span>2026.12 · Conference on Neural Information Processing Systems (NeurIPS) 2026 Workshop : Continual Learning in the Era of Foundation Models and Embodied Agents</span>
@@ -393,17 +424,9 @@
 <strong data-en="Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue">숲속 수색·구조 환경에서 개방형 어휘 탐지기의 질의 구성 민감도</strong>
 <span class="authors" data-en="Deokyun Kim, Giyoung Lee, Yookyung Kim, Myungseok Ki, Jihun Cha">김덕윤, 이기영, 김유경, 기명석, 차지훈</span><span>2026.12 · Conference on Neural Information Processing Systems (NeurIPS) 2026 Workshop : Grounded and Faithful Vision-Language Models for Real-World Deployment</span>
 </button>
-<button type="button" class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72950" aria-haspopup="dialog">
-<strong data-en="Deep Learning-based Detection of Military Equipment with Synthetic Infrared Images">합성 적외선 영상을 활용한 딥러닝 기반 군장비 탐지</strong>
-<span class="authors" data-en="Giyoung Lee, Deokyun Kim, Yookyung Kim, Jihun Cha">이기영, 김덕윤, 김유경, 차지훈</span><span>2026.06 · 한국군사과학기술학회지</span>
-</button>
 <button type="button" class="record" data-year="2026" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72584" aria-haspopup="dialog">
 <strong data-en="ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection">ForestPersons: 수관 아래 실종자 탐지를 위한 대규모 데이터셋</strong>
 <span class="authors" data-en="Deokyun Kim, Jeongjun Lee, Jungwon Choi, Jonggeon Park, Giyoung Lee, Yookyung Kim, Myungseok Ki, Juho Lee, Jihun Cha">김덕윤, 이정준, 최정원, 박종건, 이기영, 김유경, 기명석, 이주호, 차지훈</span><span>2026.04 · International Conference on Learning Representations (ICLR) 2026</span>
-</button>
-<button type="button" class="record" data-year="2025" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71255" aria-haspopup="dialog">
-<strong data-en="Deep Learning-based Soldier Detection in Forested Environments">수목 지역에서의 딥러닝 기반 군인 탐지</strong>
-<span class="authors" data-en="Deokyun Kim, Yookyung Kim, Giyoung Lee, Jihun Cha">김덕윤, 김유경, 이기영, 차지훈</span><span>2025.10 · 한국군사과학기술학회지</span>
 </button>
 <button type="button" class="record" data-year="2025" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-71956" aria-haspopup="dialog">
 <strong data-en="Mission area partitioning using constrained K-means clustering">제약 조건을 적용한 K-평균 군집화 기반 임무 영역 분할</strong>
@@ -412,10 +435,6 @@
 <button type="button" class="record" data-year="2025" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71745" aria-haspopup="dialog">
 <strong data-en="Real-Time 3D Map Visualization and Update System using GPU-Based Point Cloud Rendering">GPU 기반 포인트 클라우드 렌더링을 활용한 실시간 3차원 지도 시각화 및 갱신 시스템</strong>
 <span class="authors" data-en="Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha">이인재, 복윤수, 장은영, 차지훈</span><span>2025.08 · International Conference for Women in Science and Technology (BIEN) 2025</span>
-</button>
-<button type="button" class="record" data-year="2024" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69824" aria-haspopup="dialog">
-<strong data-en="Development of a Ground Control System for Multi-Drone Autonomous Missions">복수 드론 자율 임무 수행을 위한 지상관제 시스템 개발</strong>
-<span class="authors" data-en="Injae Lee, Youkyung Hong, Yunsu Bok, Jihun Cha">이인재, 홍유경, 복윤수, 차지훈</span><span>2024.11 · 대한전자공학회 학술 대회 (추계) 2024</span>
 </button>
 <button type="button" class="record" data-year="2024" data-authors="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69863" aria-haspopup="dialog">
 <strong data-en="Dynamic Object Detection Using 3D LiDAR: A Brief Survey">3차원 라이다를 이용한 동적 객체 탐지 기술 동향</strong>
@@ -429,13 +448,55 @@
 <strong data-en="Online Terrain Mapping for Exploring Dense Forests on Unmanned Aerial Vehicles">울창한 숲을 탐사하는 무인항공기의 실시간 지형 지도 작성</strong>
 <span class="authors" data-en="Youngsun Kwon, Suseong Kim, Youkyung Hong, Sanghyouk Choi, Jihun Cha">권용선, 김수성, 홍유경, 최상혁, 차지훈</span><span>2024.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2024</span>
 </button>
+<button type="button" class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67492" aria-haspopup="dialog">
+<strong data-en="Optimization of Video Streaming Using SRT Protocol in Mobile Communication Network">이동통신망에서 SRT 프로토콜을 이용한 영상 스트리밍 최적화</strong>
+<span class="authors" data-en="Jeong-Hwan Lee, Jihun Cha">이정환, 차지훈</span><span>2023.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2023</span>
+</button>
+<button type="button" class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63107" aria-haspopup="dialog">
+<strong data-en="Multi-UAV Routing with Priority using Mixed Integer Linear Programming">혼합정수 선형계획법을 이용한 우선순위 기반 다중 무인항공기 경로 설정</strong>
+<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2020.10 · International Conference on Control, Automation and Systems (ICCAS) 2020</span>
+</button>
+<button type="button" class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63138" aria-haspopup="dialog">
+<strong data-en="Integrated Global and Local Path Planning for Quadrotor Using Particle Swarm Optimization">입자 군집 최적화를 이용한 쿼드로터의 전역·국소 통합 경로 계획</strong>
+<span class="authors" data-en="Youkyung Hong, Suseong Kim, Jihun Cha">홍유경, 김수성, 차지훈</span><span>2020.07 · IFAC World Congress 2020</span>
+</button>
+<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61674" aria-haspopup="dialog">
+<strong data-en="Switching Algorithm in Deep Urban Area Using DGNSS/RTK Technique and Multi-GNSS Carrier Phase Variation">도심 밀집 지역에서 DGNSS/RTK 기법과 다중 GNSS 반송파 위상 변화를 이용한 전환 알고리즘</strong>
+<span class="authors" data-en="Yongjun Lee, Cheolsoon Lim, Hyojung Yoon, Yebin Lee, Jeounghyeon Yun, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn">이용준, 임철순, 윤효정, 이예빈, 윤정현, 박병운, 황유라, 이병선, 안재영</span><span>2019.10 · International Symposium on Global Navigation Satellite System (ISGNSS) 2019</span>
+</button>
+<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61676" aria-haspopup="dialog">
+<strong data-en="Direct Estimation of Multipath in a Deep Urban Area using Multi-GNSS Carrier Phase Variation and Previous Position">도심 밀집 지역에서 다중 GNSS 반송파 위상 변화와 이전 위치를 활용한 다중경로 오차 직접 추정</strong>
+<span class="authors" data-en="Yongjun Lee, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn">이용준, 박병운, 황유라, 이병선, 안재영</span><span>2019.04 · ION Pacific PNT 2019</span>
+</button>
+</div>
+<div class="paper-group" data-type="domestic-journal">
+<h4><span data-en="Domestic Journals">국내 저널</span> <b>5</b></h4>
+<button type="button" class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72950" aria-haspopup="dialog">
+<strong data-en="Deep Learning-based Detection of Military Equipment with Synthetic Infrared Images">합성 적외선 영상을 활용한 딥러닝 기반 군장비 탐지</strong>
+<span class="authors" data-en="Giyoung Lee, Deokyun Kim, Yookyung Kim, Jihun Cha">이기영, 김덕윤, 김유경, 차지훈</span><span>2026.06 · 한국군사과학기술학회지</span>
+</button>
+<button type="button" class="record" data-year="2025" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71255" aria-haspopup="dialog">
+<strong data-en="Deep Learning-based Soldier Detection in Forested Environments">수목 지역에서의 딥러닝 기반 군인 탐지</strong>
+<span class="authors" data-en="Deokyun Kim, Yookyung Kim, Giyoung Lee, Jihun Cha">김덕윤, 김유경, 이기영, 차지훈</span><span>2025.10 · 한국군사과학기술학회지</span>
+</button>
 <button type="button" class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69775" aria-haspopup="dialog">
 <strong data-en="Survey on Developing Path Planning for Unmanned Aerial Vehicles">무인비행체 경로계획 기술 동향</strong>
 <span class="authors" data-en="Youngsun Kwon, Jihun Cha">권용선, 차지훈</span><span>2024.08 · 전자통신동향분석</span>
 </button>
-<button type="button" class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69907" aria-haspopup="dialog">
-<strong data-en="Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments">산림 환경에서 무인항공기의 안전하고 효율적인 탐사 경로 계획</strong>
-<span class="authors" data-en="Youkyung Hong, Suseong Kim, Youngsun Kwon, Sanghyouk Choi, Jihun Cha">홍유경, 김수성, 권용선, 최상혁, 차지훈</span><span>2024.07 · AEROSPACE</span>
+<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61220" aria-haspopup="dialog">
+<strong data-en="Autonomous Flights of Unmanned Aerial Vehicles">무인기 자율 비행 기술 동향</strong>
+<span class="authors" data-en="Kicheoul Wang, Byoung-Sun Lee, Jaeyoung Ahn">왕기철, 이병선, 안재영</span><span>2019.10 · Smart Device Trend magazine</span>
+</button>
+<button type="button" class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-61100" aria-haspopup="dialog">
+<strong data-en="Research Trends on Environmental Perception and Motion Planning for Unmanned Aerial Vehicles">무인 비행체의 환경 인지 및 경로 계획 연구 동향</strong>
+<span class="authors" data-en="Youkyung Hong, Yookyung Kim, Suseong Kim, Heesoo Lee, Jihun Cha">홍유경, 김유경, 김수성, 이희수, 차지훈</span><span>2019.06 · 전자통신동향분석</span>
+</button>
+</div>
+<div class="paper-group" data-type="domestic-conference">
+<h4><span data-en="Domestic Conferences">국내 학회</span> <b>17</b></h4>
+<button type="button" class="record" data-year="2024" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69824" aria-haspopup="dialog">
+<strong data-en="Development of a Ground Control System for Multi-Drone Autonomous Missions">복수 드론 자율 임무 수행을 위한 지상관제 시스템 개발</strong>
+<span class="authors" data-en="Injae Lee, Youkyung Hong, Yunsu Bok, Jihun Cha">이인재, 홍유경, 복윤수, 차지훈</span><span>2024.11 · 대한전자공학회 학술 대회 (추계) 2024</span>
 </button>
 <button type="button" class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67891" aria-haspopup="dialog">
 <strong data-en="A Study on Flight Data Transmission and Reception Between Drones and Control Systems in Mobile Communication Environments">이동통신 환경에서의 드론과 관제시스템간 비행데이터 연동에 관한 연구</strong>
@@ -452,14 +513,6 @@
 <button type="button" class="record" data-year="2023" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-68051" aria-haspopup="dialog">
 <strong data-en="Implementation of a 3D Renderer based on Large-Scale Point Cloud Data">대용량 포인트 클라우드 기반  3D 전역 공간 렌더러 구현</strong>
 <span class="authors" data-en="Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha">이인재, 복윤수, 장은영, 차지훈</span><span>2023.11 · 대한전자공학회 학술 대회 (추계) 2023</span>
-</button>
-<button type="button" class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67492" aria-haspopup="dialog">
-<strong data-en="Optimization of Video Streaming Using SRT Protocol in Mobile Communication Network">이동통신망에서 SRT 프로토콜을 이용한 영상 스트리밍 최적화</strong>
-<span class="authors" data-en="Jeong-Hwan Lee, Jihun Cha">이정환, 차지훈</span><span>2023.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2023</span>
-</button>
-<button type="button" class="record" data-year="2023" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66479" aria-haspopup="dialog">
-<strong data-en="Extensions of Receding Horizon Task Assignment for Area Coverage in Dynamic Environments">동적 환경에서 영역 커버리지를 위한 이동 시계 임무 할당 기법의 확장</strong>
-<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2023.06 · IEEE Transactions on Aerospace and Electronic Systems</span>
 </button>
 <button type="button" class="record" data-year="2023" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67253" aria-haspopup="dialog">
 <strong data-en="Analyzing Detection Performance on Missing Person Dataset: The Impact of Gender, Posture, and Visibility">실종자 데이터셋에서의 탐지 성능 분석: 성별, 자세, 가시성에 따른 영향</strong>
@@ -485,14 +538,6 @@
 <strong data-en="Task assignment and path planning for optimal area coverage of multiple UAVs">복수 무인항공기의 최적 영역 커버리지를 위한 임무 할당 및 경로 계획</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2022.04 · 한국항공우주학회 학술 대회 (춘계) 2022</span>
 </button>
-<button type="button" class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64730" aria-haspopup="dialog">
-<strong data-en="Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation">A* 탐색 알고리즘과 최소 스냅 궤적 생성을 이용한 쿼드로터 경로 계획</strong>
-<span class="authors" data-en="Youkyung Hong, Suseong Kim, Yookyung Kim, Jihun Cha">홍유경, 김수성, 김유경, 차지훈</span><span>2021.12 · ETRI Journal</span>
-</button>
-<button type="button" class="record" data-year="2021" data-authors="" data-source="article-64014" aria-haspopup="dialog">
-<strong data-en="Collision‐free local planner for unknown subterranean navigation">미지의 지하 환경에서 충돌을 회피하는 국소 경로 계획기</strong>
-<span class="authors" data-en="Sunggoo Jung, Hanseob Lee, David Hyunchul Shim, Ali-akbar Agha-mohammadi">정성구, 이한섭, 심현철, 알리악바르 아가모하마디</span><span>2021.08 · ETRI Journal</span>
-</button>
 <button type="button" class="record" data-year="2021" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64962" aria-haspopup="dialog">
 <strong data-en="Scene Understanding for Unmanned Aerial Vehicle with Semantic Segmentation and Monocular Depth Estimation">의미론적 분할과 단안 영상 기반 깊이 추정을 동반한 무인이동체를 위한 장면 이해</strong>
 <span class="authors" data-en="Yookyung Kim, Han Oh, Jihun Cha">김유경, 오한, 차지훈</span><span>2021.07 · 한국항공우주학회 학술 대회 (춘계) 2021</span>
@@ -500,10 +545,6 @@
 <button type="button" class="record" data-year="2021" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64016" aria-haspopup="dialog">
 <strong data-en="Development of Autonomous Inspection System for Structural Safety Diagnosis using a UAV">구조물 안전 진단을 위한 무인비행체 기반 자동 검진 시스템 개발</strong>
 <span class="authors" data-en="Ji-Hwan Son, Deokyun Kim, Jihun Cha">손지환, 김덕윤, 차지훈</span><span>2021.06 · 제어·로봇·시스템학회 학술 대회 (ICROS) 2021</span>
-</button>
-<button type="button" class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64698" aria-haspopup="dialog">
-<strong data-en="Autonomous Mission of Multi-UAV for Optimal Area Coverage">최적 영역 커버리지를 위한 다중 무인항공기의 자율 임무 수행</strong>
-<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2021.04 · Sensors</span>
 </button>
 <button type="button" class="record" data-year="2020" data-authors="" data-source="article-62896" aria-haspopup="dialog">
 <strong data-en="5G Technology for Autonomous Flight of Drone at Non-Visual Line of Sight">비가시권 드론 자율비행을 위한 5G 기술</strong>
@@ -513,38 +554,15 @@
 <strong data-en="Optimal area coverage of multiple unmanned aerial vehicles using greedy algorithm">Greedy 알고리즘을 이용한 복수 무인항공기의 최적 영역 커버리지</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2020.11 · 한국항공우주학회 학술 대회 (추계) 2020</span>
 </button>
-<button type="button" class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63107" aria-haspopup="dialog">
-<strong data-en="Multi-UAV Routing with Priority using Mixed Integer Linear Programming">혼합정수 선형계획법을 이용한 우선순위 기반 다중 무인항공기 경로 설정</strong>
-<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2020.10 · International Conference on Control, Automation and Systems (ICCAS) 2020</span>
-</button>
 <button type="button" class="record" data-year="2020" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63106" aria-haspopup="dialog">
 <strong data-en="Area coverage of unmanned aerial vehicles using mixed integer linear programming">혼합정수 선형계획법을 이용한 무인항공기의 영역 커버리지</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2020.07 · 한국항공우주학회 학술 대회 (춘계) 2020</span>
-</button>
-<button type="button" class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63138" aria-haspopup="dialog">
-<strong data-en="Integrated Global and Local Path Planning for Quadrotor Using Particle Swarm Optimization">입자 군집 최적화를 이용한 쿼드로터의 전역·국소 통합 경로 계획</strong>
-<span class="authors" data-en="Youkyung Hong, Suseong Kim, Jihun Cha">홍유경, 김수성, 차지훈</span><span>2020.07 · IFAC World Congress 2020</span>
 </button>
 <button type="button" class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64963" aria-haspopup="dialog">
 <strong data-en="Point Clouds based Moving Obstacles Detection for Unmanned Aerial Vehicle">무인이동체를 위한 포인트 클라우드 기반 동적 장애물 탐지</strong>
 <span class="authors" data-en="Yookyung Kim, Suseong Kim, Jihun Cha">김유경, 김수성, 차지훈</span><span>2019.11 · 한국항공우주학회 학술 대회 (추계) 2019</span>
 </button>
-<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61220" aria-haspopup="dialog">
-<strong data-en="Autonomous Flights of Unmanned Aerial Vehicles">무인기 자율 비행 기술 동향</strong>
-<span class="authors" data-en="Kicheoul Wang, Byoung-Sun Lee, Jaeyoung Ahn">왕기철, 이병선, 안재영</span><span>2019.10 · Smart Device Trend magazine</span>
-</button>
-<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61674" aria-haspopup="dialog">
-<strong data-en="Switching Algorithm in Deep Urban Area Using DGNSS/RTK Technique and Multi-GNSS Carrier Phase Variation">도심 밀집 지역에서 DGNSS/RTK 기법과 다중 GNSS 반송파 위상 변화를 이용한 전환 알고리즘</strong>
-<span class="authors" data-en="Yongjun Lee, Cheolsoon Lim, Hyojung Yoon, Yebin Lee, Jeounghyeon Yun, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn">이용준, 임철순, 윤효정, 이예빈, 윤정현, 박병운, 황유라, 이병선, 안재영</span><span>2019.10 · International Symposium on Global Navigation Satellite System (ISGNSS) 2019</span>
-</button>
-<button type="button" class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-61100" aria-haspopup="dialog">
-<strong data-en="Research Trends on Environmental Perception and Motion Planning for Unmanned Aerial Vehicles">무인 비행체의 환경 인지 및 경로 계획 연구 동향</strong>
-<span class="authors" data-en="Youkyung Hong, Yookyung Kim, Suseong Kim, Heesoo Lee, Jihun Cha">홍유경, 김유경, 김수성, 이희수, 차지훈</span><span>2019.06 · 전자통신동향분석</span>
-</button>
-<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61676" aria-haspopup="dialog">
-<strong data-en="Direct Estimation of Multipath in a Deep Urban Area using Multi-GNSS Carrier Phase Variation and Previous Position">도심 밀집 지역에서 다중 GNSS 반송파 위상 변화와 이전 위치를 활용한 다중경로 오차 직접 추정</strong>
-<span class="authors" data-en="Yongjun Lee, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn">이용준, 박병운, 황유라, 이병선, 안재영</span><span>2019.04 · ION Pacific PNT 2019</span>
-</button>
+</div>
 </section>
 <section class="collection" id="patents">
 <h3 data-en="Patents">특허</h3>
@@ -925,5 +943,5 @@
 <div id="detail-meta"></div>
 </dialog>
 <script src="research.js?v=1"></script>
-<script src="directory.js?v=10"></script>
+<script src="directory.js?v=11"></script>
 </html>

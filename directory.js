@@ -1,6 +1,8 @@
 const author = document.querySelector('#author')
 const year = document.querySelector('#year')
 const query = document.querySelector('#query')
+const paperType = document.querySelector('#paper-type')
+const groups = document.querySelectorAll('.paper-group')
 const papers = document.querySelectorAll('#publications .record')
 const toggle = document.querySelector('nav button')
 const labels = document.querySelectorAll('[data-en]')
@@ -14,10 +16,16 @@ function filterPapers() {
   const terms = query.value.trim().toLowerCase().split(/\s+/)
   let count = 0
   for (const [i, paper] of papers.entries()) {
-    paper.hidden = (author.value && !paper.dataset.authors.split(' ').includes(author.value)) ||
+    paper.hidden = (paperType.value && paperType.value !== paper.parentElement.dataset.type) ||
+      (author.value && !paper.dataset.authors.split(' ').includes(author.value)) ||
       (year.value && year.value !== paper.dataset.year) ||
       terms.some(term => !searchable[i].includes(term))
     if (!paper.hidden) count++
+  }
+  for (const group of groups) {
+    const matches = group.querySelectorAll('.record:not([hidden])').length
+    group.hidden = matches === 0
+    group.querySelector('h4 b').textContent = matches
   }
   document.querySelector('#count').textContent = count + (document.documentElement.lang === 'ko' ? '편' : count === 1 ? ' paper' : ' papers')
   document.querySelector('#empty').hidden = count !== 0
@@ -25,6 +33,7 @@ function filterPapers() {
 
 function selectResearcher(id = '') {
   author.value = id
+  paperType.value = ''
   query.value = ''
   year.value = ''
   filterPapers()
@@ -32,7 +41,7 @@ function selectResearcher(id = '') {
 
 document.querySelector('#reset').onclick = () => selectResearcher()
 query.oninput = filterPapers
-author.onchange = year.onchange = filterPapers
+paperType.onchange = author.onchange = year.onchange = filterPapers
 document.querySelector('#filters').hidden = false
 
 function updateProjects() {
@@ -128,7 +137,8 @@ const records = new Map([...document.querySelectorAll('.record[data-source]')].m
 function openRecord(row) {
   const section = row.closest('section')
   const category = categories.find(link => link.hash === '#' + section.id)
-  document.querySelector('#detail-category').textContent = category.querySelector('span').textContent
+  const groupTitle = row.closest('.paper-group')?.querySelector('h4 span')
+  document.querySelector('#detail-category').textContent = (groupTitle || category.querySelector('span')).textContent
   document.querySelector('#detail-title').textContent = row.querySelector('strong').textContent
   const meta = document.querySelector('#detail-meta')
   meta.replaceChildren()
