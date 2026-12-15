@@ -199,8 +199,6 @@ html{scroll-padding-top:82px}
 .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;background:#081a2c;padding:12px;color:#e9f6ff;font-size:14px}
 .legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#51e4f1;margin-right:7px}
 .legend span+span::before{background:#ffcb67}
-.system-view{margin-top:20px;color:var(--accent)}
-.system-view summary{cursor:pointer;width:fit-content;font-weight:bold}
 @media(max-width:820px){
   .tech-controls ~ article:not([hidden]){grid-template-columns:1fr}
   .explanation{grid-column:1;padding:20px}
