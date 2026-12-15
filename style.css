@@ -83,8 +83,9 @@ h2{font-size:28px}
 #members{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
 #members div,#filters{display:flex;align-items:center;justify-content:space-between;gap:10px}
 #members div{background:var(--panel);padding:15px;border-radius:10px}
-#members a:first-child{color:var(--title);font-weight:bold}
-#members a:last-child{font-size:14px}
+#members [data-person],#members span{color:var(--title);font-weight:bold}
+#members .interests:empty{display:none}
+#members .interests{margin:0;color:var(--secondary);font-size:14px}
 #filters{flex-wrap:wrap;margin:24px 0;justify-content:start}
 select,#reset{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--control);border-radius:7px;padding:8px}
 output{margin-left:auto}
