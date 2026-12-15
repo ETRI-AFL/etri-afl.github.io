@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ETRI-AFL · 자율비행연구실</title>
+<link rel="stylesheet" href="style.css">
+<header><nav>
+<a class="brand" href="#about"><svg width="32" viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M0 27 18 2l18 25-18-12Z M10 28l8-9 8 9-8-3Z"/></svg> ETRI-AFL</a>
+<a href="#about" data-en="About">연구실 소개</a>
+<a href="#research" data-en="Research">연구 분야</a>
+<button type="button">EN</button>
+</nav></header>
+<main id="about">
+<section class="intro">
+<div class="profile">
+<img src="flight.svg" width="204" height="204" alt="">
+<h1>ETRI-AFL</h1>
+<div>Autonomous Flight Laboratory</div>
+<a href="https://www.etri.re.kr/" data-en="ETRI ↗">한국전자통신연구원 ↗</a>
+</div>
+<div>
+<small>ABOUT THE LAB</small>
+<h2 data-en="Autonomous Flight Laboratory">자율비행연구실</h2>
+<p data-en="How can a drone find its way through an unfamiliar space? At ETRI, we study how drones perceive their surroundings, estimate their position and plan a flight path.">드론은 처음 가는 곳에서 어떻게 길을 찾을까요? 한국전자통신연구원 자율비행연구실은 드론이 주변을 인식하고 자신의 위치를 파악해 스스로 비행 경로를 정하는 기술을 연구합니다.</p>
+<p data-en="We explore how cameras and motion sensors can help drones navigate indoors where satellite signals are weak. We also study how drones can share observations to build a map together.">위성 신호가 약한 실내에서는 카메라 영상과 움직임을 감지하는 센서로 길을 찾는 방법을 탐구합니다. 여러 드론이 각자 관찰한 공간을 하나의 지도로 합치는 방법도 연구합니다.</p>
+<a href="https://github.com/ETRI-AFL">GitHub ↗</a>
+</div>
+</section>
+<section id="research">
+<small>RESEARCH</small>
+<h2 data-en="Research Areas">연구 분야</h2>
+<div class="topics">
+<article>
+<svg viewBox="0 0 240 90"><path d="M48 21H28V69H48M192 21H212V69H192M84 23h72l24 44H60Z M84 23l18 44m18-44v44m36-44-18 44M72 45h96"/><circle cx="120" cy="45" r="6"/></svg>
+<h3 data-en="Visual Perception">시각 인지</h3>
+<p data-en="Estimate depth from camera images to identify open space.">카메라 영상에서 물체까지의 거리를 추정해 비행할 수 있는 공간을 찾습니다.</p>
+</article>
+<article>
+<svg viewBox="0 0 240 90"><path d="M28 64C89 -51 125 146 212 24" stroke-dasharray="5 4"/><circle cx="28" cy="64" r="5"/><circle cx="212" cy="24" r="5"/><path fill="currentColor" d="M106 64l30-10-19-5-9-14Z"/></svg>
+<h3 data-en="Autonomous Navigation">자율 항법</h3>
+<p data-en="Combine visual and inertial measurements to track motion without GPS.">영상과 관성 센서 정보를 결합해 GPS 없이도 드론의 위치와 움직임을 추정합니다.</p>
+</article>
+<article>
+<svg viewBox="0 0 240 90"><path d="M40 50L91 18 159 71 200 24 40 50 159 71M91 18L200 24"/><circle cx="40" cy="50" r="6"/><circle cx="91" cy="18" r="6"/><circle cx="159" cy="71" r="6"/><circle cx="200" cy="24" r="6"/></svg>
+<h3 data-en="Multi-Drone Mapping">다중 드론 협력</h3>
+<p data-en="Merge observations from several drones into a shared map.">여러 드론이 서로 다른 시점에서 수집한 정보를 모아 하나의 지도를 만듭니다.</p>
+</article>
+</div></section>
+</main>
+<footer>ETRI · Autonomous Flight Laboratory</footer>
+<script>
+const toggle = document.querySelector('button')
+const labels = document.querySelectorAll('[data-en]')
+for (const label of labels) label.dataset.ko = label.textContent
+toggle.onclick = () => {
+  const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko'
+  document.documentElement.lang = lang
+  toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
+  for (const label of labels) label.textContent = label.dataset[lang]
+}
+</script>
+</html>
