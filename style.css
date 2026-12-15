@@ -92,6 +92,7 @@ h2{font-size:28px}
 #members [data-person],#members span{color:var(--title);font-weight:bold}
 #members .role{margin:0;font-size:14px;font-weight:600;color:var(--accent);line-height:1.5;text-wrap:balance}
 #members .interests{list-style:none;padding:0;margin:2px 0 0;line-height:1.6;word-break:keep-all;text-wrap:balance;color:var(--secondary);font-size:14px}
+#members .interests li:first-child{color:var(--title);font-weight:600;margin-bottom:2px}
 #filters{flex-wrap:wrap;margin:24px 0;justify-content:start}
 select,#reset{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--control);border-radius:7px;padding:8px}
 output{margin-left:auto}
