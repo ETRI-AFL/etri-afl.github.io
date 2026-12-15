@@ -55,16 +55,15 @@ nav a:not(.brand){width:30%;text-align:center;font-size:14px}
 #members{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
 #members div,#filters{display:flex;align-items:center;justify-content:space-between;gap:10px}
 #members div{background:#181f30;padding:15px;border-radius:10px}
-#members a:first-child,#papers>div>a{color:white;font-weight:bold}
-#members a:last-child,#papers div div{font-size:14px}
+#members a:first-child,#papers>div>a:first-child{color:white;font-weight:bold}
+#members a:last-child,#papers>div>a:last-child{font-size:14px}
 #filters{flex-wrap:wrap;margin:24px 0;justify-content:start}
 select,#reset{font:inherit;color:inherit;background:#181f30;border:1px solid #445169;border-radius:7px;padding:8px}
 output{margin-left:auto}
 #papers h3{color:#63ceff;font-size:26px;margin-top:32px}
 #papers>div{padding:22px 0;border-bottom:1px solid #29354b;overflow-wrap:anywhere}
-#papers>div>a{font-size:19px;line-height:1.45}
+#papers>div>a:first-child{font-size:19px;line-height:1.45}
 #papers p{margin:4px 0}
-#papers div div{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
 main a:hover{text-decoration:underline}
 @media(max-width:760px){
 nav{flex-wrap:wrap;height:auto;padding:12px 0;justify-content:space-between;gap:10px 0}

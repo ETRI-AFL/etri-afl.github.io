@@ -56,14 +56,9 @@ function renderPapers() {
     }
     const row = document.createElement('div')
     const record = ksp + 'article/read?id=' + p.id
-    const doi = 'https://doi.org/' + p.doi
-    const links = document.createElement('div')
-    if (p.id) links.append(element('a','ETRI KSP ↗',record))
-    if (p.doi) links.append(element('a','DOI ↗',doi))
-    if (p.url) links.append(element('a','ICLR ↗',p.url))
-    links.append(element('a','Google Scholar ↗','https://scholar.google.com/scholar?q=' + encodeURIComponent('"' + p.title + '"')))
-    row.append(element('a',p.title,p.url || (p.doi ? doi : record)),element('p',p.authors),
-      element('p',p.date.replace('/','.') + ' · ' + p.venue),links)
+    row.append(element('a',p.title,record),element('p',p.authors),
+      element('p',p.date.replace('/','.') + ' · ' + p.venue),
+      element('a',local('ETRI KSP에서 보기 ↗', 'View on ETRI KSP ↗'),record))
     papers.append(row)
   }
 }
