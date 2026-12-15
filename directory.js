@@ -46,6 +46,9 @@ toggle.onclick = () => {
   document.title = 'ETRI-AFL · ' + (lang === 'ko' ? '자율비행연구실' : 'Autonomous Flight Laboratory')
   toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
   for (const label of labels) label.textContent = label.dataset[lang]
+  for (const portrait of document.querySelectorAll('#members .portrait')) {
+    portrait.setAttribute('aria-label', portrait.nextElementSibling.textContent + ' · ETRI KSP')
+  }
   filterPapers()
   updateProjects()
 }
