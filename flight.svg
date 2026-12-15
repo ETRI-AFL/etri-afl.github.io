@@ -1,16 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
-<defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11347e"/><stop offset=".48" stop-color="#64ceff"/><stop offset=".71" stop-color="#ffdaa5"/></linearGradient>
- <g id="arm"><path d="M1 4L69 -8V-20" stroke="#091935" stroke-width="9"/><ellipse cx="69" cy="-21" rx="37" ry="2.8" fill="#081731"/><path d="M64 -10h10" stroke="#42ffd0" stroke-width="3"/></g>
-</defs>
-<path fill="url(#sky)" d="M0 0h300v300H0z"/>
-<circle cx="199" cy="166" r="33" fill="#fff6cd"/>
-<path fill="#6596bf" d="M0 133l41 24 34-12 70 47 32-17 25 7 64-45 34 16v150H0"/>
-<path fill="#285285" d="M0 161l45 15 17-6 99 50 90-37 49-12v129H0"/>
-<path fill="#10274e" d="M0 183l143 60 54-13 103-42v112H0"/>
-<path d="M85 300Q82 278 156 258T138 230Q108 226 159 215" fill="none" stroke="#7fe5ff" stroke-width="2" stroke-dasharray="5 4"/>
-<g transform="translate(145 116) rotate(-9)">
-<use href="#arm"/><use href="#arm" transform="scale(-1 1)"/>
-<g fill="#091935"><rect x="-32" y="-10" width="64" height="24" rx="11"/><path d="M-22 8l-14 23h6l15-23M22 8l14 23h-6L15 8"/><circle cy="18" r="11"/></g>
-<circle cy="18" r="6" fill="#459bd5"/><circle cy="18" r="3" fill="#0e2041"/><path d="M-14 -4h28" stroke="#a7efff" stroke-width="2"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <rect width="80" height="80" rx="17" fill="#092f4d"/>
+  <g transform="translate(4 10) scale(.9)">
+  <path fill="#ffffff" d="M4 55 33 9Q38.5 0 43.5 9L51.1 24.5 40.4 29.3 37.4 22.9 25.7 41.3ZM44.9 43.3 56.3 37.9 65.5 56H50.9Z"/>
+  <path fill="#65ead2" d="M4 61Q37 30 78 20L58.5 40.7 60.7 31.7Q30 43.7 4 61Z"/>
+  </g>
+</svg>
