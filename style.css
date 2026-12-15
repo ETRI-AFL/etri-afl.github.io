@@ -93,7 +93,7 @@ h2{font-size:28px}
 select,#reset{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--control);border-radius:7px;padding:8px}
 output{margin-left:auto}
 main a:hover{text-decoration:underline}
-@media(max-width:760px){
+@media(max-width:880px){
 nav{flex-wrap:wrap;height:auto;padding:12px 0;justify-content:space-between;gap:10px 0}
 .brand{order:-2}
 .settings{order:-1}
@@ -137,14 +137,14 @@ select,#reset{font-size:14px;padding:7px}
 }
 header{position:sticky;top:0;z-index:2}
 html{scroll-padding-top:82px}
-@media(max-width:760px){html{scroll-padding-top:105px}}
+@media(max-width:880px){html{scroll-padding-top:105px}}
 
 .settings{display:flex;align-items:center;gap:10px}
 .settings select,.settings button{height:36px;font:inherit;font-size:14px;cursor:pointer}
 .settings select{padding:0 6px}
 .settings button{min-width:46px;padding:0 6px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media(min-width:761px) and (max-width:980px){
+@media(min-width:881px) and (max-width:1070px){
   nav{gap:12px;font-size:13px}
   .brand{font-size:17px;gap:5px}
   .brand svg{width:24px}
@@ -152,3 +152,23 @@ html{scroll-padding-top:82px}
 .overview{margin:24px 0}
 .overview img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;cursor:zoom-in}
 .overview figcaption{text-align:center;margin-top:8px;font-size:14px}
+#press{padding:46px 0;border-top:1px solid var(--line)}
+.coverage{margin:36px 0}
+.coverage h3{font-size:22px;text-wrap:balance}
+.coverage p{margin:8px 0 20px;font-size:16px}
+.coverage a{display:grid;grid-template-columns:106px 162px 1fr;align-items:baseline;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.coverage time,.interview span{color:var(--secondary);font-size:14px;font-variant-numeric:tabular-nums}
+.coverage span{font-size:14px}
+.coverage strong{color:var(--title)}
+.coverage a:hover{text-decoration:none}
+.coverage a:is(:hover,:focus-visible) strong{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.interview{background:var(--tint);border-left:3px solid var(--accent);padding:16px 20px}
+.interview a{display:block;margin-top:4px;font-weight:bold}
+@media(max-width:760px){
+  .coverage a{grid-template-columns:auto 1fr;gap:4px 14px}
+  .coverage strong{grid-column:1/-1}
+}
+@media(max-width:460px){
+  nav a:not(.brand){font-size:12px;letter-spacing:-.4px}
+  nav{width:95%}
+}
