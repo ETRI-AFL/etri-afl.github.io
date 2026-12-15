@@ -80,9 +80,12 @@ h2{font-size:28px}
 #work h2{margin-bottom:24px}
 #team{border-top:1px solid var(--line);padding:46px 0}
 #team p{font-size:15px}
-#members{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
-#members div,#filters{display:flex;align-items:center;justify-content:space-between;gap:10px}
-#members div{background:var(--panel);padding:15px;border-radius:10px}
+#members{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:12px;margin-top:24px}
+#filters{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#members div{display:flex;flex-direction:column;align-items:center;gap:5px;padding:14px 5px;text-align:center}
+#members .portrait{width:min(100%,168px)}
+#members img{width:min(100%,168px);display:block;height:auto;border-radius:50%;border:3px solid var(--ring);margin-bottom:8px}
+@media(max-width:450px){#members{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #members [data-person],#members span{color:var(--title);font-weight:bold}
 #members .interests:empty{display:none}
 #members .interests{margin:0;color:var(--secondary);font-size:14px}
