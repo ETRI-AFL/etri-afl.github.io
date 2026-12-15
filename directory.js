@@ -126,7 +126,6 @@ markSection()
 const detail = document.querySelector('#record-detail')
 const records = new Map([...document.querySelectorAll('.record[data-source]')].map(row => [row.dataset.source, row]))
 function openRecord(row) {
-  const [, kind, id] = row.dataset.source.match(/^([a-z]+)-(.+)$/)
   const section = row.closest('section')
   const category = categories.find(link => link.hash === '#' + section.id)
   document.querySelector('#detail-category').textContent = category.querySelector('span').textContent
@@ -138,13 +137,9 @@ function openRecord(row) {
     line.textContent = item.textContent
     meta.append(line)
   }
-  document.querySelector('#detail-source').href = 'https://ksp.etri.re.kr/ksp/' + kind + '/read?id=' + id
   detail.showModal()
 }
 for (const row of records.values()) row.onclick = () => openRecord(row)
 for (const button of document.querySelectorAll('.related')) {
   button.onclick = () => openRecord(records.get(button.dataset.record))
 }
-detail.addEventListener('close', () => {
-  if (!detail.open) document.querySelector('#detail-source').removeAttribute('href')
-})
