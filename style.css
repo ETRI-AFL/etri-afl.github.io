@@ -163,6 +163,7 @@ html{scroll-padding-top:82px}
 .coverage a:hover{text-decoration:none}
 .coverage a:is(:hover,:focus-visible) strong{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .interview{background:var(--tint);border-left:3px solid var(--accent);padding:16px 20px}
+.interview + .interview{margin-top:12px}
 .interview a{display:block;margin-top:4px;font-weight:bold}
 @media(max-width:760px){
   .coverage a{grid-template-columns:auto 1fr;gap:4px 14px}
