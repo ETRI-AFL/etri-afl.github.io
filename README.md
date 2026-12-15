@@ -23,3 +23,5 @@ index.html에서 연구자 이름 아래의 `<ul class="interests">`에 대표 �
 ## 로고
 
 헤더는 밝은 테마에서 `etri-afl.svg`, 어두운 테마에서 `etri-afl-dark.svg`를 사용합니다. 브라우저 탭에는 `flight.svg`, 모바일 홈 화면에는 `apple-touch-icon.png`를 사용합니다.
+
+ETRI 워드마크는 [ETRI 공식 CI](https://www.etri.re.kr/engcon/sub3/sub3_02.etri)의 AI 원본에서 변환한 벡터와 지정 RGB 색상(#0066A5, #F15A22)을 사용합니다. 오른쪽 AFL은 연구실 자체 디자인입니다.
