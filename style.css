@@ -275,3 +275,6 @@ select,#reset{font-size:14px;padding:7px}
 @media(max-width:380px){
   .head-contact{font-size:12px;letter-spacing:-.03em}
 }
+address a[href^="tel:"] bdi{white-space:nowrap}
+.lab-contact a[href^="tel:"] b{font-size:14px;color:white;margin-right:4px}
+.head-contact a[href^="tel:"] b{display:block;color:var(--secondary);font-size:13px}
