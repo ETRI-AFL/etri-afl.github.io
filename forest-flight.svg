@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" fill="none">
+<defs>
+  <linearGradient id="sky" x2=".2" y2="1">
+    <stop stop-color="#317798"/><stop offset=".55" stop-color="#abd5d3"/><stop offset=".8" stop-color="#ffe2ab"/>
+  </linearGradient>
+  <radialGradient id="haze"><stop stop-color="#fff5cc"/><stop offset=".46" stop-color="#ffdeab" stop-opacity=".51"/><stop offset="1" stop-color="#ffc69b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#285769"/><stop offset="1" stop-color="#61908b"/></linearGradient>
+  <linearGradient id="near" x2="0" y2="1"><stop stop-color="#103847"/><stop offset="1" stop-color="#082631"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#041c30"/><stop offset=".32" stop-color="#07263e" stop-opacity=".96"/><stop offset=".62" stop-color="#092a40" stop-opacity=".22"/><stop offset=".84" stop-color="#11283a" stop-opacity="0"/></linearGradient>
+  <linearGradient id="body" x2=".12" y2="1"><stop stop-color="#ffffff"/><stop offset=".49" stop-color="#d8e8ea"/><stop offset=".52" stop-color="#95adbd"/><stop offset="1" stop-color="#416079"/></linearGradient>
+  <path id="pine" d="M0 0l-4 24 2-1-7 18 4-2-10 18 6-2-9 18 7-3-13 22 17-5-3 5 8-3v11h4V89l12 5-4-6 14 4-14-23 7 3-10-19 7 4-10-19 5 2-8-19 3 3Z"/>
+  <g id="grove">
+    <use href="#pine" transform="translate(0 9) scale(.87)"/><use href="#pine" transform="translate(21 36) scale(.68)"/>
+    <use href="#pine" transform="translate(41 -17) scale(1.25)"/><use href="#pine" transform="translate(67 17) scale(.95)"/>
+    <use href="#pine" transform="translate(86 4) scale(1.07)"/><use href="#pine" transform="translate(113 29) scale(.8)"/>
+    <use href="#pine" transform="translate(126 8) scale(1.03)"/><use href="#pine" transform="translate(153 -7) scale(1.14)"/>
+    <use href="#pine" transform="translate(182 5) scale(1)"/><use href="#pine" transform="translate(200 21) scale(.9)"/>
+    <path d="M0 86H200V160H0Z"/>
+  </g>
+  <g id="wood"><use href="#grove"/><use href="#grove" x="198"/><use href="#grove" x="396"/><use href="#grove" x="594"/></g>
+  <g id="motor">
+    <ellipse rx="95" ry="7" stroke="#f5fffe" stroke-opacity=".65" fill="#f4fdff" fill-opacity=".17"/>
+    <path d="M-94 2Q-47 -6 0 -2L92 -2Q48 6 0 2Z" fill="#122535"/>
+    <path d="M-14 5L-8 -5H8L14 5V28L7 36H-9L-14 28Z" fill="#0b2031"/>
+    <path d="M-14 8H14V14H-14Z" fill="#ffb749"/><path d="M-12 20H12" stroke="#627f90" stroke-width="3"/>
+    <rect x="-8" y="30" width="16" height="4" fill="#7cfff2"/>
+  </g>
+  <g id="uav">
+    <path d="M-53 41L-159 16M19 42L168 17M-53 47L-196 -9M36 49L126 -10" stroke="#0b2030" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-53 36L-159 11M19 37L168 12M-53 42L-196 -14M36 44L126 -15" stroke="#4d6373" stroke-width="4"/>
+    <use href="#motor" transform="translate(-195 -31) scale(.82)"/><use href="#motor" transform="translate(126 -33) scale(.82)"/>
+    <use href="#motor" x="-161" y="-6"/><use href="#motor" x="169" y="-6"/>
+    <path d="M-49 51L-88 122H-112M45 51L85 122H111" stroke="#102535" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-124 122H-58M63 122H122" stroke="#152e40" stroke-linecap="round" stroke-width="7"/>
+    <rect x="-31" y="50" width="62" height="32" rx="9" fill="#0c1d2c"/>
+    <path d="M-78 33L-55 4L29 1L74 24L60 56L31 66H-47L-70 55Z" fill="url(#body)"/>
+    <path d="M-78 33L-44 36L-34 54L26 51L39 31L74 24L60 56L31 66H-47L-70 55Z" fill="#20374c"/>
+    <path d="M-41 38L34 34L25 54H-31Z" fill="#091b29"/><path d="M-26 43H15" stroke="#67ffe2" stroke-width="4"/>
+    <path d="M29 1L74 24L39 30Z" fill="#fff6e5"/>
+    <path d="M-59 11H-33L-53 30H-74Z" fill="#ffb345"/>
+    <rect x="-23" y="-19" width="43" height="24" rx="5" fill="#20374c"/><rect x="-23" y="-15" width="43" height="6" fill="#59d6de"/>
+    <rect x="-28" y="78" width="51" height="35" rx="8" fill="#193448" stroke="#455e71" stroke-width="3"/>
+    <circle cy="95" r="16" fill="#091925" stroke="#7895a4" stroke-width="3"/><circle cy="95" r="10" fill="#175577"/><circle cx="3" cy="92" r="4" fill="#a2ffff"/>
+  </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1600V620H0Z"/>
+<ellipse cx="1376" cy="223" rx="531" ry="347" fill="url(#haze)"/>
+<circle cx="1376" cy="223" r="74" fill="#fff6ce"/>
+<path d="M540 340L770 151L828 204L915 176L1053 275L1150 203L1233 243L1334 195L1469 280L1600 181V620H540Z" fill="#84aeb2" opacity=".76"/>
+<path d="M340 321L805 226L970 292L1073 265L1210 322L1303 288L1400 270L1600 168V620H340Z" fill="#518290"/>
+<path d="M280 256L650 147L1140 361L1270 389L1600 267V620H280Z" fill="url(#ridge)"/>
+<use href="#wood" transform="matrix(.65 .25 0 .73 633 141)" fill="#29596b"/>
+<use href="#wood" transform="matrix(.64 -.23 0 .7 1110 396)" fill="#325e68"/>
+<path d="M420 312L778 282L1220 463L1600 312V620H420Z" fill="url(#near)"/>
+<use href="#wood" transform="matrix(.87 .32 0 1.1 570 115)" fill="#163f50"/>
+<use href="#wood" transform="matrix(.84 -.34 0 1.14 1000 471)" fill="#143e45"/>
+<path d="M659 620L981 490L1122 516L1600 284V620Z" fill="#092a36"/>
+<use href="#wood" transform="matrix(.9 -.42 0 1.53 1038 485)" fill="#092a36"/>
+<use href="#wood" transform="matrix(1.2 .36 0 1.88 255 183)" fill="#072638"/>
+<path d="M1120 238L928 509L1400 474Z" fill="#4dfdec" opacity=".09"/>
+<g transform="translate(900 327) skewY(-4)" stroke="#6cfff0" stroke-width="1.5" opacity=".68" stroke-dasharray="2 5">
+<path id="scan" d="M0 129Q90 72 195 136T455 86"/>
+<use href="#scan" y="9" x="5"/><use href="#scan" y="18" x="10"/><use href="#scan" y="27" x="15"/><use href="#scan" y="36" x="20"/><use href="#scan" y="45" x="25"/><use href="#scan" y="54" x="30"/><use href="#scan" y="63" x="35"/><use href="#scan" y="72" x="40"/><use href="#scan" y="81" x="45"/>
+</g>
+<path d="M538 580C632 376 814 510 865 397S899 236 1120 238" stroke="#80fff4" stroke-width="2.6" stroke-dasharray="9 9"/>
+<g fill="#79ffea" stroke="#127286" stroke-width="4"><circle cx="865" cy="397" r="8"/><circle cx="956" cy="254" r="8"/></g>
+<use href="#uav" transform="translate(1110 160) rotate(-6) scale(.88)"/>
+<path fill="url(#shade)" d="M0 0H1600V620H0Z"/>
+</svg>

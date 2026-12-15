@@ -22,9 +22,6 @@ function selectResearcher(id = '') {
   filterPapers()
 }
 
-for (const link of document.querySelectorAll('a[href="#publications"]')) {
-  link.addEventListener('click', () => selectResearcher(link.dataset.person))
-}
 document.querySelector('#reset').onclick = () => selectResearcher()
 author.onchange = year.onchange = filterPapers
 document.querySelector('#filters').hidden = false
@@ -67,3 +64,35 @@ themeSelector.onchange = () => {
     // The current page still works when browser storage is disabled.
   }
 }
+
+// Keep direct links and browser history working when switching collections.
+const categories = [...document.querySelectorAll('.jump a')]
+function showCollection(hash) {
+  const selected = categories.find(link => link.hash === hash) || categories[0]
+  for (const link of categories) {
+    const current = link === selected
+    document.querySelector(link.hash).hidden = !current
+    if (current) link.setAttribute('aria-current', 'true')
+    else link.removeAttribute('aria-current')
+  }
+}
+showCollection(location.hash)
+for (const link of document.querySelectorAll('a[href^="#"]')) {
+  if (categories.some(item => item.hash === link.hash)) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      if (link.hash === '#publications') selectResearcher(link.dataset.person)
+      if (location.hash !== link.hash) history.pushState(null, '', link.hash)
+      showCollection(link.hash)
+      if (!link.closest('.jump')) document.querySelector('.jump [aria-current]').focus({preventScroll:true})
+      document.querySelector('#work').scrollIntoView()
+    })
+  }
+}
+window.addEventListener('hashchange', () => {
+  if (categories.some(item => item.hash === location.hash)) {
+    showCollection(location.hash)
+    document.querySelector('#work').scrollIntoView()
+  }
+})

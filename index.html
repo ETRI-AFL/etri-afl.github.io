@@ -25,12 +25,9 @@
 <a class="brand" href="#about"><svg width="32" viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M0 27 18 2l18 25-18-12Z M10 28l8-9 8 9-8-3Z"/></svg> ETRI-AFL</a>
 <a href="#about" data-en="About">연구실 소개</a>
 <a href="#research" data-en="Research">연구 분야</a>
-<a href="#press" data-en="Press">언론보도</a>
-<a href="#work" data-en="Work">연구 성과</a>
-<a href="#projects" data-en="Projects">과제</a>
-<a href="#publications" data-en="Papers">논문</a>
 <a href="#team" data-en="Team">구성원</a>
-<a href="#alumni" data-en="Alumni">동문</a>
+<a href="#work" data-en="Outputs">연구 성과</a>
+<a href="#press" data-en="Press">언론보도</a>
 <div class="settings">
 <select id="theme" aria-label="화면 테마 / Theme">
 <option value="auto" data-en="◐ System">◐ 자동</option>
@@ -42,28 +39,33 @@
 </nav></header>
 <main id="about">
 <section class="intro">
-<div class="profile">
-<img src="flight.svg" width="204" height="204" alt="">
-<h1>ETRI-AFL</h1>
-<div data-en="Autonomous Flight Laboratory">자율비행연구실</div>
-<a href="https://www.etri.re.kr/" data-en="ETRI">한국전자통신연구원</a>
+<div class="hero-copy">
+<a class="institute" href="https://www.etri.re.kr/" data-en="Electronics and Telecommunications Research Institute">한국전자통신연구원</a>
+<h1 data-en="Autonomous Flight Laboratory">자율비행연구실</h1>
+<p data-en="We develop drones that navigate dense forests, share maps and work together to find missing people.">나무 사이를 스스로 비행하고, 지도를 공유하며, 함께 실종자를 찾는 드론을 연구합니다.</p>
+<div class="hero-links">
+<a href="#research" data-en="Explore research">연구 분야 보기</a>
+<a href="#publications" data-en="Papers">논문 보기</a>
 </div>
-<div>
-<small>ABOUT THE LAB</small>
-<h2 data-en="Autonomous Flight Laboratory">자율비행연구실</h2>
-<p data-en="How can drones help find someone lost in a forest? At ETRI, we study how drones can navigate between trees and work together to search a wide area.">숲에서 길을 잃은 사람을 찾을 때 드론은 어떤 도움을 줄 수 있을까요? 한국전자통신연구원 자율비행연구실은 드론이 나무 사이를 스스로 비행하고, 여러 대가 협력해 넓은 지역을 수색하는 기술을 연구합니다.</p>
-<p data-en="Each drone maps its surroundings as it flies. Our system combines these maps into a single 3D view and highlights possible sightings in camera footage for the search team to review.">드론은 비행하면서 각자 주변의 지도를 만듭니다. 자율수색 시스템은 이 지도들을 하나의 3차원 지도로 합치고, 카메라 영상에서 사람을 발견하면 수색팀이 확인할 수 있도록 알려줍니다.</p>
 </div>
 </section>
 <section id="research">
 <small>RESEARCH</small>
 <h2 data-en="Research Areas">연구 분야</h2>
+<div class="overview-layout">
 <figure class="overview">
 <a href="lab-overview.webp" target="_blank" rel="noopener">
 <img src="lab-overview.webp" width="2400" height="1849" alt="자율비행 드론 시스템 구성과 활용 분야 / Autonomous drone system and applications">
 <figcaption data-en="Autonomous flight technology and applications · View full image (Korean)">자율비행 드론 시스템과 활용 분야 · 크게 보기</figcaption>
 </a>
 </figure>
+<div class="research-copy">
+<h3 data-en="How do drones search beneath a forest canopy?">울창한 숲속에서 드론은 어떻게 사람을 찾을까요?</h3>
+<p data-en="Each drone measures the distance to nearby trees and builds a map as it flies. Even under weak GPS signals, it estimates its position and plans a route through gaps in the forest.">드론은 나무까지의 거리를 측정해 주변 지도를 만듭니다. GPS 신호가 약한 숲에서도 자신의 위치를 추정하고 나무 사이로 지나갈 길을 찾습니다.</p>
+<p data-en="The drones split up the search area and combine their observations into one 3D map. When a camera spots a possible match, the team can review the image and its location together.">여러 드론이 수색 구역을 나눠 맡고 각자 만든 지도를 하나의 3차원 지도로 합칩니다. 사람이 보이는 장면은 위치와 함께 수색팀에 전달합니다.</p>
+</div>
+</div>
+<h3 class="tech-heading" data-en="Core technologies">핵심 요소기술</h3>
 <p class="research-note" data-en="Select a technology to explore a forest search scenario. The diagrams are illustrative.">기술을 선택하면 숲속 수색에서 어떻게 쓰이는지 개념도로 볼 수 있습니다.</p>
 <div class="explorer">
 <article id="tech-1">
@@ -156,242 +158,152 @@
 </article>
 </div>
 </section>
-<section id="press">
-  <small>IN THE NEWS</small>
-  <h2 data-en="Media Coverage">언론보도</h2>
-  <div class="coverage">
-    <h3 data-en="Five drones search together at Hanbat Arboretum">한밭수목원에서 드론 5대 동시 수색</h3>
-    <p data-en="On November 3, 2026, five drones divided the search area at Hanbat Arboretum in Daejeon. The team demonstrated how to locate people and belongings in a simulated forest search.">2026년 11월 3일 대전 한밭수목원에서 드론 5대가 구역을 나눠 동시에 비행하며 사람과 유류품을 찾는 모의 수색을 진행했습니다.</p>
-    <div class="press-count" data-en="14 articles">보도 14건</div>
-    <a href="https://tjmbc.co.kr/NewsArticle/875289" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2026-11-25">2026.11.25</time>
-      <span data-en="Daejeon MBC · KO">대전MBC</span>
-      <strong data-en="AI drones navigate forests without GPS to search for missing people">“GPS 없어도 숲속 누비며 수색”⋯실종자 찾는 AI 드론</strong>
-    </a>
-    <a href="https://news.sbs.co.kr/english/article.do?news_id=N1008862757" target="_blank" rel="noopener" hreflang="en">
-      <time datetime="2026-11-25">2026.11.25</time>
-      <span data-en="SBS News · EN">SBS 뉴스 · 영문</span>
-      <strong data-en="Advanced Autonomous Drone Tech Found Missing Persons Deep in Forests Without GPS">GPS 없이 깊은 숲을 수색하는 자율비행 드론 기술</strong>
-    </a>
-    <a href="https://www.k-ainews.com/news/articleView.html?idxno=12131" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2026-11-25">2026.11.25</time>
-      <span data-en="Korea AI News · KO">한국인공지능신문</span>
-      <strong data-en="ETRI demonstrates five-drone search ahead of planned police handover">ETRI, 드론 5대 자율비행으로 숲속 실종자 찾는다…연말 경찰청 이관</strong>
-    </a>
-    <details>
-      <summary><span data-en="Show 11 more">기사 11건 더 보기</span><span data-en="Show fewer">접기</span></summary>
-      <a href="https://www.yna.co.kr/view/AKR20261124082500063" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="Yonhap · KO">연합뉴스</span>
-        <strong data-en="Five autonomous drones search forests to save time in rescue operations">‘5대 자율비행 드론’ 띄워 숲속 실종자 찾는다…골든타임 확보</strong>
-      </a>
-      <a href="https://www.newsis.com/view/NISX20261124_0003880656" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="Newsis · KO">뉴시스</span>
-        <strong data-en="ETRI develops a five-drone system to speed up forest searches">숲속 실종자 수색 빨라진다…ETRI, 드론 5대 동시 수색기술 개발</strong>
-      </a>
-      <a href="https://www.etnews.com/20261124000501" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="ETNews · KO">전자신문</span>
-        <strong data-en="ETRI demonstrates a fleet of autonomous drones for forest search">자율비행 드론 편대로 숲속 실종자 찾는다…ETRI, 기술 실증 성공</strong>
-      </a>
-      <a href="https://dongascience.com/ko/news/81037" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="DongA Science · KO">동아사이언스</span>
-        <strong data-en="Five drones search without GPS to help find missing people sooner">GPS 없는 숲속 수색 나선 드론 5대…“실종자 조기 발견 도울 것”</strong>
-      </a>
-      <a href="https://www.news1.kr/local/daejeon-chungnam/6363986" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="News1 · KO">뉴스1</span>
-        <strong data-en="ETRI tests mobile control of five autonomous search drones">자율비행 드론 5대로 실종자 찾는다…ETRI, 이동관제 실증 성공</strong>
-      </a>
-      <a href="https://www.newspim.com/news/view/20261124000300" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="NewsPim · KO">뉴스핌</span>
-        <strong data-en="Five autonomous drones search forests for missing people">ETRI, 드론 5대 자율비행 수색…숲속 실종자 찾는다</strong>
-      </a>
-      <a href="https://biz.heraldcorp.com/article/10946881" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="Herald Business · KO">헤럴드경제</span>
-        <strong data-en="ETRI tests five drones in forests without GPS coverage">“GPS 안 터지는 숲속도 척척”…ETRI, 드론 5대로 실종자 찾는다</strong>
-      </a>
-      <a href="https://www.ccnnews.co.kr/news/articleView.html?idxno=418271" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="Chungcheong News · KO">충청뉴스</span>
-        <strong data-en="ETRI deploys five autonomous drones simultaneously in a forest search trial">ETRI, 5대 자율비행 드론 동시 투입 숲속 실종자 찾는다</strong>
-      </a>
-      <a href="https://www.e4ds.com/sub_view.asp?idx=24208" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="e4ds News · KO">e4ds 뉴스</span>
-        <strong data-en="ETRI coordinates five drones in a search for missing people">ETRI, 드론 5대 동시 자율비행으로 숲속 실종자 수색</strong>
-      </a>
-      <a href="https://www.epnc.co.kr/news/articleView.html?idxno=410202" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="TechWorld · KO">테크월드</span>
-        <strong data-en="Five autonomous drones take flight for forest searches">ETRI, 5대 자율비행 드론 띄워 숲속 실종자 찾는다</strong>
-      </a>
-      <a href="https://industryjournal.co.kr/news/248245" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2026-11-24">2026.11.24</time>
-        <span data-en="Industry Journal · KO">산업종합저널</span>
-        <strong data-en="SLAM and AI help five drones search woodland">ETRI, 숲속서 드론 5대 자율수색…SLAM·AI로 실종자 찾는다</strong>
-      </a>
-    </details>
-  </div>
-  <div class="coverage">
-    <h3 data-en="Autonomous search drones at TechBiz Korea 2026">테크비즈코리아 2026 실종자 수색 드론 출품</h3>
-    <p data-en="ETRI presented its autonomous drone system for missing person searches at TechBiz Korea 2026.">테크비즈코리아 2026에 출품한 자율수색 드론 시스템을 소개한 기사입니다.</p>
-    <div class="press-count" data-en="1 article">보도 1건</div>
-    <a href="https://www.etnews.com/20260324000016" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2026-03-24">2026.03.24</time>
-      <span data-en="ETNews · KO">전자신문</span>
-      <strong data-en="TechBiz Korea 2026: ETRI’s autonomous search drone system">[테크비즈코리아 2026]〈15〉한국전자통신연구원(ETRI)</strong>
-    </a>
-  </div>
-  <div class="coverage">
-    <h3 data-en="Three-drone field trial at Jaun-dae Solbat Park">자운대 솔밭공원에서 드론 3대 자율비행 실증</h3>
-    <p data-en="On November 6, 2024, the team tested three drones in a simulated search at Solbat Park. The drones mapped their surroundings and navigated through trees with limited GPS reception.">2024년 11월 6일 자운대 솔밭공원에서 실제 수색 환경을 모사해 드론 3대가 GPS 신호가 약한 숲에서 주변 지도를 만들며 비행하는 기술을 시험했습니다.</p>
-    <div class="press-count" data-en="7 articles">보도 7건</div>
-    <a href="https://www.yna.co.kr/view/AKR20241211086600063" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2024-12-11">2024.12.11</time>
-      <span data-en="Yonhap · KO">연합뉴스</span>
-      <strong data-en="Drones search for missing people in forests without GPS reception">GPS 안 잡히는 숲속에서도 드론이 실종자 찾는다</strong>
-    </a>
-    <a href="https://www.dongascience.com/en/news/68936" target="_blank" rel="noopener" hreflang="en">
-      <time datetime="2024-12-11">2024.12.11</time>
-      <span data-en="DongA Science · EN">동아사이언스 · 영문</span>
-      <strong data-en="Autonomous Drone Successfully Conducts Search for Missing Persons Without GPS">GPS 없이 실종자 수색에 성공한 자율비행 드론</strong>
-    </a>
-    <a href="https://www.etnews.com/20241211000146" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2024-12-11">2024.12.11</time>
-      <span data-en="ETNews · KO">전자신문</span>
-      <strong data-en="Autonomous flight technology for searches in dense forests">ETRI, 복잡한 숲속 실종자 찾는 ‘드론 자율비행’ 기술 구현</strong>
-    </a>
-    <details>
-      <summary><span data-en="Show 4 more">기사 4건 더 보기</span><span data-en="Show fewer">접기</span></summary>
-      <a href="https://biz.chosun.com/science-chosun/technology/2024/12/11/EWH3KMKL2ZAM3OMQJD5EFFHULI/" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-12-11">2024.12.11</time>
-        <span data-en="ChosunBiz · KO">조선비즈</span>
-        <strong data-en="Autonomous drones aim to save critical time in forest searches">숲속 누비는 자율비행 드론…실종자 수색 ‘골든 타임’ 지킨다</strong>
-      </a>
-      <a href="https://news.tvchosun.com/site/data/html_dir/2024/12/11/2024121190075.html" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-12-11">2024.12.11</time>
-        <span data-en="TV Chosun · KO">TV조선</span>
-        <strong data-en="Autonomous drones help search teams make the most of the first hours">드론 자율주행으로 숲속 실종자도 찾는다…“수색 골든 타임 확보”</strong>
-      </a>
-      <a href="https://www.cctoday.co.kr/news/articleView.html?idxno=2205214" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-12-11">2024.12.11</time>
-        <span data-en="Chungcheong Today · KO">충청투데이</span>
-        <strong data-en="Searching forests for missing people with drones">드론으로 숲속 실종자 찾는다</strong>
-      </a>
-      <a href="https://www.donga.com/news/Society/article/all/20241211/130618414/1" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-12-11">2024.12.11</time>
-        <span data-en="Dong-A Ilbo · KO">동아일보</span>
-        <strong data-en="ETRI uses autonomous flight to search forests for missing people">ETRI “드론 자율비행 기술로 숲속 실종자 찾는다”</strong>
-      </a>
-    </details>
-  </div>
-  <div class="coverage">
-    <h3 data-en="Drone detection research and technology transfer">드론 탐지·추적 기술 개발과 기술이전</h3>
-    <p data-en="In August 2024, ETRI announced the transfer of its drone detection technology to Samjung Solution. The coverage includes comments from Jihun Cha, then head of the Autonomous Flight Research Section.">2024년 8월 ETRI는 드론 탐지·추적 기술을 삼정솔루션에 이전했다고 발표했습니다. 당시 자율비행연구실장이었던 차지훈 연구원이 기술의 활용 분야를 설명했습니다.</p>
-    <div class="press-count" data-en="9 articles">보도 9건</div>
-    <a href="https://www.tjb.co.kr/news07/reporter/view/id/70300/version/1" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2024-08-21">2024.08.21</time>
-      <span data-en="TJB · KO">TJB 대전방송</span>
-      <strong data-en="TJB reports on ETRI’s drone tracking demonstration">ETRI 불법 드론 최대 3km부터 추적해 ‘강제로 추락’</strong>
-    </a>
-    <a href="https://www.yna.co.kr/view/AKR20240820074900063" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2024-08-20">2024.08.20</time>
-      <span data-en="Yonhap · KO">연합뉴스</span>
-      <strong data-en="ETRI transfers its drone detection technology to industry">전자통신연구원, 불법 드론 탐지기술 개발…기술이전</strong>
-    </a>
-    <a href="https://www.newsis.com/view/NISX20240820_0002855759" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2024-08-20">2024.08.20</time>
-      <span data-en="Newsis · KO">뉴시스</span>
-      <strong data-en="ETRI’s drone detection and tracking technology nears commercialization">ETRI, 불법 드론 탐지·추적 기술 개발…“상용화 눈앞”</strong>
-    </a>
-    <details>
-      <summary><span data-en="Show 6 more">기사 6건 더 보기</span><span data-en="Show fewer">접기</span></summary>
-      <a href="https://www.etnews.com/20240820000087" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-08-20">2024.08.20</time>
-        <span data-en="ETNews · KO">전자신문</span>
-        <strong data-en="ETRI develops technology to detect and track drones up to 5 km away">ETRI, 불법 드론 위협 완전 차단…5㎞ 탐지·추적 기술 개발</strong>
-      </a>
-      <a href="https://zdnet.co.kr/view/?no=20240820202409" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-08-20">2024.08.20</time>
-        <span data-en="ZDNet Korea · KO">지디넷코리아</span>
-        <strong data-en="ETRI and Samjung Solution register drone detection technology for public procurement">ETRI-삼정솔루션, 5㎞ 내 소형드론 탐지 솔루션 조달청 ‘등록’</strong>
-      </a>
-      <a href="https://www.pressian.com/pages/articles/2024082014004350376" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-08-20">2024.08.20</time>
-        <span data-en="Pressian · KO">프레시안</span>
-        <strong data-en="ETRI brings drone tracking research into practical use">불법 드론 꼼짝 마! …ETRI, 최첨단 추적 기술 실용화</strong>
-      </a>
-      <a href="https://biz.heraldcorp.com/article/3456924" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-08-20">2024.08.20</time>
-        <span data-en="Herald Business · KO">헤럴드경제</span>
-        <strong data-en="ETRI develops detection and tracking technology for unauthorized drones">“불법 드론 위협 원천봉쇄” ETRI, 탐지 추적기술 개발</strong>
-      </a>
-      <a href="https://idailynews.co.kr/article/etri-%EB%B6%88%EB%B2%95%EB%93%9C%EB%A1%A0-%ED%83%90%EC%A7%80%EA%B8%B0%EC%88%A0-%EC%95%88%ED%8B%B0-%EB%93%9C%EB%A1%A0%EA%B8%B0%EC%97%85-%EC%82%BC%EC%A0%95%EC%86%94%EB%A3%A8%EC%85%98%EC%97%90-%EC%9D%B4%EC%A0%84-00149f24a2482f0dd6cf" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-08-20">2024.08.20</time>
-        <span data-en="Daily News · KO">데일리뉴스</span>
-        <strong data-en="ETRI transfers detection technology to Samjung Solution">ETRI 불법드론 탐지기술, 안티 드론기업 삼정솔루션에 이전</strong>
-      </a>
-      <a href="https://www.dongascience.com/ko/news/67055" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2024-08-20">2024.08.20</time>
-        <span data-en="DongA Science · KO">동아사이언스</span>
-        <strong data-en="Research on preventing criminal misuse of drones">테러·범죄 악용되는 불법 드론 ‘꼼짝마’</strong>
-      </a>
-    </details>
-  </div>
-  <div class="coverage">
-    <h3 data-en="Police Lab · Small drones for patrol vehicles">폴리스랩 · 순찰차 탑재형 소형 드론</h3>
-    <p data-en="In 2018, Jihun Cha’s team at ETRI announced plans for small drones to help police document incidents. The 2021 article covers the wider Police Lab program, including the patrol vehicle drone.">2018년 ETRI 차지훈 연구팀은 경찰이 사고 현장을 촬영할 수 있도록 순찰차에 탑재하는 소형 드론 개발에 착수했습니다. 2021년 기사는 순찰차 동행 드론을 포함한 폴리스랩 사업의 성과를 다룹니다.</p>
-    <div class="press-count" data-en="5 articles">보도 5건</div>
-    <a href="https://v.daum.net/v/c7dpRuMT9a" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2021-04-06">2021.04.06</time>
-      <span data-en="iNews24 via Daum · KO">아이뉴스24 · 다음</span>
-      <strong data-en="Patrol vehicle drones and video calls feature in Police Lab’s work">‘순찰차 동행 드론’, ‘보이는 112’…과학치안 레벨업된다</strong>
-    </a>
-    <a href="https://www.yna.co.kr/view/AKR20180802062300017" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2018-08-02">2018.08.02</time>
-      <span data-en="Yonhap · KO">연합뉴스</span>
-      <strong data-en="Police plan patrol vehicle drones and lightweight folding shields">경찰 순찰차 탑재 드론·접이식 초경량 방패 만든다</strong>
-    </a>
-    <a href="https://www.viva100.com/article/201808024099815?site_preference=normal" target="_blank" rel="noopener" hreflang="ko">
-      <time datetime="2018-08-02">2018.08.02</time>
-      <span data-en="Bridge Economy · KO">브릿지경제</span>
-      <strong data-en="Patrol vehicle drones planned for filming traffic accidents and congestion">2020년 경찰차 탑재용 드론 개발… 교통사고·교통정체 현장 촬영</strong>
-    </a>
-    <details>
-      <summary><span data-en="Show 2 more">기사 2건 더 보기</span><span data-en="Show fewer">접기</span></summary>
-      <a href="https://www.etoday.co.kr/news/view/1648455" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2018-08-02">2018.08.02</time>
-        <span data-en="EToday · KO">이투데이</span>
-        <strong data-en="Science ministry and police announce patrol vehicle drone project">과기부·경찰청, 순찰차 탑재 드론·접이식 초경량 방패 만든다</strong>
-      </a>
-      <a href="https://www.newspim.com/news/view/20180802000261" target="_blank" rel="noopener" hreflang="ko">
-        <time datetime="2018-08-02">2018.08.02</time>
-        <span data-en="NewsPim · KO">뉴스핌</span>
-        <strong data-en="Drones proposed to prevent secondary crashes on highways">고속도로에 2차사고 막도록 드론 띄운다…성범죄 상담 AI챗봇도 개발</strong>
-      </a>
-    </details>
-  </div>
-  <aside class="interview">
-    <span data-en="ETRI Webzine · Interview · October 2024">ETRI 웹진 · 연구실 인터뷰 · 2024년 10월</span>
-    <a href="https://www.etri.re.kr/webzine/202410/sub02.html" target="_blank" rel="noopener" hreflang="ko" data-en="How autonomous drones help search for missing people · Interview with Jihun Cha (Korean)">실종자 수색 돕는 드론 자율비행 기술의 등장 · 차지훈 연구원</a>
-  </aside>
-  <aside class="interview">
-    <span data-en="ETRI Webzine · April 2019 · Jihun Cha, then head of the Autonomous Navigation Research Group">ETRI 웹진 · 2019년 4월 · 당시 무인자율운행연구그룹 차지훈 그룹장</span>
-    <a href="https://www.etri.re.kr/webzine/20190426/sub02.html" target="_blank" rel="noopener" hreflang="ko" data-en="Giving drones intelligence for smarter, safer flight (Korean)">똑똑하고 안전한 비행을 위해 드론에 지능을 불어 넣는 연구</a>
-  </aside>
+<section id="team">
+<small>TEAM</small>
+<h2 data-en="Team">구성원</h2>
+<a class="side-link" href="#alumni" data-en="Alumni">동문</a>
+<div id="members">
+<ul class="member-group leadership">
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/c8b2c225-5b04-44a3-9666-11e4fd31bf99" target="_blank" rel="noopener" aria-label="최상혁 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/sanghyouk-choi.webp"></a><a data-person="c8b2c225-5b04-44a3-9666-11e4fd31bf99" href="#publications" data-en="Sanghyouk Choi">최상혁</a>
+<p class="role" data-en="Lab Head">실장</p>
+<ul class="interests">
+  <li data-en="Sensor Fusion">센서 융합</li>
+  <li data-en="Object Tracking">객체 추적</li>
+  <li data-en="Terrain Mapping">지형 매핑</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/a48bfe14-5364-4fd8-b827-3fb365723146" target="_blank" rel="noopener" aria-label="김덕윤 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/deokyun-kim.webp"></a><a data-person="a48bfe14-5364-4fd8-b827-3fb365723146" href="#publications" data-en="Deokyun Kim">김덕윤</a>
+<p class="role" data-en="CTO">CTO</p>
+<ul class="interests">
+  <li data-en="Visual Perception">시각 인지</li>
+  <li data-en="Generative Models">생성 모델</li>
+  <li data-en="Object Detection">객체 탐지</li>
+</ul>
+</li>
+</ul>
+<ul class="member-group principal">
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/b50704d9-f454-4791-94f0-de3edeb8d2db" target="_blank" rel="noopener" aria-label="기명석 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/myungseok-ki.webp"></a><a data-person="b50704d9-f454-4791-94f0-de3edeb8d2db" href="#publications" data-en="Myungseok Ki">기명석</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="Visual Perception">시각 인지</li>
+  <li data-en="EO/IR Image Classification">EO/IR 영상 분류</li>
+  <li data-en="Open-Vocabulary Object Detection">개방형 어휘 객체 탐지</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/a81fea43-b3bc-4ddf-b38b-803668df8ecd" target="_blank" rel="noopener" aria-label="김유경 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yookyung-kim.webp"></a><a data-person="a81fea43-b3bc-4ddf-b38b-803668df8ecd" href="#publications" data-en="Yookyung Kim">김유경</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="Visual Perception">시각 인지</li>
+  <li data-en="Semantic Segmentation">의미론적 분할</li>
+  <li data-en="Monocular Depth Estimation">단안 깊이 추정</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/17888469-bff8-4867-a4b2-df47037a3018" target="_blank" rel="noopener" aria-label="복윤수 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yunsu-bok.webp"></a><a data-person="17888469-bff8-4867-a4b2-df47037a3018" href="#publications" data-en="Yunsu Bok">복윤수</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="Autonomous Navigation">자율 항법</li>
+  <li data-en="SLAM">SLAM</li>
+  <li data-en="3D Map Visualization">3D 지도 시각화</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/9876082d-2bda-437e-9a99-9675cc875598" target="_blank" rel="noopener" aria-label="손지환 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/ji-hwan-son.webp"></a><a data-person="9876082d-2bda-437e-9a99-9675cc875598" href="#publications" data-en="Ji-Hwan Son">손지환</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="Sensor Fusion">센서 융합</li>
+  <li data-en="Camera–LiDAR Registration">카메라·라이다 정합</li>
+  <li data-en="Gimbal Control">짐벌 제어</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/68a920e7-8009-4384-9f2b-fbc6fa7e91ff" target="_blank" rel="noopener" aria-label="이인재 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/injae-lee.webp"></a><a data-person="68a920e7-8009-4384-9f2b-fbc6fa7e91ff" href="#publications" data-en="Injae Lee">이인재</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="Ground Control">통합 관제</li>
+  <li data-en="Object Tracking">객체 추적</li>
+  <li data-en="Real-Time Map Rendering">실시간 지도 렌더링</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/83b0d9b9-db79-4451-b2ca-82b69e97a728" target="_blank" rel="noopener" aria-label="장은영 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/eunyoung-chang.webp"></a><a data-person="83b0d9b9-db79-4451-b2ca-82b69e97a728" href="#publications" data-en="Eunyoung Chang">장은영</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="3D Mapping">3D 지도 구축</li>
+  <li data-en="Point Cloud Processing">포인트 클라우드 처리</li>
+  <li data-en="GPU Rendering">GPU 렌더링</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/84397c82-c88e-480a-9ba6-f5c53297ab02" target="_blank" rel="noopener" aria-label="차지훈 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/jihun-cha.webp"></a><a data-person="84397c82-c88e-480a-9ba6-f5c53297ab02" href="#publications" data-en="Jihun Cha">차지훈</a>
+<p class="role" data-en="Principal Researcher">책임연구원</p>
+<ul class="interests">
+  <li data-en="Multi-Drone Coordination">다중 드론 협력</li>
+  <li data-en="Task Allocation">임무 할당</li>
+  <li data-en="Ground Control">통합 관제</li>
+</ul>
+</li>
+</ul>
+<ul class="member-group senior">
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/c092e16d-28f6-45a7-a52c-a7df5ecd6123" target="_blank" rel="noopener" aria-label="권용선 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/youngsun-kwon.webp"></a><a data-person="c092e16d-28f6-45a7-a52c-a7df5ecd6123" href="#publications" data-en="Youngsun Kwon">권용선</a>
+<p class="role" data-en="Senior Researcher">선임연구원</p>
+<ul class="interests">
+  <li data-en="Path Planning">경로 계획</li>
+  <li data-en="Online Terrain Mapping">실시간 지형 매핑</li>
+  <li data-en="LiDAR Ground Segmentation">라이다 지면 분할</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/b7b2d195-414f-4a19-a2f2-7366427a0683" target="_blank" rel="noopener" aria-label="김수성 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/suseong-kim.webp"></a><a data-person="b7b2d195-414f-4a19-a2f2-7366427a0683" href="#publications" data-en="Suseong Kim">김수성</a>
+<p class="role" data-en="Senior Researcher">선임연구원</p>
+<ul class="interests">
+  <li data-en="Flight Control">비행 제어</li>
+  <li data-en="Minimum-Snap Trajectories">최소 스냅 궤적 생성</li>
+  <li data-en="A* Pathfinding">A* 경로 탐색</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/6780c129-2c5b-43fc-972a-76760825558a" target="_blank" rel="noopener" aria-label="이기영 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/giyoung-lee.webp"></a><a data-person="6780c129-2c5b-43fc-972a-76760825558a" href="#publications" data-en="Giyoung Lee">이기영</a>
+<p class="role" data-en="Senior Researcher">선임연구원</p>
+<ul class="interests">
+  <li data-en="Visual Perception">시각 인지</li>
+  <li data-en="Infrared Image Synthesis">적외선 영상 합성</li>
+  <li data-en="Object Detection">객체 탐지</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" target="_blank" rel="noopener" aria-label="전영훈 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/younghun-john.webp"></a><a data-person="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" href="#publications" data-en="Younghun John">전영훈</a>
+<p class="role" data-en="Senior Researcher">선임연구원</p>
+<ul class="interests">
+  <li data-en="Visual Perception">시각 인지</li>
+  <li data-en="LiDAR Moving Object Detection">라이다 동적 객체 탐지</li>
+  <li data-en="Point Cloud Processing">포인트 클라우드 처리</li>
+</ul>
+</li>
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/4a479a77-c81d-416c-a775-9d41145b9531" target="_blank" rel="noopener" aria-label="홍유경 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/youkyung-hong.webp"></a><a data-person="4a479a77-c81d-416c-a775-9d41145b9531" href="#publications" data-en="Youkyung Hong">홍유경</a>
+<p class="role" data-en="Senior Researcher">선임연구원</p>
+<ul class="interests">
+  <li data-en="Multi-Drone Coordination">다중 드론 협력</li>
+  <li data-en="Mission Area Partitioning">임무 영역 분할</li>
+  <li data-en="Coverage Path Planning">커버리지 경로 계획</li>
+</ul>
+</li>
+</ul>
+<ul class="member-group support">
+<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/7741d3ab-6982-4183-bcb7-3ad4c4d40362" target="_blank" rel="noopener" aria-label="서유미 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yumi-seo.webp"></a><span data-en="Youmi Seo">서유미</span>
+<p class="role" data-en="Research Support Staff">실무원</p>
+</li>
+</ul>
+</div>
+</section>
+<section id="alumni">
+<h2>ALUMNI</h2>
+<ul>
+  <li data-en="Jae Young Ahn">안재영</li>
+  <li data-en="Jinwoo Jeon">전진우</li>
+  <li data-en="Sunggoo Jung">정성구</li>
+  <li data-en="Inone Joo">주인원</li>
+</ul>
 </section>
 <section id="work">
 <small>RESEARCH OUTPUTS</small>
 <h2 data-en="Research Outputs">연구 성과</h2>
-<a href="https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%EC%97%B0%EA%B5%AC%EC%8B%A4" data-en="View all search results">전체 검색 결과 보기</a>
+<a class="side-link" href="https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%EC%97%B0%EA%B5%AC%EC%8B%A4" data-en="Search ETRI KSP">ETRI KSP 전체 검색</a>
 <div class="jump">
-<a href="#publications"><span data-en="Papers">논문</span><b>40</b></a>
 <a href="#projects"><span data-en="Projects">연구과제</span><b>8</b></a>
+<a href="#publications"><span data-en="Papers">논문</span><b>40</b></a>
 <a href="#patents"><span data-en="Patents">특허</span><b>6</b></a>
 <a href="#reports"><span data-en="Reports">보고서</span><b>26</b></a>
 <a href="#technology"><span data-en="Technology">기술 소개</span><b>1</b></a>
@@ -755,146 +667,243 @@
 </a>
 </section>
 </section>
-<section id="team">
-<small>TEAM</small>
-<h2 data-en="Team">구성원</h2>
-<div id="members">
-<ul class="member-group leadership">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/c8b2c225-5b04-44a3-9666-11e4fd31bf99" target="_blank" rel="noopener" aria-label="최상혁 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/sanghyouk-choi.webp"></a><a data-person="c8b2c225-5b04-44a3-9666-11e4fd31bf99" href="#publications" data-en="Sanghyouk Choi">최상혁</a>
-<p class="role" data-en="Lab Head">실장</p>
-<ul class="interests">
-  <li data-en="Sensor Fusion">센서 융합</li>
-  <li data-en="Object Tracking">객체 추적</li>
-  <li data-en="Terrain Mapping">지형 매핑</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/a48bfe14-5364-4fd8-b827-3fb365723146" target="_blank" rel="noopener" aria-label="김덕윤 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/deokyun-kim.webp"></a><a data-person="a48bfe14-5364-4fd8-b827-3fb365723146" href="#publications" data-en="Deokyun Kim">김덕윤</a>
-<p class="role" data-en="CTO">CTO</p>
-<ul class="interests">
-  <li data-en="Visual Perception">시각 인지</li>
-  <li data-en="Generative Models">생성 모델</li>
-  <li data-en="Object Detection">객체 탐지</li>
-</ul>
-</li>
-</ul>
-<ul class="member-group principal">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/b50704d9-f454-4791-94f0-de3edeb8d2db" target="_blank" rel="noopener" aria-label="기명석 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/myungseok-ki.webp"></a><a data-person="b50704d9-f454-4791-94f0-de3edeb8d2db" href="#publications" data-en="Myungseok Ki">기명석</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="Visual Perception">시각 인지</li>
-  <li data-en="EO/IR Image Classification">EO/IR 영상 분류</li>
-  <li data-en="Open-Vocabulary Object Detection">개방형 어휘 객체 탐지</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/a81fea43-b3bc-4ddf-b38b-803668df8ecd" target="_blank" rel="noopener" aria-label="김유경 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yookyung-kim.webp"></a><a data-person="a81fea43-b3bc-4ddf-b38b-803668df8ecd" href="#publications" data-en="Yookyung Kim">김유경</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="Visual Perception">시각 인지</li>
-  <li data-en="Semantic Segmentation">의미론적 분할</li>
-  <li data-en="Monocular Depth Estimation">단안 깊이 추정</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/17888469-bff8-4867-a4b2-df47037a3018" target="_blank" rel="noopener" aria-label="복윤수 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yunsu-bok.webp"></a><a data-person="17888469-bff8-4867-a4b2-df47037a3018" href="#publications" data-en="Yunsu Bok">복윤수</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="Autonomous Navigation">자율 항법</li>
-  <li data-en="SLAM">SLAM</li>
-  <li data-en="3D Map Visualization">3D 지도 시각화</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/9876082d-2bda-437e-9a99-9675cc875598" target="_blank" rel="noopener" aria-label="손지환 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/ji-hwan-son.webp"></a><a data-person="9876082d-2bda-437e-9a99-9675cc875598" href="#publications" data-en="Ji-Hwan Son">손지환</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="Sensor Fusion">센서 융합</li>
-  <li data-en="Camera–LiDAR Registration">카메라·라이다 정합</li>
-  <li data-en="Gimbal Control">짐벌 제어</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/68a920e7-8009-4384-9f2b-fbc6fa7e91ff" target="_blank" rel="noopener" aria-label="이인재 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/injae-lee.webp"></a><a data-person="68a920e7-8009-4384-9f2b-fbc6fa7e91ff" href="#publications" data-en="Injae Lee">이인재</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="Ground Control">통합 관제</li>
-  <li data-en="Object Tracking">객체 추적</li>
-  <li data-en="Real-Time Map Rendering">실시간 지도 렌더링</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/83b0d9b9-db79-4451-b2ca-82b69e97a728" target="_blank" rel="noopener" aria-label="장은영 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/eunyoung-chang.webp"></a><a data-person="83b0d9b9-db79-4451-b2ca-82b69e97a728" href="#publications" data-en="Eunyoung Chang">장은영</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="3D Mapping">3D 지도 구축</li>
-  <li data-en="Point Cloud Processing">포인트 클라우드 처리</li>
-  <li data-en="GPU Rendering">GPU 렌더링</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/84397c82-c88e-480a-9ba6-f5c53297ab02" target="_blank" rel="noopener" aria-label="차지훈 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/jihun-cha.webp"></a><a data-person="84397c82-c88e-480a-9ba6-f5c53297ab02" href="#publications" data-en="Jihun Cha">차지훈</a>
-<p class="role" data-en="Principal Researcher">책임연구원</p>
-<ul class="interests">
-  <li data-en="Multi-Drone Coordination">다중 드론 협력</li>
-  <li data-en="Task Allocation">임무 할당</li>
-  <li data-en="Ground Control">통합 관제</li>
-</ul>
-</li>
-</ul>
-<ul class="member-group senior">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/c092e16d-28f6-45a7-a52c-a7df5ecd6123" target="_blank" rel="noopener" aria-label="권용선 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/youngsun-kwon.webp"></a><a data-person="c092e16d-28f6-45a7-a52c-a7df5ecd6123" href="#publications" data-en="Youngsun Kwon">권용선</a>
-<p class="role" data-en="Senior Researcher">선임연구원</p>
-<ul class="interests">
-  <li data-en="Path Planning">경로 계획</li>
-  <li data-en="Online Terrain Mapping">실시간 지형 매핑</li>
-  <li data-en="LiDAR Ground Segmentation">라이다 지면 분할</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/b7b2d195-414f-4a19-a2f2-7366427a0683" target="_blank" rel="noopener" aria-label="김수성 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/suseong-kim.webp"></a><a data-person="b7b2d195-414f-4a19-a2f2-7366427a0683" href="#publications" data-en="Suseong Kim">김수성</a>
-<p class="role" data-en="Senior Researcher">선임연구원</p>
-<ul class="interests">
-  <li data-en="Flight Control">비행 제어</li>
-  <li data-en="Minimum-Snap Trajectories">최소 스냅 궤적 생성</li>
-  <li data-en="A* Pathfinding">A* 경로 탐색</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/6780c129-2c5b-43fc-972a-76760825558a" target="_blank" rel="noopener" aria-label="이기영 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/giyoung-lee.webp"></a><a data-person="6780c129-2c5b-43fc-972a-76760825558a" href="#publications" data-en="Giyoung Lee">이기영</a>
-<p class="role" data-en="Senior Researcher">선임연구원</p>
-<ul class="interests">
-  <li data-en="Visual Perception">시각 인지</li>
-  <li data-en="Infrared Image Synthesis">적외선 영상 합성</li>
-  <li data-en="Object Detection">객체 탐지</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" target="_blank" rel="noopener" aria-label="전영훈 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/younghun-john.webp"></a><a data-person="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" href="#publications" data-en="Younghun John">전영훈</a>
-<p class="role" data-en="Senior Researcher">선임연구원</p>
-<ul class="interests">
-  <li data-en="Visual Perception">시각 인지</li>
-  <li data-en="LiDAR Moving Object Detection">라이다 동적 객체 탐지</li>
-  <li data-en="Point Cloud Processing">포인트 클라우드 처리</li>
-</ul>
-</li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/4a479a77-c81d-416c-a775-9d41145b9531" target="_blank" rel="noopener" aria-label="홍유경 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/youkyung-hong.webp"></a><a data-person="4a479a77-c81d-416c-a775-9d41145b9531" href="#publications" data-en="Youkyung Hong">홍유경</a>
-<p class="role" data-en="Senior Researcher">선임연구원</p>
-<ul class="interests">
-  <li data-en="Multi-Drone Coordination">다중 드론 협력</li>
-  <li data-en="Mission Area Partitioning">임무 영역 분할</li>
-  <li data-en="Coverage Path Planning">커버리지 경로 계획</li>
-</ul>
-</li>
-</ul>
-<ul class="member-group support">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/7741d3ab-6982-4183-bcb7-3ad4c4d40362" target="_blank" rel="noopener" aria-label="서유미 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yumi-seo.webp"></a><span data-en="Youmi Seo">서유미</span>
-<p class="role" data-en="Research Support Staff">실무원</p>
-</li>
-</ul>
-</div>
-</section>
-<section id="alumni">
-<h2>ALUMNI</h2>
-<ul>
-  <li data-en="Jae Young Ahn">안재영</li>
-  <li data-en="Jinwoo Jeon">전진우</li>
-  <li data-en="Sunggoo Jung">정성구</li>
-  <li data-en="Inone Joo">주인원</li>
-</ul>
+<section id="press">
+  <small>IN THE NEWS</small>
+  <h2 data-en="Media Coverage">언론보도</h2>
+  <details class="press-group" open><summary><span data-en="Five drones search together at Hanbat Arboretum">한밭수목원에서 드론 5대 동시 수색</span></summary>
+  <div class="coverage">
+    <p data-en="On November 3, 2026, five drones divided the search area at Hanbat Arboretum in Daejeon. The team demonstrated how to locate people and belongings in a simulated forest search.">2026년 11월 3일 대전 한밭수목원에서 드론 5대가 구역을 나눠 동시에 비행하며 사람과 유류품을 찾는 모의 수색을 진행했습니다.</p>
+    <div class="press-count" data-en="14 articles">보도 14건</div>
+    <a href="https://tjmbc.co.kr/NewsArticle/875289" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2026-11-25">2026.11.25</time>
+      <span data-en="Daejeon MBC · KO">대전MBC</span>
+      <strong data-en="AI drones navigate forests without GPS to search for missing people">“GPS 없어도 숲속 누비며 수색”⋯실종자 찾는 AI 드론</strong>
+    </a>
+    <a href="https://news.sbs.co.kr/english/article.do?news_id=N1008862757" target="_blank" rel="noopener" hreflang="en">
+      <time datetime="2026-11-25">2026.11.25</time>
+      <span data-en="SBS News · EN">SBS 뉴스 · 영문</span>
+      <strong data-en="Advanced Autonomous Drone Tech Found Missing Persons Deep in Forests Without GPS">GPS 없이 깊은 숲을 수색하는 자율비행 드론 기술</strong>
+    </a>
+    <a href="https://www.k-ainews.com/news/articleView.html?idxno=12131" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2026-11-25">2026.11.25</time>
+      <span data-en="Korea AI News · KO">한국인공지능신문</span>
+      <strong data-en="ETRI demonstrates five-drone search ahead of planned police handover">ETRI, 드론 5대 자율비행으로 숲속 실종자 찾는다…연말 경찰청 이관</strong>
+    </a>
+    <details>
+      <summary><span data-en="Show 11 more">기사 11건 더 보기</span><span data-en="Show fewer">접기</span></summary>
+      <a href="https://www.yna.co.kr/view/AKR20261124082500063" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="Yonhap · KO">연합뉴스</span>
+        <strong data-en="Five autonomous drones search forests to save time in rescue operations">‘5대 자율비행 드론’ 띄워 숲속 실종자 찾는다…골든타임 확보</strong>
+      </a>
+      <a href="https://www.newsis.com/view/NISX20261124_0003880656" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="Newsis · KO">뉴시스</span>
+        <strong data-en="ETRI develops a five-drone system to speed up forest searches">숲속 실종자 수색 빨라진다…ETRI, 드론 5대 동시 수색기술 개발</strong>
+      </a>
+      <a href="https://www.etnews.com/20261124000501" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="ETNews · KO">전자신문</span>
+        <strong data-en="ETRI demonstrates a fleet of autonomous drones for forest search">자율비행 드론 편대로 숲속 실종자 찾는다…ETRI, 기술 실증 성공</strong>
+      </a>
+      <a href="https://dongascience.com/ko/news/81037" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="DongA Science · KO">동아사이언스</span>
+        <strong data-en="Five drones search without GPS to help find missing people sooner">GPS 없는 숲속 수색 나선 드론 5대…“실종자 조기 발견 도울 것”</strong>
+      </a>
+      <a href="https://www.news1.kr/local/daejeon-chungnam/6363986" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="News1 · KO">뉴스1</span>
+        <strong data-en="ETRI tests mobile control of five autonomous search drones">자율비행 드론 5대로 실종자 찾는다…ETRI, 이동관제 실증 성공</strong>
+      </a>
+      <a href="https://www.newspim.com/news/view/20261124000300" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="NewsPim · KO">뉴스핌</span>
+        <strong data-en="Five autonomous drones search forests for missing people">ETRI, 드론 5대 자율비행 수색…숲속 실종자 찾는다</strong>
+      </a>
+      <a href="https://biz.heraldcorp.com/article/10946881" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="Herald Business · KO">헤럴드경제</span>
+        <strong data-en="ETRI tests five drones in forests without GPS coverage">“GPS 안 터지는 숲속도 척척”…ETRI, 드론 5대로 실종자 찾는다</strong>
+      </a>
+      <a href="https://www.ccnnews.co.kr/news/articleView.html?idxno=418271" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="Chungcheong News · KO">충청뉴스</span>
+        <strong data-en="ETRI deploys five autonomous drones simultaneously in a forest search trial">ETRI, 5대 자율비행 드론 동시 투입 숲속 실종자 찾는다</strong>
+      </a>
+      <a href="https://www.e4ds.com/sub_view.asp?idx=24208" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="e4ds News · KO">e4ds 뉴스</span>
+        <strong data-en="ETRI coordinates five drones in a search for missing people">ETRI, 드론 5대 동시 자율비행으로 숲속 실종자 수색</strong>
+      </a>
+      <a href="https://www.epnc.co.kr/news/articleView.html?idxno=410202" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="TechWorld · KO">테크월드</span>
+        <strong data-en="Five autonomous drones take flight for forest searches">ETRI, 5대 자율비행 드론 띄워 숲속 실종자 찾는다</strong>
+      </a>
+      <a href="https://industryjournal.co.kr/news/248245" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2026-11-24">2026.11.24</time>
+        <span data-en="Industry Journal · KO">산업종합저널</span>
+        <strong data-en="SLAM and AI help five drones search woodland">ETRI, 숲속서 드론 5대 자율수색…SLAM·AI로 실종자 찾는다</strong>
+      </a>
+    </details>
+  </div>
+  </details>
+  <details class="press-group"><summary><span data-en="Autonomous search drones at TechBiz Korea 2026">테크비즈코리아 2026 실종자 수색 드론 출품</span></summary>
+  <div class="coverage">
+    <p data-en="ETRI presented its autonomous drone system for missing person searches at TechBiz Korea 2026.">테크비즈코리아 2026에 출품한 자율수색 드론 시스템을 소개한 기사입니다.</p>
+    <div class="press-count" data-en="1 article">보도 1건</div>
+    <a href="https://www.etnews.com/20260324000016" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2026-03-24">2026.03.24</time>
+      <span data-en="ETNews · KO">전자신문</span>
+      <strong data-en="TechBiz Korea 2026: ETRI’s autonomous search drone system">[테크비즈코리아 2026]〈15〉한국전자통신연구원(ETRI)</strong>
+    </a>
+  </div>
+  </details>
+  <details class="press-group"><summary><span data-en="Three-drone field trial at Jaun-dae Solbat Park">자운대 솔밭공원에서 드론 3대 자율비행 실증</span></summary>
+  <div class="coverage">
+    <p data-en="On November 6, 2024, the team tested three drones in a simulated search at Solbat Park. The drones mapped their surroundings and navigated through trees with limited GPS reception.">2024년 11월 6일 자운대 솔밭공원에서 실제 수색 환경을 모사해 드론 3대가 GPS 신호가 약한 숲에서 주변 지도를 만들며 비행하는 기술을 시험했습니다.</p>
+    <div class="press-count" data-en="7 articles">보도 7건</div>
+    <a href="https://www.yna.co.kr/view/AKR20241211086600063" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2024-12-11">2024.12.11</time>
+      <span data-en="Yonhap · KO">연합뉴스</span>
+      <strong data-en="Drones search for missing people in forests without GPS reception">GPS 안 잡히는 숲속에서도 드론이 실종자 찾는다</strong>
+    </a>
+    <a href="https://www.dongascience.com/en/news/68936" target="_blank" rel="noopener" hreflang="en">
+      <time datetime="2024-12-11">2024.12.11</time>
+      <span data-en="DongA Science · EN">동아사이언스 · 영문</span>
+      <strong data-en="Autonomous Drone Successfully Conducts Search for Missing Persons Without GPS">GPS 없이 실종자 수색에 성공한 자율비행 드론</strong>
+    </a>
+    <a href="https://www.etnews.com/20241211000146" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2024-12-11">2024.12.11</time>
+      <span data-en="ETNews · KO">전자신문</span>
+      <strong data-en="Autonomous flight technology for searches in dense forests">ETRI, 복잡한 숲속 실종자 찾는 ‘드론 자율비행’ 기술 구현</strong>
+    </a>
+    <details>
+      <summary><span data-en="Show 4 more">기사 4건 더 보기</span><span data-en="Show fewer">접기</span></summary>
+      <a href="https://biz.chosun.com/science-chosun/technology/2024/12/11/EWH3KMKL2ZAM3OMQJD5EFFHULI/" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-12-11">2024.12.11</time>
+        <span data-en="ChosunBiz · KO">조선비즈</span>
+        <strong data-en="Autonomous drones aim to save critical time in forest searches">숲속 누비는 자율비행 드론…실종자 수색 ‘골든 타임’ 지킨다</strong>
+      </a>
+      <a href="https://news.tvchosun.com/site/data/html_dir/2024/12/11/2024121190075.html" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-12-11">2024.12.11</time>
+        <span data-en="TV Chosun · KO">TV조선</span>
+        <strong data-en="Autonomous drones help search teams make the most of the first hours">드론 자율주행으로 숲속 실종자도 찾는다…“수색 골든 타임 확보”</strong>
+      </a>
+      <a href="https://www.cctoday.co.kr/news/articleView.html?idxno=2205214" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-12-11">2024.12.11</time>
+        <span data-en="Chungcheong Today · KO">충청투데이</span>
+        <strong data-en="Searching forests for missing people with drones">드론으로 숲속 실종자 찾는다</strong>
+      </a>
+      <a href="https://www.donga.com/news/Society/article/all/20241211/130618414/1" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-12-11">2024.12.11</time>
+        <span data-en="Dong-A Ilbo · KO">동아일보</span>
+        <strong data-en="ETRI uses autonomous flight to search forests for missing people">ETRI “드론 자율비행 기술로 숲속 실종자 찾는다”</strong>
+      </a>
+    </details>
+  </div>
+  </details>
+  <details class="press-group"><summary><span data-en="Drone detection research and technology transfer">드론 탐지·추적 기술 개발과 기술이전</span></summary>
+  <div class="coverage">
+    <p data-en="In August 2024, ETRI announced the transfer of its drone detection technology to Samjung Solution. The coverage includes comments from Jihun Cha, then head of the Autonomous Flight Research Section.">2024년 8월 ETRI는 드론 탐지·추적 기술을 삼정솔루션에 이전했다고 발표했습니다. 당시 자율비행연구실장이었던 차지훈 연구원이 기술의 활용 분야를 설명했습니다.</p>
+    <div class="press-count" data-en="9 articles">보도 9건</div>
+    <a href="https://www.tjb.co.kr/news07/reporter/view/id/70300/version/1" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2024-08-21">2024.08.21</time>
+      <span data-en="TJB · KO">TJB 대전방송</span>
+      <strong data-en="TJB reports on ETRI’s drone tracking demonstration">ETRI 불법 드론 최대 3km부터 추적해 ‘강제로 추락’</strong>
+    </a>
+    <a href="https://www.yna.co.kr/view/AKR20240820074900063" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2024-08-20">2024.08.20</time>
+      <span data-en="Yonhap · KO">연합뉴스</span>
+      <strong data-en="ETRI transfers its drone detection technology to industry">전자통신연구원, 불법 드론 탐지기술 개발…기술이전</strong>
+    </a>
+    <a href="https://www.newsis.com/view/NISX20240820_0002855759" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2024-08-20">2024.08.20</time>
+      <span data-en="Newsis · KO">뉴시스</span>
+      <strong data-en="ETRI’s drone detection and tracking technology nears commercialization">ETRI, 불법 드론 탐지·추적 기술 개발…“상용화 눈앞”</strong>
+    </a>
+    <details>
+      <summary><span data-en="Show 6 more">기사 6건 더 보기</span><span data-en="Show fewer">접기</span></summary>
+      <a href="https://www.etnews.com/20240820000087" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-08-20">2024.08.20</time>
+        <span data-en="ETNews · KO">전자신문</span>
+        <strong data-en="ETRI develops technology to detect and track drones up to 5 km away">ETRI, 불법 드론 위협 완전 차단…5㎞ 탐지·추적 기술 개발</strong>
+      </a>
+      <a href="https://zdnet.co.kr/view/?no=20240820202409" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-08-20">2024.08.20</time>
+        <span data-en="ZDNet Korea · KO">지디넷코리아</span>
+        <strong data-en="ETRI and Samjung Solution register drone detection technology for public procurement">ETRI-삼정솔루션, 5㎞ 내 소형드론 탐지 솔루션 조달청 ‘등록’</strong>
+      </a>
+      <a href="https://www.pressian.com/pages/articles/2024082014004350376" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-08-20">2024.08.20</time>
+        <span data-en="Pressian · KO">프레시안</span>
+        <strong data-en="ETRI brings drone tracking research into practical use">불법 드론 꼼짝 마! …ETRI, 최첨단 추적 기술 실용화</strong>
+      </a>
+      <a href="https://biz.heraldcorp.com/article/3456924" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-08-20">2024.08.20</time>
+        <span data-en="Herald Business · KO">헤럴드경제</span>
+        <strong data-en="ETRI develops detection and tracking technology for unauthorized drones">“불법 드론 위협 원천봉쇄” ETRI, 탐지 추적기술 개발</strong>
+      </a>
+      <a href="https://idailynews.co.kr/article/etri-%EB%B6%88%EB%B2%95%EB%93%9C%EB%A1%A0-%ED%83%90%EC%A7%80%EA%B8%B0%EC%88%A0-%EC%95%88%ED%8B%B0-%EB%93%9C%EB%A1%A0%EA%B8%B0%EC%97%85-%EC%82%BC%EC%A0%95%EC%86%94%EB%A3%A8%EC%85%98%EC%97%90-%EC%9D%B4%EC%A0%84-00149f24a2482f0dd6cf" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-08-20">2024.08.20</time>
+        <span data-en="Daily News · KO">데일리뉴스</span>
+        <strong data-en="ETRI transfers detection technology to Samjung Solution">ETRI 불법드론 탐지기술, 안티 드론기업 삼정솔루션에 이전</strong>
+      </a>
+      <a href="https://www.dongascience.com/ko/news/67055" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2024-08-20">2024.08.20</time>
+        <span data-en="DongA Science · KO">동아사이언스</span>
+        <strong data-en="Research on preventing criminal misuse of drones">테러·범죄 악용되는 불법 드론 ‘꼼짝마’</strong>
+      </a>
+    </details>
+  </div>
+  </details>
+  <details class="press-group"><summary><span data-en="Police Lab · Small drones for patrol vehicles">폴리스랩 · 순찰차 탑재형 소형 드론</span></summary>
+  <div class="coverage">
+    <p data-en="In 2018, Jihun Cha’s team at ETRI announced plans for small drones to help police document incidents. The 2021 article covers the wider Police Lab program, including the patrol vehicle drone.">2018년 ETRI 차지훈 연구팀은 경찰이 사고 현장을 촬영할 수 있도록 순찰차에 탑재하는 소형 드론 개발에 착수했습니다. 2021년 기사는 순찰차 동행 드론을 포함한 폴리스랩 사업의 성과를 다룹니다.</p>
+    <div class="press-count" data-en="5 articles">보도 5건</div>
+    <a href="https://v.daum.net/v/c7dpRuMT9a" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2021-04-06">2021.04.06</time>
+      <span data-en="iNews24 via Daum · KO">아이뉴스24 · 다음</span>
+      <strong data-en="Patrol vehicle drones and video calls feature in Police Lab’s work">‘순찰차 동행 드론’, ‘보이는 112’…과학치안 레벨업된다</strong>
+    </a>
+    <a href="https://www.yna.co.kr/view/AKR20180802062300017" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2018-08-02">2018.08.02</time>
+      <span data-en="Yonhap · KO">연합뉴스</span>
+      <strong data-en="Police plan patrol vehicle drones and lightweight folding shields">경찰 순찰차 탑재 드론·접이식 초경량 방패 만든다</strong>
+    </a>
+    <a href="https://www.viva100.com/article/201808024099815?site_preference=normal" target="_blank" rel="noopener" hreflang="ko">
+      <time datetime="2018-08-02">2018.08.02</time>
+      <span data-en="Bridge Economy · KO">브릿지경제</span>
+      <strong data-en="Patrol vehicle drones planned for filming traffic accidents and congestion">2020년 경찰차 탑재용 드론 개발… 교통사고·교통정체 현장 촬영</strong>
+    </a>
+    <details>
+      <summary><span data-en="Show 2 more">기사 2건 더 보기</span><span data-en="Show fewer">접기</span></summary>
+      <a href="https://www.etoday.co.kr/news/view/1648455" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2018-08-02">2018.08.02</time>
+        <span data-en="EToday · KO">이투데이</span>
+        <strong data-en="Science ministry and police announce patrol vehicle drone project">과기부·경찰청, 순찰차 탑재 드론·접이식 초경량 방패 만든다</strong>
+      </a>
+      <a href="https://www.newspim.com/news/view/20180802000261" target="_blank" rel="noopener" hreflang="ko">
+        <time datetime="2018-08-02">2018.08.02</time>
+        <span data-en="NewsPim · KO">뉴스핌</span>
+        <strong data-en="Drones proposed to prevent secondary crashes on highways">고속도로에 2차사고 막도록 드론 띄운다…성범죄 상담 AI챗봇도 개발</strong>
+      </a>
+    </details>
+  </div>
+  </details>
+  <aside class="interview">
+    <span data-en="ETRI Webzine · Interview · October 2024">ETRI 웹진 · 연구실 인터뷰 · 2024년 10월</span>
+    <a href="https://www.etri.re.kr/webzine/202410/sub02.html" target="_blank" rel="noopener" hreflang="ko" data-en="How autonomous drones help search for missing people · Interview with Jihun Cha (Korean)">실종자 수색 돕는 드론 자율비행 기술의 등장 · 차지훈 연구원</a>
+  </aside>
+  <aside class="interview">
+    <span data-en="ETRI Webzine · April 2019 · Jihun Cha, then head of the Autonomous Navigation Research Group">ETRI 웹진 · 2019년 4월 · 당시 무인자율운행연구그룹 차지훈 그룹장</span>
+    <a href="https://www.etri.re.kr/webzine/20190426/sub02.html" target="_blank" rel="noopener" hreflang="ko" data-en="Giving drones intelligence for smarter, safer flight (Korean)">똑똑하고 안전한 비행을 위해 드론에 지능을 불어 넣는 연구</a>
+  </aside>
 </section>
 </main>
-<footer data-en="ETRI · Autonomous Flight Laboratory">한국전자통신연구원 · 자율비행연구실</footer>
+<footer><div><a href="https://www.etri.re.kr/" data-en="ETRI · Autonomous Flight Laboratory">한국전자통신연구원 · 자율비행연구실</a>
+<a href="#about" data-en="Back to top">맨 위로</a></div></footer>
 <script src="research.js?v=1"></script>
-<script src="directory.js?v=5"></script>
+<script src="directory.js?v=6"></script>
 </html>
