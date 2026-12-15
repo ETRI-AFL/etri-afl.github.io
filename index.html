@@ -11,6 +11,8 @@
 <a href="#about" data-en="About">연구실 소개</a>
 <a href="#research" data-en="Research">연구 분야</a>
 <a href="#work" data-en="Work">연구 성과</a>
+<a href="#team" data-en="Team">구성원</a>
+<a href="#publications" data-en="Papers">논문</a>
 <button type="button">EN</button>
 </nav></header>
 <main id="about">
@@ -65,10 +67,31 @@
 <span aria-hidden="true">↗</span>
 </a>
 </section>
+<section id="team">
+<small>TEAM</small>
+<h2 data-en="Researchers">연구진</h2>
+<p data-en="Select a name to see their papers. The directory follows the department listed on ETRI KSP.">ETRI 지식공유플랫폼(KSP)의 소속 정보를 기준으로 정리했습니다. 이름을 선택하면 해당 연구자의 논문을 볼 수 있습니다.</p>
+<div id="members"></div>
+</section>
+<section id="publications">
+<small>PUBLICATIONS</small>
+<h2 data-en="Publications">연구 논문</h2>
+<p data-en="Selected papers linked to this lab in ETRI KSP or in the paper itself. KSP does not list individual joining dates. Google Scholar links search by title.">ETRI KSP에서 연구실명으로 검색한 논문 중 현재 연구진이 참여한 논문과 원문에 연구실 소속이 명시된 논문을 모았습니다. 개인별 합류일은 KSP에 공개되어 있지 않습니다. Google Scholar 링크는 논문 제목 검색으로 연결됩니다.</p>
+<a href="https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%EC%97%B0%EA%B5%AC%EC%8B%A4" data-en="View ETRI KSP records ↗">ETRI KSP 검색 결과 ↗</a>
+<div id="filters">
+<select id="author" aria-label="연구자 / Author"></select>
+<select id="year" aria-label="발행 연도 / Year"></select>
+<button id="reset" data-en="Reset">초기화</button>
+<output id="count" aria-live="polite"></output>
+</div>
+<div id="papers"></div>
+</section>
 </main>
 <footer>ETRI · Autonomous Flight Laboratory</footer>
+<script src="publications.js"></script>
+<script src="directory.js"></script>
 <script>
-const toggle = document.querySelector('button')
+const toggle = document.querySelector('nav button')
 const labels = document.querySelectorAll('[data-en]')
 for (const label of labels) label.dataset.ko = label.textContent
 toggle.onclick = () => {
@@ -77,6 +100,7 @@ toggle.onclick = () => {
   document.title = 'ETRI-AFL · ' + (lang === 'ko' ? '자율비행연구실' : 'Autonomous Flight Laboratory')
   toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
   for (const label of labels) label.textContent = label.dataset[lang]
+  renderDirectory()
 }
 </script>
 </html>
