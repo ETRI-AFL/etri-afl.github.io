@@ -173,3 +173,8 @@ html{scroll-padding-top:82px}
   nav a:not(.brand){font-size:12px;letter-spacing:-.4px}
   nav{width:95%}
 }
+.press-count{color:var(--secondary);font-size:14px;margin:0 0 8px}
+.coverage summary{cursor:pointer;padding:12px 0;border-top:1px solid var(--line);color:var(--accent)}
+.coverage summary:hover{text-decoration:underline}
+.coverage details:not([open]) summary span:last-child,
+.coverage details[open] summary span:first-child{display:none}
