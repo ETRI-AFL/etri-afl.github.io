@@ -80,7 +80,7 @@
 <div class="explanation">
 <h4 data-en="How do we spot people among trees?">나무 사이에서 사람을 어떻게 찾을까요?</h4>
 <p data-en="A detector marks possible sightings in camera images. Forest imagery helps us train and test it across different poses and partial occlusions.">카메라 영상에서 사람의 형태를 찾아 후보 영역을 표시합니다. 나뭇가지에 일부가 가려지거나 자세가 달라져도 탐지할 수 있도록 숲에서 수집한 영상으로 모델을 학습하고 평가합니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=72584" target="_blank" rel="noopener" data-en="ForestPersons dataset">ForestPersons 수색 영상 데이터셋</a>
+<button type="button" class="related" data-record="article-72584" aria-haspopup="dialog" data-en="ForestPersons dataset">ForestPersons 수색 영상 데이터셋</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Camera view">카메라 시야</span><span data-en="Possible sighting">사람 탐지 후보</span></div>
@@ -91,7 +91,7 @@
 <div class="explanation">
 <h4 data-en="Matching depth to camera images">서로 다른 센서가 본 장면을 맞춥니다</h4>
 <p data-en="The camera captures appearance while LiDAR measures distance. Aligning their coordinate frames lets us estimate the range to an object in the image.">카메라는 색과 형태를, 라이다는 물체까지의 거리를 측정합니다. 두 센서의 좌표계를 맞추면 영상에서 찾은 물체가 드론에서 얼마나 떨어져 있는지 추정할 수 있습니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=69666" target="_blank" rel="noopener" data-en="Integrating 3D LiDAR and a gimbal camera">3D 라이다와 짐벌 카메라 통합</a>
+<button type="button" class="related" data-record="article-69666" aria-haspopup="dialog" data-en="Integrating 3D LiDAR and a gimbal camera">3D 라이다와 짐벌 카메라 통합</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Camera view">카메라 시야</span><span data-en="LiDAR returns">라이다 측정점</span></div>
@@ -102,7 +102,7 @@
 <div class="explanation">
 <h4 data-en="Finding a position without reliable GPS">GPS가 약한 숲에서 위치를 추정합니다</h4>
 <p data-en="SLAM estimates the drone’s position while building a map. Matching tree locations across successive scans reveals how far and in which direction the drone has moved.">SLAM은 주변 지도를 만들면서 드론의 위치를 동시에 추정하는 기술입니다. 이동 전후에 관측한 나무의 위치를 비교해 드론이 어느 방향으로 얼마나 움직였는지 계산합니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/techtran/read?id=5120-2025-00322" target="_blank" rel="noopener" data-en="Autonomous search drone system">자율수색 드론 시스템</a>
+<button type="button" class="related" data-record="techtran-5120-2025-00322" aria-haspopup="dialog" data-en="Autonomous search drone system">자율수색 드론 시스템</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Estimated track">추정 이동 경로</span><span data-en="Landmarks">관측한 지형지물</span></div>
@@ -113,7 +113,7 @@
 <div class="explanation">
 <h4 data-en="Planning a route around trees">나무를 피해 다음 탐사 지점으로</h4>
 <p data-en="The planner leaves clearance around obstacles and looks for open passages. It weighs travel distance against how much new terrain the drone can observe.">드론이 만든 지도에서 장애물 주변에 안전 여유를 두고 통과할 수 있는 공간을 찾습니다. 목적지까지의 거리와 새로 관측할 수 있는 영역을 고려해 경로를 선택합니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=69907" target="_blank" rel="noopener" data-en="Exploration planning in forests">산림 환경 탐사 경로 계획</a>
+<button type="button" class="related" data-record="article-69907" aria-haspopup="dialog" data-en="Exploration planning in forests">산림 환경 탐사 경로 계획</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Planned route">계획 경로</span><span data-en="Clearance zones">장애물 여유 공간</span></div>
@@ -124,7 +124,7 @@
 <div class="explanation">
 <h4 data-en="Turning waypoints into smooth flight">경유점을 부드러운 비행 궤적으로</h4>
 <p data-en="Straight segments turn abruptly at waypoints. A minimum-snap trajectory smooths these transitions, and the controller corrects deviations from the target position.">경유점을 잇는 직선은 모서리에서 방향이 급격히 바뀝니다. 최소 스냅 궤적으로 방향 전환을 부드럽게 만들고, 목표 위치와 실제 위치의 차이를 줄이도록 비행을 제어합니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=64730" target="_blank" rel="noopener" data-en="A* search and minimum-snap trajectories">A* 탐색과 최소 스냅 궤적 생성</a>
+<button type="button" class="related" data-record="article-64730" aria-haspopup="dialog" data-en="A* search and minimum-snap trajectories">A* 탐색과 최소 스냅 궤적 생성</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Target trajectory">목표 궤적</span><span data-en="Waypoints">경유점</span></div>
@@ -135,7 +135,7 @@
 <div class="explanation">
 <h4 data-en="Dividing the search area">넓은 수색 구역을 나눠 맡습니다</h4>
 <p data-en="We partition the search area to limit overlap. Each drone receives a sector and a coverage path that sweeps across it.">여러 드론이 같은 곳을 반복해서 탐색하지 않도록 수색 영역을 나눕니다. 각 드론에 구역을 배정하고, 구역 안을 고르게 훑는 경로를 계산합니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=71956" target="_blank" rel="noopener" data-en="Constrained mission area partitioning">제약 조건을 적용한 임무 영역 분할</a>
+<button type="button" class="related" data-record="article-71956" aria-haspopup="dialog" data-en="Constrained mission area partitioning">제약 조건을 적용한 임무 영역 분할</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Coverage paths">구역별 비행 경로</span><span data-en="Sector boundaries">구역 경계</span></div>
@@ -146,7 +146,7 @@
 <div class="explanation">
 <h4 data-en="Reconstructing the forest in 3D">거리 측정값으로 숲의 형태를 복원합니다</h4>
 <p data-en="LiDAR samples accumulate in a shared coordinate frame to form a point cloud. Separating ground from vegetation and updating new observations reveals changes in elevation.">라이다로 측정한 표면의 점들을 같은 좌표계에 누적해 포인트 클라우드를 만듭니다. 지면과 나무를 구분하고 새로 관측한 부분을 갱신해 지형의 높낮이를 보여 줍니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=71745" target="_blank" rel="noopener" data-en="Real-time 3D map visualization">실시간 3D 지도 시각화와 갱신</a>
+<button type="button" class="related" data-record="article-71745" aria-haspopup="dialog" data-en="Real-time 3D map visualization">실시간 3D 지도 시각화와 갱신</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Ground points">지면 측정점</span><span data-en="Vegetation points">수목 측정점</span></div>
@@ -157,7 +157,7 @@
 <div class="explanation">
 <h4 data-en="Linking sightings to locations">수색팀이 확인할 위치와 영상을 연결합니다</h4>
 <p data-en="The ground station brings drone positions and flight tracks together on one map. The search team can review each potential sighting alongside the corresponding camera image.">지상 관제 시스템은 드론별 위치와 비행 경로를 한 지도에 모읍니다. 사람으로 추정되는 대상이 발견되면 수색팀이 지도에 표시된 위치와 해당 영상을 함께 확인합니다.</p>
-<a href="https://ksp.etri.re.kr/ksp/article/read?id=69824" target="_blank" rel="noopener" data-en="Multi-drone ground control system">다중 드론 지상관제 시스템</a>
+<button type="button" class="related" data-record="article-69824" aria-haspopup="dialog" data-en="Multi-drone ground control system">다중 드론 지상관제 시스템</button>
 </div>
 <div class="diagram">
 <div class="legend"><span data-en="Drone tracks">드론 이동 경로</span><span data-en="Sighting to review">확인할 위치</span></div>
@@ -171,7 +171,7 @@
 <a class="side-link" href="#alumni" data-en="Alumni">동문</a>
 <div id="members">
 <ul class="member-group leadership">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/c8b2c225-5b04-44a3-9666-11e4fd31bf99" target="_blank" rel="noopener" aria-label="최상혁 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/sanghyouk-choi.webp"></a><a data-person="c8b2c225-5b04-44a3-9666-11e4fd31bf99" href="#publications" data-en="Sanghyouk Choi">최상혁</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/sanghyouk-choi.webp"><a data-person="c8b2c225-5b04-44a3-9666-11e4fd31bf99" href="#publications" data-en="Sanghyouk Choi">최상혁</a>
 <p class="role" data-en="Lab Head">실장</p>
 <ul class="interests">
   <li data-en="Sensor Fusion">센서 융합</li>
@@ -183,7 +183,7 @@
 <a href="tel:+82428600931"><b data-en="Office">사무실 전화</b> <bdi data-en="+82 42 860 0931">042-860-0931</bdi></a>
 </address>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/a48bfe14-5364-4fd8-b827-3fb365723146" target="_blank" rel="noopener" aria-label="김덕윤 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/deokyun-kim.webp"></a><a data-person="a48bfe14-5364-4fd8-b827-3fb365723146" href="#publications" data-en="Deokyun Kim">김덕윤</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/deokyun-kim.webp"><a data-person="a48bfe14-5364-4fd8-b827-3fb365723146" href="#publications" data-en="Deokyun Kim">김덕윤</a>
 <p class="role" data-en="CTO">CTO</p>
 <ul class="interests">
   <li data-en="Visual Perception">시각 인지</li>
@@ -193,7 +193,7 @@
 </li>
 </ul>
 <ul class="member-group principal">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/b50704d9-f454-4791-94f0-de3edeb8d2db" target="_blank" rel="noopener" aria-label="기명석 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/myungseok-ki.webp"></a><a data-person="b50704d9-f454-4791-94f0-de3edeb8d2db" href="#publications" data-en="Myungseok Ki">기명석</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/myungseok-ki.webp"><a data-person="b50704d9-f454-4791-94f0-de3edeb8d2db" href="#publications" data-en="Myungseok Ki">기명석</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Visual Perception">시각 인지</li>
@@ -201,7 +201,7 @@
   <li data-en="Open-Vocabulary Object Detection">개방형 어휘 객체 탐지</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/a81fea43-b3bc-4ddf-b38b-803668df8ecd" target="_blank" rel="noopener" aria-label="김유경 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yookyung-kim.webp"></a><a data-person="a81fea43-b3bc-4ddf-b38b-803668df8ecd" href="#publications" data-en="Yookyung Kim">김유경</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/yookyung-kim.webp"><a data-person="a81fea43-b3bc-4ddf-b38b-803668df8ecd" href="#publications" data-en="Yookyung Kim">김유경</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Visual Perception">시각 인지</li>
@@ -209,7 +209,7 @@
   <li data-en="Monocular Depth Estimation">단안 깊이 추정</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/17888469-bff8-4867-a4b2-df47037a3018" target="_blank" rel="noopener" aria-label="복윤수 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yunsu-bok.webp"></a><a data-person="17888469-bff8-4867-a4b2-df47037a3018" href="#publications" data-en="Yunsu Bok">복윤수</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/yunsu-bok.webp"><a data-person="17888469-bff8-4867-a4b2-df47037a3018" href="#publications" data-en="Yunsu Bok">복윤수</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Autonomous Navigation">자율 항법</li>
@@ -217,7 +217,7 @@
   <li data-en="3D Map Visualization">3D 지도 시각화</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/9876082d-2bda-437e-9a99-9675cc875598" target="_blank" rel="noopener" aria-label="손지환 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/ji-hwan-son.webp"></a><a data-person="9876082d-2bda-437e-9a99-9675cc875598" href="#publications" data-en="Ji-Hwan Son">손지환</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/ji-hwan-son.webp"><a data-person="9876082d-2bda-437e-9a99-9675cc875598" href="#publications" data-en="Ji-Hwan Son">손지환</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Sensor Fusion">센서 융합</li>
@@ -225,7 +225,7 @@
   <li data-en="Gimbal Control">짐벌 제어</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/68a920e7-8009-4384-9f2b-fbc6fa7e91ff" target="_blank" rel="noopener" aria-label="이인재 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/injae-lee.webp"></a><a data-person="68a920e7-8009-4384-9f2b-fbc6fa7e91ff" href="#publications" data-en="Injae Lee">이인재</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/injae-lee.webp"><a data-person="68a920e7-8009-4384-9f2b-fbc6fa7e91ff" href="#publications" data-en="Injae Lee">이인재</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Ground Control">통합 관제</li>
@@ -233,7 +233,7 @@
   <li data-en="Real-Time Map Rendering">실시간 지도 렌더링</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/83b0d9b9-db79-4451-b2ca-82b69e97a728" target="_blank" rel="noopener" aria-label="장은영 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/eunyoung-chang.webp"></a><a data-person="83b0d9b9-db79-4451-b2ca-82b69e97a728" href="#publications" data-en="Eunyoung Chang">장은영</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/eunyoung-chang.webp"><a data-person="83b0d9b9-db79-4451-b2ca-82b69e97a728" href="#publications" data-en="Eunyoung Chang">장은영</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="3D Mapping">3D 지도 구축</li>
@@ -241,7 +241,7 @@
   <li data-en="GPU Rendering">GPU 렌더링</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/84397c82-c88e-480a-9ba6-f5c53297ab02" target="_blank" rel="noopener" aria-label="차지훈 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/jihun-cha.webp"></a><a data-person="84397c82-c88e-480a-9ba6-f5c53297ab02" href="#publications" data-en="Jihun Cha">차지훈</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/jihun-cha.webp"><a data-person="84397c82-c88e-480a-9ba6-f5c53297ab02" href="#publications" data-en="Jihun Cha">차지훈</a>
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Multi-Drone Coordination">다중 드론 협력</li>
@@ -251,7 +251,7 @@
 </li>
 </ul>
 <ul class="member-group senior">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/c092e16d-28f6-45a7-a52c-a7df5ecd6123" target="_blank" rel="noopener" aria-label="권용선 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/youngsun-kwon.webp"></a><a data-person="c092e16d-28f6-45a7-a52c-a7df5ecd6123" href="#publications" data-en="Youngsun Kwon">권용선</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/youngsun-kwon.webp"><a data-person="c092e16d-28f6-45a7-a52c-a7df5ecd6123" href="#publications" data-en="Youngsun Kwon">권용선</a>
 <p class="role" data-en="Senior Researcher">선임연구원</p>
 <ul class="interests">
   <li data-en="Path Planning">경로 계획</li>
@@ -259,7 +259,7 @@
   <li data-en="LiDAR Ground Segmentation">라이다 지면 분할</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/b7b2d195-414f-4a19-a2f2-7366427a0683" target="_blank" rel="noopener" aria-label="김수성 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/suseong-kim.webp"></a><a data-person="b7b2d195-414f-4a19-a2f2-7366427a0683" href="#publications" data-en="Suseong Kim">김수성</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/suseong-kim.webp"><a data-person="b7b2d195-414f-4a19-a2f2-7366427a0683" href="#publications" data-en="Suseong Kim">김수성</a>
 <p class="role" data-en="Senior Researcher">선임연구원</p>
 <ul class="interests">
   <li data-en="Flight Control">비행 제어</li>
@@ -267,7 +267,7 @@
   <li data-en="A* Pathfinding">A* 경로 탐색</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/6780c129-2c5b-43fc-972a-76760825558a" target="_blank" rel="noopener" aria-label="이기영 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/giyoung-lee.webp"></a><a data-person="6780c129-2c5b-43fc-972a-76760825558a" href="#publications" data-en="Giyoung Lee">이기영</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/giyoung-lee.webp"><a data-person="6780c129-2c5b-43fc-972a-76760825558a" href="#publications" data-en="Giyoung Lee">이기영</a>
 <p class="role" data-en="Senior Researcher">선임연구원</p>
 <ul class="interests">
   <li data-en="Visual Perception">시각 인지</li>
@@ -275,7 +275,7 @@
   <li data-en="Object Detection">객체 탐지</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" target="_blank" rel="noopener" aria-label="전영훈 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/younghun-john.webp"></a><a data-person="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" href="#publications" data-en="Younghun John">전영훈</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/younghun-john.webp"><a data-person="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" href="#publications" data-en="Younghun John">전영훈</a>
 <p class="role" data-en="Senior Researcher">선임연구원</p>
 <ul class="interests">
   <li data-en="Visual Perception">시각 인지</li>
@@ -283,7 +283,7 @@
   <li data-en="Point Cloud Processing">포인트 클라우드 처리</li>
 </ul>
 </li>
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/4a479a77-c81d-416c-a775-9d41145b9531" target="_blank" rel="noopener" aria-label="홍유경 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/youkyung-hong.webp"></a><a data-person="4a479a77-c81d-416c-a775-9d41145b9531" href="#publications" data-en="Youkyung Hong">홍유경</a>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/youkyung-hong.webp"><a data-person="4a479a77-c81d-416c-a775-9d41145b9531" href="#publications" data-en="Youkyung Hong">홍유경</a>
 <p class="role" data-en="Senior Researcher">선임연구원</p>
 <ul class="interests">
   <li data-en="Multi-Drone Coordination">다중 드론 협력</li>
@@ -293,7 +293,7 @@
 </li>
 </ul>
 <ul class="member-group support">
-<li><a class="portrait" href="https://ksp.etri.re.kr/ksp/user/7741d3ab-6982-4183-bcb7-3ad4c4d40362" target="_blank" rel="noopener" aria-label="서유미 · ETRI KSP"><img loading="lazy" width="168" height="168" alt="" src="portraits/yumi-seo.webp"></a><span data-en="Youmi Seo">서유미</span>
+<li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/yumi-seo.webp"><span data-en="Youmi Seo">서유미</span>
 <p class="role" data-en="Research Support Staff">실무원</p>
 </li>
 </ul>
@@ -311,7 +311,6 @@
 <section id="work">
 <small>RESEARCH OUTPUTS</small>
 <h2 data-en="Research Outputs">연구 성과</h2>
-<a class="side-link" href="https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%EC%97%B0%EA%B5%AC%EC%8B%A4" data-en="Search ETRI KSP">ETRI KSP 전체 검색</a>
 <div class="jump">
 <a href="#projects"><span data-en="Projects">연구과제</span><b>8</b></a>
 <a href="#publications"><span data-en="Papers">논문</span><b>40</b></a>
@@ -320,45 +319,45 @@
 <a href="#technology"><span data-en="Technology">기술 소개</span><b>1</b></a>
 </div>
 <section id="technology">
-<a class="record" href="https://ksp.etri.re.kr/ksp/techtran/read?id=5120-2025-00322" target="_blank" rel="noopener">
+<button type="button" class="record" data-source="techtran-5120-2025-00322" aria-haspopup="dialog">
 <strong data-en="Autonomous Searching Drone System">자율수색 드론 시스템</strong>
 <span data-en="Technology · Multi-drone search and real-time 3D mapping">기술 소개 · 다중 드론 수색과 실시간 3차원 지도 생성</span>
-</a>
+</button>
 </section>
 <section class="collection" id="projects">
 <h3 data-en="Projects">연구과제</h3>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=26IB4800" target="_blank" rel="noopener">
+<button type="button" class="record" data-source="funding-26IB4800" aria-haspopup="dialog">
 <strong><span data-en="Development of Multimodal Task-Action Data for Drone Behavior Learning">드론 행동지능 학습을 위한 멀티모달 임무·행동 의미정합 데이터 구축 기술 개발</span></strong>
 <span data-en="PI · Deokyun Kim · 26IB4800">책임자 김덕윤 · 26IB4800</span><span>2026.11.01 – 2028.10.31 <b data-start="2026-11-01" data-end="2028-10-31"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=22FS1600" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-22FS1600" aria-haspopup="dialog">
 <strong><span data-en="Development of Autonomous Drone Overcoming Forest Area">수풀지역 극복 자율비행 드론 개발</span></strong>
 <span data-en="PI · Jihun Cha · 22FS1600">책임자 차지훈 · 22FS1600</span><span>2022.12.01 – 2027.11.30 <b data-start="2022-12-01" data-end="2027-11-30"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=22HS5500" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-22HS5500" aria-haspopup="dialog">
 <strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">골든타임 확보를 위한 실종자 수색 다수 드론 자율비행 핵심기술 개발</span></strong>
 <span data-en="PI · Jihun Cha · 22HS5500">책임자 차지훈 · 22HS5500</span><span>2022.01.01 – 2026.12.31 <b data-start="2022-01-01" data-end="2026-12-31"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=21HT1300" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-21HT1300" aria-haspopup="dialog">
 <strong><span data-en="Development of the AI-based object detection, tracking, and classification system supporting EO/IR video signal">EO/IR 영상 기반 지능형 객체 탐지/추적/식별 시스템 개발</span></strong>
 <span data-en="PI · Jeong-Hwan Lee · 21HT1300">책임자 이정환 · 21HT1300</span><span>2021.06.01 – 2022.05.31 <b data-start="2021-06-01" data-end="2022-05-31"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=20JS1600" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-20JS1600" aria-haspopup="dialog">
 <strong><span data-en="Development of a 5G Drone System and Remote Operation System">5G 드론 시스템 및 원격운영시스템 개발</span></strong>
 <span data-en="PI · Byoung-Sun Lee (2020), Jihun Cha (2021–2024) · 20JS1600">책임자 이병선(2020), 차지훈(2021–2024) · 20JS1600</span><span>2020.04.23 – 2024.12.31 <b data-start="2020-04-23" data-end="2024-12-31"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=19MR1500" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-19MR1500" aria-haspopup="dialog">
 <strong><span data-en="Planning Research for Anti-Drone R&amp;D Project">불법 드론 대응 연구개발 지원방안 기획연구</span></strong>
 <span data-en="PI · Jihun Cha · 19MR1500">책임자 차지훈 · 19MR1500</span><span>2019.04.29 – 2019.10.28 <b data-start="2019-04-29" data-end="2019-10-28"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=18JR1300" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-18JR1300" aria-haspopup="dialog">
 <strong><span data-en="Police Lab · Small Drones for On-Site Police Support and Secondary Accident Prevention">폴리스랩 · 소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발</span></strong>
 <span data-en="PI · Jihun Cha · 18JR1300">책임자 차지훈 · 18JR1300</span><span>2018.08.01 – 2021.04.30 <b data-start="2018-08-01" data-end="2021-04-30"></b></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/funding/read?twSbjtNo=17HR2400" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="funding-17HR2400" aria-haspopup="dialog">
 <strong><span data-en="ETRI R&amp;D Support Program · Development of ICT Core Technologies for Safe Unmanned Vehicles">ETRI 연구개발지원사업 · 안전한 무인이동체를 위한 ICT 기반기술 개발</span></strong>
 <span data-en="PI · Jae Young Ahn · 17HR2400">책임자 안재영 · 17HR2400</span><span>2017.01.01 – 2021.12.31 <b data-start="2017-01-01" data-end="2021-12-31"></b></span>
-</a>
+</button>
 </section>
 <section class="collection" id="publications">
 <h3 data-en="Papers">논문</h3>
@@ -386,300 +385,300 @@
 <button id="reset" data-en="Reset">초기화</button><output id="count" aria-live="polite"></output>
 </div>
 <p id="empty" hidden data-en="No matching papers.">조건에 맞는 논문이 없습니다.</p>
-<a class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=73825" target="_blank" rel="noopener">
+<button type="button" class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-73825" aria-haspopup="dialog">
 <strong data-en="Class-wise LoRA Anchoring for Continual Post-Training of Open-Vocabulary Detectors">개방형 어휘 탐지기의 지속적 사후 학습을 위한 클래스별 LoRA 앵커링</strong>
 <span class="authors" data-en="Deokyun Kim, Giyoung Lee, Yookyung Kim, Jihun Cha">김덕윤, 이기영, 김유경, 차지훈</span><span>2026.12 · Conference on Neural Information Processing Systems (NeurIPS) 2026 Workshop : Continual Learning in the Era of Foundation Models and Embodied Agents</span>
-</a>
-<a class="record" data-year="2026" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=73826" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2026" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-73826" aria-haspopup="dialog">
 <strong data-en="Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue">숲속 수색·구조 환경에서 개방형 어휘 탐지기의 질의 구성 민감도</strong>
 <span class="authors" data-en="Deokyun Kim, Giyoung Lee, Yookyung Kim, Myungseok Ki, Jihun Cha">김덕윤, 이기영, 김유경, 기명석, 차지훈</span><span>2026.12 · Conference on Neural Information Processing Systems (NeurIPS) 2026 Workshop : Grounded and Faithful Vision-Language Models for Real-World Deployment</span>
-</a>
-<a class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=72950" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2026" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72950" aria-haspopup="dialog">
 <strong data-en="Deep Learning-based Detection of Military Equipment with Synthetic Infrared Images">합성 적외선 영상을 활용한 딥러닝 기반 군장비 탐지</strong>
 <span class="authors" data-en="Giyoung Lee, Deokyun Kim, Yookyung Kim, Jihun Cha">이기영, 김덕윤, 김유경, 차지훈</span><span>2026.06 · 한국군사과학기술학회지</span>
-</a>
-<a class="record" data-year="2026" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=72584" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2026" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72584" aria-haspopup="dialog">
 <strong data-en="ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection">ForestPersons: 수관 아래 실종자 탐지를 위한 대규모 데이터셋</strong>
 <span class="authors" data-en="Deokyun Kim, Jeongjun Lee, Jungwon Choi, Jonggeon Park, Giyoung Lee, Yookyung Kim, Myungseok Ki, Juho Lee, Jihun Cha">김덕윤, 이정준, 최정원, 박종건, 이기영, 김유경, 기명석, 이주호, 차지훈</span><span>2026.04 · International Conference on Learning Representations (ICLR) 2026</span>
-</a>
-<a class="record" data-year="2025" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=71255" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2025" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71255" aria-haspopup="dialog">
 <strong data-en="Deep Learning-based Soldier Detection in Forested Environments">수목 지역에서의 딥러닝 기반 군인 탐지</strong>
 <span class="authors" data-en="Deokyun Kim, Yookyung Kim, Giyoung Lee, Jihun Cha">김덕윤, 김유경, 이기영, 차지훈</span><span>2025.10 · 한국군사과학기술학회지</span>
-</a>
-<a class="record" data-year="2025" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=71956" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2025" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-71956" aria-haspopup="dialog">
 <strong data-en="Mission area partitioning using constrained K-means clustering">제약 조건을 적용한 K-평균 군집화 기반 임무 영역 분할</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2025.08 · International Conference for Women in Science and Technology (BIEN) 2025</span>
-</a>
-<a class="record" data-year="2025" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=71745" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2025" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71745" aria-haspopup="dialog">
 <strong data-en="Real-Time 3D Map Visualization and Update System using GPU-Based Point Cloud Rendering">GPU 기반 포인트 클라우드 렌더링을 활용한 실시간 3차원 지도 시각화 및 갱신 시스템</strong>
 <span class="authors" data-en="Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha">이인재, 복윤수, 장은영, 차지훈</span><span>2025.08 · International Conference for Women in Science and Technology (BIEN) 2025</span>
-</a>
-<a class="record" data-year="2024" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=69824" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2024" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69824" aria-haspopup="dialog">
 <strong data-en="Development of a Ground Control System for Multi-Drone Autonomous Missions">복수 드론 자율 임무 수행을 위한 지상관제 시스템 개발</strong>
 <span class="authors" data-en="Injae Lee, Youkyung Hong, Yunsu Bok, Jihun Cha">이인재, 홍유경, 복윤수, 차지훈</span><span>2024.11 · 대한전자공학회 학술 대회 (추계) 2024</span>
-</a>
-<a class="record" data-year="2024" data-authors="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=69863" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2024" data-authors="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69863" aria-haspopup="dialog">
 <strong data-en="Dynamic Object Detection Using 3D LiDAR: A Brief Survey">3차원 라이다를 이용한 동적 객체 탐지 기술 동향</strong>
 <span class="authors" data-en="Younghun John, Jihun Cha">전영훈, 차지훈</span><span>2024.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2024</span>
-</a>
-<a class="record" data-year="2024" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=69666" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2024" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69666" aria-haspopup="dialog">
 <strong data-en="Autonomous Structural Inspection with an Octocopter UAV: Integration of 3D LiDAR and Gimbal-Mounted Camera">옥토콥터 무인기를 이용한 자율 구조물 점검: 3차원 라이다와 짐벌 카메라의 통합</strong>
 <span class="authors" data-en="Ji-Hwan Son, Deokyun Kim, Jihun Cha">손지환, 김덕윤, 차지훈</span><span>2024.10 · International Conference on Systems, Man, and Cybernetics (SMC) 2024</span>
-</a>
-<a class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=69774" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69774" aria-haspopup="dialog">
 <strong data-en="Online Terrain Mapping for Exploring Dense Forests on Unmanned Aerial Vehicles">울창한 숲을 탐사하는 무인항공기의 실시간 지형 지도 작성</strong>
 <span class="authors" data-en="Youngsun Kwon, Suseong Kim, Youkyung Hong, Sanghyouk Choi, Jihun Cha">권용선, 김수성, 홍유경, 최상혁, 차지훈</span><span>2024.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2024</span>
-</a>
-<a class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=69775" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69775" aria-haspopup="dialog">
 <strong data-en="Survey on Developing Path Planning for Unmanned Aerial Vehicles">무인비행체 경로계획 기술 동향</strong>
 <span class="authors" data-en="Youngsun Kwon, Jihun Cha">권용선, 차지훈</span><span>2024.08 · 전자통신동향분석</span>
-</a>
-<a class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=69907" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2024" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69907" aria-haspopup="dialog">
 <strong data-en="Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments">산림 환경에서 무인항공기의 안전하고 효율적인 탐사 경로 계획</strong>
 <span class="authors" data-en="Youkyung Hong, Suseong Kim, Youngsun Kwon, Sanghyouk Choi, Jihun Cha">홍유경, 김수성, 권용선, 최상혁, 차지훈</span><span>2024.07 · AEROSPACE</span>
-</a>
-<a class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=67891" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67891" aria-haspopup="dialog">
 <strong data-en="A Study on Flight Data Transmission and Reception Between Drones and Control Systems in Mobile Communication Environments">이동통신 환경에서의 드론과 관제시스템간 비행데이터 연동에 관한 연구</strong>
 <span class="authors" data-en="Jeong-Hwan Lee, Jihun Cha">이정환, 차지훈</span><span>2023.11 · 한국항공우주학회 학술 대회 (추계) 2023</span>
-</a>
-<a class="record" data-year="2023" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=67892" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67892" aria-haspopup="dialog">
 <strong data-en="Experimental Analysis of Detector Candidates to Develop a Missing Person Search Drone Detector">실종자 수색 드론 탐지기 개발을 위한 후보 탐지기 실험 분석</strong>
 <span class="authors" data-en="Yookyung Kim, Jihun Cha">김유경, 차지훈</span><span>2023.11 · 한국항공우주학회 학술 대회 (추계) 2023</span>
-</a>
-<a class="record" data-year="2023" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=69926" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="" data-source="article-69926" aria-haspopup="dialog">
 <strong data-en="A Concept of Distributed Architecture for UAM Autonomous Flight Simulation in Highly Dense Corridor">고밀도 회랑 내 UAM 자율비행 시뮬레이션을 위한 분산형 구조 개념</strong>
 <span class="authors" data-en="Uihwan Choi, Jeonggi Yang, Soo Jeon Lee">최의환, 양정기, 이수전</span><span>2023.11 · 한국항공우주학회 학술 대회 (추계) 2023</span>
-</a>
-<a class="record" data-year="2023" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=68051" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-68051" aria-haspopup="dialog">
 <strong data-en="Implementation of a 3D Renderer based on Large-Scale Point Cloud Data">대용량 포인트 클라우드 기반  3D 전역 공간 렌더러 구현</strong>
 <span class="authors" data-en="Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha">이인재, 복윤수, 장은영, 차지훈</span><span>2023.11 · 대한전자공학회 학술 대회 (추계) 2023</span>
-</a>
-<a class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=67492" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67492" aria-haspopup="dialog">
 <strong data-en="Optimization of Video Streaming Using SRT Protocol in Mobile Communication Network">이동통신망에서 SRT 프로토콜을 이용한 영상 스트리밍 최적화</strong>
 <span class="authors" data-en="Jeong-Hwan Lee, Jihun Cha">이정환, 차지훈</span><span>2023.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2023</span>
-</a>
-<a class="record" data-year="2023" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=66479" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66479" aria-haspopup="dialog">
 <strong data-en="Extensions of Receding Horizon Task Assignment for Area Coverage in Dynamic Environments">동적 환경에서 영역 커버리지를 위한 이동 시계 임무 할당 기법의 확장</strong>
 <span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2023.06 · IEEE Transactions on Aerospace and Electronic Systems</span>
-</a>
-<a class="record" data-year="2023" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=67253" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2023" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67253" aria-haspopup="dialog">
 <strong data-en="Analyzing Detection Performance on Missing Person Dataset: The Impact of Gender, Posture, and Visibility">실종자 데이터셋에서의 탐지 성능 분석: 성별, 자세, 가시성에 따른 영향</strong>
 <span class="authors" data-en="Yookyung Kim, Myungseok Ki, Deokyun Kim, Jihun Cha">김유경, 기명석, 김덕윤, 차지훈</span><span>2023.04 · 한국항공우주학회 학술 대회 (춘계) 2023</span>
-</a>
-<a class="record" data-year="2022" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=66195" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2022" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66195" aria-haspopup="dialog">
 <strong data-en="Receding Horizon Task Assignment Algorithm Performance Analysis for Area Coverage Mission in Dynamic Environments">동적 환경에서 영역 커버리지 임무를 위한 RHTA 알고리즘 성능분석</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2022.11 · 한국항공우주학회 학술 대회 (추계) 2022</span>
-</a>
-<a class="record" data-year="2022" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=66057" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2022" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-66057" aria-haspopup="dialog">
 <strong data-en="Generalized Performance Analysis of Object Detection Algorithms for Search and Rescue Drones">실종자 수색 드론을 위한 탐지 알고리즘 일반화 성능 분석</strong>
 <span class="authors" data-en="Yookyung Kim, Deokyun Kim, Jihun Cha">김유경, 김덕윤, 차지훈</span><span>2022.11 · 한국항공우주학회 학술 대회 (추계) 2022</span>
-</a>
-<a class="record" data-year="2022" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=65787" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2022" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-65787" aria-haspopup="dialog">
 <strong data-en="A study on the development of an EO/IR image-based object classification artificial intelligence model">EO/IR 영상 기반 객체 분류 인공지능 모델 개발에 관한 연구</strong>
 <span class="authors" data-en="Jeong-Hwan Lee, Deokyun Kim, Myungseok Ki, Jihun Cha">이정환, 김덕윤, 기명석, 차지훈</span><span>2022.10 · 한국인터넷정보학회 학술 발표 대회 (추계) 2022</span>
-</a>
-<a class="record" data-year="2022" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=66293" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2022" data-authors="" data-source="article-66293" aria-haspopup="dialog">
 <strong data-en="Development and Test on the Drone Control Platform for operating Heterogeneous Drones in 5G network">5G 네트워크 기반 이기종 드론 관제 플랫폼 개발 및 시험</strong>
 <span class="authors" data-en="In Jun Kim, Jeonggi Yang, Kyungrak Lee, Taein Choi">김인준, 양정기, 이경락, 최태인</span><span>2022.06 · 한국통신학회 종합 학술 발표회 (하계) 2022</span>
-</a>
-<a class="record" data-year="2022" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=66196" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2022" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66196" aria-haspopup="dialog">
 <strong data-en="Task assignment and path planning for optimal area coverage of multiple UAVs">복수 무인항공기의 최적 영역 커버리지를 위한 임무 할당 및 경로 계획</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2022.04 · 한국항공우주학회 학술 대회 (춘계) 2022</span>
-</a>
-<a class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=64730" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64730" aria-haspopup="dialog">
 <strong data-en="Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation">A* 탐색 알고리즘과 최소 스냅 궤적 생성을 이용한 쿼드로터 경로 계획</strong>
 <span class="authors" data-en="Youkyung Hong, Suseong Kim, Yookyung Kim, Jihun Cha">홍유경, 김수성, 김유경, 차지훈</span><span>2021.12 · ETRI Journal</span>
-</a>
-<a class="record" data-year="2021" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=64014" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2021" data-authors="" data-source="article-64014" aria-haspopup="dialog">
 <strong data-en="Collision‐free local planner for unknown subterranean navigation">미지의 지하 환경에서 충돌을 회피하는 국소 경로 계획기</strong>
 <span class="authors" data-en="Sunggoo Jung, Hanseob Lee, David Hyunchul Shim, Ali-akbar Agha-mohammadi">정성구, 이한섭, 심현철, 알리악바르 아가모하마디</span><span>2021.08 · ETRI Journal</span>
-</a>
-<a class="record" data-year="2021" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=64962" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2021" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64962" aria-haspopup="dialog">
 <strong data-en="Scene Understanding for Unmanned Aerial Vehicle with Semantic Segmentation and Monocular Depth Estimation">의미론적 분할과 단안 영상 기반 깊이 추정을 동반한 무인이동체를 위한 장면 이해</strong>
 <span class="authors" data-en="Yookyung Kim, Han Oh, Jihun Cha">김유경, 오한, 차지훈</span><span>2021.07 · 한국항공우주학회 학술 대회 (춘계) 2021</span>
-</a>
-<a class="record" data-year="2021" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=64016" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2021" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64016" aria-haspopup="dialog">
 <strong data-en="Development of Autonomous Inspection System for Structural Safety Diagnosis using a UAV">구조물 안전 진단을 위한 무인비행체 기반 자동 검진 시스템 개발</strong>
 <span class="authors" data-en="Ji-Hwan Son, Deokyun Kim, Jihun Cha">손지환, 김덕윤, 차지훈</span><span>2021.06 · 제어·로봇·시스템학회 학술 대회 (ICROS) 2021</span>
-</a>
-<a class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=64698" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2021" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64698" aria-haspopup="dialog">
 <strong data-en="Autonomous Mission of Multi-UAV for Optimal Area Coverage">최적 영역 커버리지를 위한 다중 무인항공기의 자율 임무 수행</strong>
 <span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2021.04 · Sensors</span>
-</a>
-<a class="record" data-year="2020" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=62896" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2020" data-authors="" data-source="article-62896" aria-haspopup="dialog">
 <strong data-en="5G Technology for Autonomous Flight of Drone at Non-Visual Line of Sight">비가시권 드론 자율비행을 위한 5G 기술</strong>
 <span class="authors" data-en="Tae Chul Hong, Byoung-Sun Lee">홍태철, 이병선</span><span>2020.11 · 한국항공우주학회 학술 대회 (추계) 2020</span>
-</a>
-<a class="record" data-year="2020" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=63105" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2020" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63105" aria-haspopup="dialog">
 <strong data-en="Optimal area coverage of multiple unmanned aerial vehicles using greedy algorithm">Greedy 알고리즘을 이용한 복수 무인항공기의 최적 영역 커버리지</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2020.11 · 한국항공우주학회 학술 대회 (추계) 2020</span>
-</a>
-<a class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=63107" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63107" aria-haspopup="dialog">
 <strong data-en="Multi-UAV Routing with Priority using Mixed Integer Linear Programming">혼합정수 선형계획법을 이용한 우선순위 기반 다중 무인항공기 경로 설정</strong>
 <span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha">홍유경, 정성구, 김수성, 차지훈</span><span>2020.10 · International Conference on Control, Automation and Systems (ICCAS) 2020</span>
-</a>
-<a class="record" data-year="2020" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=63106" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2020" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63106" aria-haspopup="dialog">
 <strong data-en="Area coverage of unmanned aerial vehicles using mixed integer linear programming">혼합정수 선형계획법을 이용한 무인항공기의 영역 커버리지</strong>
 <span class="authors" data-en="Youkyung Hong, Jihun Cha">홍유경, 차지훈</span><span>2020.07 · 한국항공우주학회 학술 대회 (춘계) 2020</span>
-</a>
-<a class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=63138" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2020" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63138" aria-haspopup="dialog">
 <strong data-en="Integrated Global and Local Path Planning for Quadrotor Using Particle Swarm Optimization">입자 군집 최적화를 이용한 쿼드로터의 전역·국소 통합 경로 계획</strong>
 <span class="authors" data-en="Youkyung Hong, Suseong Kim, Jihun Cha">홍유경, 김수성, 차지훈</span><span>2020.07 · IFAC World Congress 2020</span>
-</a>
-<a class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" href="https://ksp.etri.re.kr/ksp/article/read?id=64963" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64963" aria-haspopup="dialog">
 <strong data-en="Point Clouds based Moving Obstacles Detection for Unmanned Aerial Vehicle">무인이동체를 위한 포인트 클라우드 기반 동적 장애물 탐지</strong>
 <span class="authors" data-en="Yookyung Kim, Suseong Kim, Jihun Cha">김유경, 김수성, 차지훈</span><span>2019.11 · 한국항공우주학회 학술 대회 (추계) 2019</span>
-</a>
-<a class="record" data-year="2019" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=61220" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61220" aria-haspopup="dialog">
 <strong data-en="Autonomous Flights of Unmanned Aerial Vehicles">무인기 자율 비행 기술 동향</strong>
 <span class="authors" data-en="Kicheoul Wang, Byoung-Sun Lee, Jaeyoung Ahn">왕기철, 이병선, 안재영</span><span>2019.10 · Smart Device Trend magazine</span>
-</a>
-<a class="record" data-year="2019" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=61674" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61674" aria-haspopup="dialog">
 <strong data-en="Switching Algorithm in Deep Urban Area Using DGNSS/RTK Technique and Multi-GNSS Carrier Phase Variation">도심 밀집 지역에서 DGNSS/RTK 기법과 다중 GNSS 반송파 위상 변화를 이용한 전환 알고리즘</strong>
 <span class="authors" data-en="Yongjun Lee, Cheolsoon Lim, Hyojung Yoon, Yebin Lee, Jeounghyeon Yun, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn">이용준, 임철순, 윤효정, 이예빈, 윤정현, 박병운, 황유라, 이병선, 안재영</span><span>2019.10 · International Symposium on Global Navigation Satellite System (ISGNSS) 2019</span>
-</a>
-<a class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" href="https://ksp.etri.re.kr/ksp/article/read?id=61100" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2019" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-61100" aria-haspopup="dialog">
 <strong data-en="Research Trends on Environmental Perception and Motion Planning for Unmanned Aerial Vehicles">무인 비행체의 환경 인지 및 경로 계획 연구 동향</strong>
 <span class="authors" data-en="Youkyung Hong, Yookyung Kim, Suseong Kim, Heesoo Lee, Jihun Cha">홍유경, 김유경, 김수성, 이희수, 차지훈</span><span>2019.06 · 전자통신동향분석</span>
-</a>
-<a class="record" data-year="2019" data-authors="" href="https://ksp.etri.re.kr/ksp/article/read?id=61676" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-year="2019" data-authors="" data-source="article-61676" aria-haspopup="dialog">
 <strong data-en="Direct Estimation of Multipath in a Deep Urban Area using Multi-GNSS Carrier Phase Variation and Previous Position">도심 밀집 지역에서 다중 GNSS 반송파 위상 변화와 이전 위치를 활용한 다중경로 오차 직접 추정</strong>
 <span class="authors" data-en="Yongjun Lee, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn">이용준, 박병운, 황유라, 이병선, 안재영</span><span>2019.04 · ION Pacific PNT 2019</span>
-</a>
+</button>
 </section>
 <section class="collection" id="patents">
 <h3 data-en="Patents">특허</h3>
-<a class="record" href="https://ksp.etri.re.kr/ksp/patent/read?id=PR20240596US" target="_blank" rel="noopener">
+<button type="button" class="record" data-source="patent-PR20240596US" aria-haspopup="dialog">
 <strong><span data-en="METHOD AND APPARATUS FOR CONTROLLING FLIGHT OF UNMANNED AERIAL VEHICLE">가변 피치 기능이 반영된 프로펠러의 추력 위상각 변화 추정 및 보상을 위한 센서 및 영상기반 비행 안정화 시스템</span></strong>
 <span><span data-en="Registered 2024 UNITED STATES">등록 2024 미국</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/patent/read?id=PR20210617KRa" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="patent-PR20210617KRa" aria-haspopup="dialog">
 <strong><span data-en="ENCODING APPARATUS PERFORMING INTER PREDICTION OPERATION BASED ON AN OVERLAP FRAME, AND OPERATING METHOD THEREOF">오버랩 프레임에 기초하여 인터 프리딕션 동작을 수행하는 인코딩 장치 및 그것의 동작 방법</span></strong>
 <span><span data-en="Registered 2023 KOREA">등록 2023 대한민국</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/patent/read?id=PR20200664KR" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="patent-PR20200664KR" aria-haspopup="dialog">
 <strong><span data-en="METHOD AND APPARATUS FOR GENERATING OPTIMAL PATH FOR AN UNMANNED AERIAL VEHICLE">무인 비행체의 최적 경로 생성 방법 및 장치</span></strong>
 <span><span data-en="Registered 2021 KOREA">등록 2021 대한민국</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/patent/read?id=PR20200271US" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="patent-PR20200271US" aria-haspopup="dialog">
 <strong><span data-en="METHOD OF COMPRESSING OCCUPANCY MAP OF THREE-DIMENSIONAL POINT CLOUD">국문: 포인트 클라우드 압축을 위한 손실 압축 과정의 구성 방법</span></strong>
 <span><span data-en="Registered 2021 UNITED STATES">등록 2021 미국</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/patent/read?id=PR20200271KRa" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="patent-PR20200271KRa" aria-haspopup="dialog">
 <strong><span data-en="METHOD FOR COMPRESSING OCCUPANCY MAP OF THREE-DIMENSIONAL POINT CLOUD">3차원 포인트 클라우드의 점유 지도 압축 방법</span></strong>
 <span><span data-en="Registered 2021 KOREA">등록 2021 대한민국</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/patent/read?id=PR20190968KR" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="patent-PR20190968KR" aria-haspopup="dialog">
 <strong><span data-en="Satellite navigation positioning system">위성항법 측위 시스템</span></strong>
 <span><span data-en="Registered 2020 KOREA">등록 2020 대한민국</span></span>
-</a>
+</button>
 </section>
 <section class="collection" id="reports">
 <h3 data-en="Reports">보고서</h3>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=38068" target="_blank" rel="noopener">
+<button type="button" class="record" data-source="report-38068" aria-haspopup="dialog">
 <strong><span data-en="5G Drone System and Remote Operation System Development">5G 드론 시스템 및 원격 운영 시스템 개발 (최종)</span></strong>
 <span><span data-en="Jihun Cha Final Report 2024">차지훈 최종 2024</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=37988" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-37988" aria-haspopup="dialog">
 <strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">골든타임 확보를 위한 실종자 수색 다수 드론 자율비행 핵심기술 개발 (3차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2024">차지훈 중간(연차) 2024</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=37099" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-37099" aria-haspopup="dialog">
 <strong><span data-en="자율드론 활용 1차 숲속 수색 실증 및 전문가 자문위원회 운영">자율드론 활용 1차 숲속 수색 실증 및 전문가 자문위원회 운영</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2024">차지훈 위탁 2024</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=37095" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-37095" aria-haspopup="dialog">
 <strong><span data-en="다중 속성 LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 개발">다중 속성 LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 개발</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2024">차지훈 위탁 2024</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=36549" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-36549" aria-haspopup="dialog">
 <strong><span data-en="5G Drone System and Remote Operation System Development">5G 드론 시스템 및 원격 운영 시스템 개발 (4차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2023">차지훈 중간(연차) 2023</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35980" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35980" aria-haspopup="dialog">
 <strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">골든타임 확보를 위한 실종자 수색 다수 드론 자율비행 핵심기술 개발 (2차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2023">차지훈 중간(연차) 2023</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=38806" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-38806" aria-haspopup="dialog">
 <strong><span data-en="안정성 및 실시간성이 향상된 인공지능 기반 자율비행 기술 개발">안정성 및 실시간성이 향상된 인공지능 기반 자율비행 기술 개발</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2022">차지훈 위탁 2022</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35206" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35206" aria-haspopup="dialog">
 <strong><span data-en="5G Drone System and Remote Operation System Development">5G 드론 시스템 및 원격 운영 시스템 개발 (3차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2022">차지훈 중간(연차) 2022</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35545" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35545" aria-haspopup="dialog">
 <strong><span data-en="숲속 실종자 및 유류품 수색 운용 개념 연구">숲속 실종자 및 유류품 수색 운용 개념 연구</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2022">차지훈 위탁 2022</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35069" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35069" aria-haspopup="dialog">
 <strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">골든타임 확보를 위한 실종자 수색 다수 드론 자율비행 핵심기술 개발 (1차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2022">차지훈 중간(연차) 2022</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35523" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35523" aria-haspopup="dialog">
 <strong><span data-en="LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 연구">LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 연구</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2022">차지훈 위탁 2022</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35438" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35438" aria-haspopup="dialog">
 <strong><span data-en="안전성 및 실시간성이 향상된 인공지능 기반 자율 비행 기술 개발">안전성 및 실시간성이 향상된 인공지능 기반 자율 비행 기술 개발</span></strong>
 <span><span data-en="Chae Deok Lim Annual Report (Commissioned) 2022">임채덕 위탁 2022</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=31559" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-31559" aria-haspopup="dialog">
 <strong><span data-en="현장 경찰 지원용 소형 드론의 제어 기술 개발">현장 경찰 지원용 소형 드론의 제어 기술 개발</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2021">차지훈 위탁 2021</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=29871" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-29871" aria-haspopup="dialog">
 <strong><span data-en="소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (최종)">소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (최종)</span></strong>
 <span><span data-en="Jihun Cha Final Report 2021">차지훈 최종 2021</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=30795" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-30795" aria-haspopup="dialog">
 <strong><span data-en="5G Drone System and Remote Operation System Development">5G 드론 시스템 및 원격 운영 시스템 개발 (2차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2021">차지훈 중간(연차) 2021</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=33487" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-33487" aria-haspopup="dialog">
 <strong><span data-en="Development of Multi-layer Mission Management and Mission Rest Technology for Multiple Drones">다수 드론의 다계층 임무 관리 및 임무 재설정 기술 개발</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2021">차지훈 위탁 2021</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=33498" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-33498" aria-haspopup="dialog">
 <strong><span data-en="딥러닝을 이용한 드론용 AI 학습 및 추론 기술 연구">딥러닝을 이용한 드론용 AI 학습 및 추론 기술 연구</span></strong>
 <span><span data-en="Chae Deok Lim Annual Report (Commissioned) 2021">임채덕 위탁 2021</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=27101" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-27101" aria-haspopup="dialog">
 <strong><span data-en="현장 경찰 지원용 소형 드론의 제어 기술 개발">현장 경찰 지원용 소형 드론의 제어 기술 개발</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2020">차지훈 위탁 2020</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=35678" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-35678" aria-haspopup="dialog">
 <strong><span data-en="Development of On-Site Police Support System using Small Drones">소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (세부) (3차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2020">차지훈 중간(연차) 2020</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=27105" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-27105" aria-haspopup="dialog">
 <strong><span data-en="5G Drone System and Remote Operation System Development">5G 드론 시스템 및 원격 운영 시스템 개발 (1차년도)</span></strong>
 <span><span data-en="Byoung-Sun Lee Annual Report 2020">이병선 중간(연차) 2020</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=27877" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-27877" aria-haspopup="dialog">
 <strong><span data-en="자율 비행 가상 환경 구현 및 HILS 기반 강화 학습">자율 비행 가상 환경 구현 및 HILS 기반 강화 학습</span></strong>
 <span><span data-en="Do Hyun Kim Annual Report (Commissioned) 2020">김도현 위탁 2020</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=18686" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-18686" aria-haspopup="dialog">
 <strong><span data-en="현장 경찰 지원용 소형 드론의 제어 기술 개발">현장 경찰 지원용 소형 드론의 제어 기술 개발</span></strong>
 <span><span data-en="Jihun Cha Annual Report (Commissioned) 2019">차지훈 위탁 2019</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=18394" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-18394" aria-haspopup="dialog">
 <strong><span data-en="Development of On-Site Police Support and Second Accident Prevention System Using Small Drones">소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (세부) (2차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2019">차지훈 중간(연차) 2019</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=26845" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-26845" aria-haspopup="dialog">
 <strong><span data-en="Development of On-Site Police Support and Second Accident Prevention System Using Small Drones">소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (총괄) (2차년도)</span></strong>
 <span><span data-en="Jihun Cha Annual Report 2019">차지훈 중간(연차) 2019</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=18173" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-18173" aria-haspopup="dialog">
 <strong><span data-en="Planning Research for Counter-UAS R&amp;D Project">불법 드론 대응 연구 개발 지원 방안 기획 연구</span></strong>
 <span><span data-en="Jihun Cha Final Report 2019">차지훈 최종 2019</span></span>
-</a>
-<a class="record" href="https://ksp.etri.re.kr/ksp/report/read?id=18557" target="_blank" rel="noopener">
+</button>
+<button type="button" class="record" data-source="report-18557" aria-haspopup="dialog">
 <strong><span data-en="The Research on the Autonomous Drone Navigation System using Reinforcement Learning in the CPS Environment">CPS 환경 상에서 강화 학습을 이용한 드론의 자율 비행 기술 연구</span></strong>
 <span><span data-en="Jeongil Seo Annual Report (Commissioned) 2019">서정일 위탁 2019</span></span>
-</a>
+</button>
 </section>
 </section>
 <section id="press">
@@ -919,6 +918,13 @@
 </main>
 <footer><div><a href="https://www.etri.re.kr/" data-en="ETRI · Autonomous Flight Laboratory">한국전자통신연구원 · 자율비행연구실</a>
 <a href="#about" data-en="Back to top">맨 위로</a></div></footer>
+<dialog id="record-detail" aria-labelledby="detail-title">
+<form method="dialog"><button autofocus data-en="Close">닫기</button></form>
+<small id="detail-category"></small>
+<h2 id="detail-title"></h2>
+<div id="detail-meta"></div>
+<a id="detail-source" target="_blank" rel="noopener" data-en="View source (ETRI KSP)">출처 보기 (ETRI KSP)</a>
+</dialog>
 <script src="research.js?v=1"></script>
-<script src="directory.js?v=7"></script>
+<script src="directory.js?v=8"></script>
 </html>
