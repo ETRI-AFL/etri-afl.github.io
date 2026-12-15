@@ -297,3 +297,9 @@ html:has(#record-detail[open]){overflow:hidden}
   #filters #paper-type{grid-column:1/-1;grid-row:2}
   #filters #reset{justify-self:start}
 }
+
+#video{margin-top:52px}
+.video-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-bottom:18px}
+.video-caption a{font-size:14px;font-weight:600}
+#video iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:12px;background:#07182a}
+@media(max-width:680px){#video{margin-top:36px}}
