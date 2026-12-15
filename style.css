@@ -83,12 +83,15 @@ h2{font-size:28px}
 #alumni li{padding:14px 0;text-align:center;font-weight:bold;color:var(--title)}
 @media(max-width:680px){#alumni ul{grid-template-columns:repeat(2,1fr)}}
 #team p{font-size:15px}
-#members{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:12px;margin-top:24px}
+#members{margin-top:24px}
+.member-group{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:0;margin:0 auto}
+.member-group.principal{max-width:846px}
+.member-group+.member-group{border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
 #filters{display:flex;align-items:center;justify-content:space-between;gap:10px}
-#members div{display:flex;flex-direction:column;align-items:center;gap:5px;padding:14px 5px;text-align:center}
+.member-group>li{flex:1 0 176px;max-width:205px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:14px 5px;text-align:center}
 #members .portrait{width:min(100%,168px)}
 #members img{width:min(100%,168px);display:block;height:auto;border-radius:50%;border:3px solid var(--ring);margin-bottom:8px}
-@media(max-width:450px){#members{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:450px){.member-group>li{flex-basis:calc(50% - 6px)}}
 #members [data-person],#members span{color:var(--title);font-weight:bold}
 #members .role{margin:0;font-size:14px;font-weight:600;color:var(--accent);line-height:1.5;text-wrap:balance}
 #members .interests{list-style:none;padding:0;margin:2px 0 0;line-height:1.6;word-break:keep-all;text-wrap:balance;color:var(--secondary);font-size:14px}
