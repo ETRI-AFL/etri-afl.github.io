@@ -201,7 +201,7 @@ for (const button of demos) {
     clip.muted = true
     clip.setAttribute('aria-labelledby', 'title-' + name)
     clip.poster = button.querySelector('img').src
-    clip.src = 'demos/' + name + '.mp4?v=2'
+    clip.src = 'demos/' + name + '.mp4?v=3'
     const pauseOthers = () => {
       for (const other of document.querySelectorAll('.demo video')) {
         if (other !== clip) other.pause()
