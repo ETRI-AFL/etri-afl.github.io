@@ -179,7 +179,7 @@ function openRecord(row) {
   zoom.scrollLeft = zoom.scrollTop = 0
 }
 for (const row of records.values()) row.onclick = () => openRecord(row)
-for (const button of document.querySelectorAll('.related')) {
+for (const button of document.querySelectorAll('.related[data-record]')) {
   button.onclick = () => openRecord(records.get(button.dataset.record))
 }
 
