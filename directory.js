@@ -190,22 +190,27 @@ const headerSize = new ResizeObserver(() => {
 })
 headerSize.observe(header)
 
-// Only load a flight clip when the visitor opens it.
-const player = document.querySelector('#player')
-const clip = player.querySelector('video')
-for (const button of document.querySelectorAll('[data-clip]')) {
+// Keep playback in the preview area and load only clips the visitor selects.
+const demos = document.querySelectorAll('[data-clip]')
+for (const button of demos) {
   button.onclick = () => {
-    const demo = button.closest('.demo')
-    player.querySelector('h3').textContent = demo.querySelector('h3').textContent
-    player.querySelector('p').textContent = demo.querySelector('p').textContent
+    const name = button.dataset.clip
+    const clip = document.createElement('video')
+    clip.controls = true
+    clip.playsInline = true
+    clip.muted = true
+    clip.setAttribute('aria-labelledby', 'title-' + name)
     clip.poster = button.querySelector('img').src
-    clip.src = 'demos/' + button.dataset.clip + '.mp4'
-    player.showModal()
+    clip.src = 'demos/' + name + '.mp4?v=2'
+    const pauseOthers = () => {
+      for (const other of document.querySelectorAll('.demo video')) {
+        if (other !== clip) other.pause()
+      }
+    }
+    pauseOthers()
+    clip.onplay = pauseOthers
+    button.replaceWith(clip)
+    clip.focus({preventScroll:true})
     clip.play().catch(() => { /* Native controls remain available. */ })
   }
-}
-player.onclose = () => {
-  clip.pause()
-  clip.removeAttribute('src')
-  clip.load()
 }
