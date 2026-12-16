@@ -85,7 +85,7 @@ def generate(lang):
     for paper in page.select('.paper-group .record'):
         papers.append({'@type':'ScholarlyArticle','headline':paper.strong.text,
                        'author':[{'@type':'Person','name':n.strip()} for n in paper.select_one('.authors').text.split(',')]})
-    title = 'ETRI Autonomous UAV Research Section | Drone Navigation and Search' if en else 'ETRI 자율비행연구실 | 드론 자율비행과 AI 기반 실종자 수색'
+    title = 'ETRI Autonomous Flight Research Section | Drone Navigation and Search' if en else 'ETRI 자율비행연구실 | 드론 자율비행과 AI 기반 실종자 수색'
     desc = ('ETRI designs autonomous drones for forest search. Explore field trials, LiDAR mapping, AI obstacle avoidance, multi-drone operations and publications.' if en else
             '한국전자통신연구원(ETRI) 자율비행연구실의 드론 설계·제작, 라이다 SLAM, AI 장애물 회피, 다중 드론 협력과 실종자 수색 기술을 실제 비행 영상과 연구 논문으로 소개합니다.')
     tags = metadata(lang,title,desc,'/demos/trajectory.webp',[dict(org,member=members),
