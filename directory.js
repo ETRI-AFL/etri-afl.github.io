@@ -59,6 +59,7 @@ toggle.onclick = () => {
   const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko'
   document.documentElement.lang = lang
   document.title = 'ETRI-AFL · ' + (lang === 'ko' ? '자율비행연구실' : 'Autonomous Flight Laboratory')
+  for (const image of thumbnails) image.alt = lang === 'ko' ? image.dataset.altKo : image.dataset.altEn
   query.placeholder = lang === 'ko' ? '논문 제목 또는 저자 검색' : 'Search by title or author'
   toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
   for (const label of labels) label.textContent = label.dataset[lang]
@@ -134,6 +135,31 @@ markSection()
 // Both technology examples and output lists open the same local record.
 const detail = document.querySelector('#record-detail')
 const records = new Map([...document.querySelectorAll('.record[data-source]')].map(row => [row.dataset.source, row]))
+const figure = detail.querySelector('figure')
+const zoom = figure.querySelector('button')
+const fullImage = zoom.querySelector('img')
+const thumbnails = document.querySelectorAll('.paper-figure')
+for (const image of thumbnails) image.dataset.altKo = image.alt
+
+zoom.onclick = () => {
+  const enlarged = zoom.getAttribute('aria-pressed') !== 'true'
+  zoom.setAttribute('aria-pressed', String(enlarged))
+  if (enlarged) zoom.scrollIntoView({block:'nearest'})
+}
+
+function showFigure(image) {
+  figure.hidden = !image
+  zoom.setAttribute('aria-pressed', 'false')
+  if (!image) {
+    fullImage.removeAttribute('src')
+    return
+  }
+  fullImage.src = image.src.replace('/thumb/', '/')
+  fullImage.alt = image.alt
+  figure.querySelector('figcaption span').textContent = image.alt
+  figure.querySelector('cite').textContent = image.dataset.credit
+}
+
 function openRecord(row) {
   const section = row.closest('section')
   const category = categories.find(link => link.hash === '#' + section.id)
@@ -147,7 +173,10 @@ function openRecord(row) {
     line.textContent = item.textContent
     meta.append(line)
   }
+  showFigure(row.querySelector('.paper-figure'))
   detail.showModal()
+  detail.scrollTop = 0
+  zoom.scrollLeft = zoom.scrollTop = 0
 }
 for (const row of records.values()) row.onclick = () => openRecord(row)
 for (const button of document.querySelectorAll('.related')) {

@@ -25,3 +25,9 @@ index.html에서 연구자 이름 아래의 `<ul class="interests">`에 대표 �
 헤더는 밝은 테마에서 `etri-afl.svg`, 어두운 테마에서 `etri-afl-dark.svg`를 사용합니다. 브라우저 탭에는 `flight.svg`, 모바일 홈 화면에는 `apple-touch-icon.png`를 사용합니다.
 
 ETRI 워드마크는 [ETRI 공식 CI](https://www.etri.re.kr/engcon/sub3/sub3_02.etri)의 AI 원본에서 변환한 벡터와 지정 RGB 색상(#0066A5, #F15A22)을 사용합니다. 오른쪽 AFL은 연구실 자체 디자인입니다.
+
+## 논문 대표 그림
+
+논문의 `button.record` 안에 있는 `img.paper-figure`를 참고하세요. `figures/thumb/논문번호.webp`에 목록용 축소본을, `figures/논문번호.webp`에 상세창용 그림을 같은 이름으로 저장합니다. `alt`와 `data-alt-en`에는 그림 번호와 국문·영문 설명을, `data-credit`에는 원문 식별자와 이용 조건을 기재합니다. 그림이 없는 논문은 이미지 태그 없이 표시합니다.
+
+그림은 각 논문에 실린 도판을 사용합니다. 73825, 73826, 72584는 연구실 보유 원고에서, 61674는 [ISGNSS 2019 발표 논문](https://ipnt.or.kr/bbs/board.php?bo_table=2019proc&wr_id=11)에서, 나머지는 ETRI KSP에 등록된 논문 원문에서 가져왔습니다. 각 그림의 저자와 발행 정보는 해당 논문의 상세창에 표시됩니다.
