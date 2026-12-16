@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reinforcement learning for drone obstacle avoidance in forests | ETRI Autonomous UAV Research Section</title>
+<meta name="description" content="During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.">
+<link rel="canonical" href="https://etri-afl.github.io/en/research/search/">
+<link rel="alternate" hreflang="ko" href="https://etri-afl.github.io/research/search/">
+<link rel="alternate" hreflang="en" href="https://etri-afl.github.io/en/research/search/">
+<link rel="alternate" hreflang="x-default" href="https://etri-afl.github.io/research/search/">
+<meta property="og:title" content="Reinforcement learning for drone obstacle avoidance in forests | ETRI Autonomous UAV Research Section">
+<meta property="og:description" content="During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://etri-afl.github.io/en/research/search/">
+<meta property="og:image" content="https://etri-afl.github.io/demos/search.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ResearchOrganization", "@id": "https://etri-afl.github.io/#lab", "name": "Autonomous UAV Research Section", "url": "https://etri-afl.github.io/en/", "parentOrganization": {"@type": "Organization", "name": "ETRI", "url": "https://www.etri.re.kr/"}}, {"@type": "VideoObject", "name": "Reinforcement learning for drone obstacle avoidance in forests", "description": "During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.", "thumbnailUrl": "https://etri-afl.github.io/demos/search.webp", "uploadDate": "2026-12-16T10:27:10+09:00", "duration": "PT45S", "contentUrl": "https://etri-afl.github.io/demos/search.mp4", "url": "https://etri-afl.github.io/en/research/search/", "publisher": {"@id": "https://etri-afl.github.io/#lab"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Autonomous UAV Research Section", "item": "https://etri-afl.github.io/en/"}, {"@type": "ListItem", "position": 2, "name": "Reinforcement learning for drone obstacle avoidance in forests", "item": "https://etri-afl.github.io/en/research/search/"}]}]}</script>
+<link rel="icon" href="/flight.svg?v=2" type="image/svg+xml">
+<script>
+  // Apply the stored preference before rendering the first frame.
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
+  const systemContrast = window.matchMedia('(prefers-contrast: more)')
+  let themeMode = 'auto'
+  try {
+    const saved = localStorage.getItem('afl-theme')
+    if (['dark', 'light', 'contrast'].includes(saved)) themeMode = saved
+  } catch {}
+  function applyTheme() {
+    const automatic = systemContrast.matches ? 'contrast' : (systemTheme.matches ? 'dark' : 'light')
+    document.documentElement.dataset.theme = themeMode === 'auto' ? automatic : themeMode
+  }
+  applyTheme()
+  systemTheme.addEventListener('change', applyTheme)
+  systemContrast.addEventListener('change', applyTheme)
+</script>
+<link rel="stylesheet" href="/style.css?v=42">
+</head>
+<body>
+<header><nav>
+<a aria-label="ETRI-AFL" class="brand" href="/en/#about">
+<img alt="ETRI-AFL" class="logo-light" height="64" src="/etri-afl.svg?v=2" width="326"/>
+<img alt="ETRI-AFL" class="logo-dark" height="64" src="/etri-afl-dark.svg?v=2" width="326"/>
+</a>
+<div class="section-links">
+<a data-en="About" href="/en/#about">About</a>
+<a data-en="Research" href="/en/#research">Research</a>
+<a data-en="Team" href="/en/#team">Team</a>
+<a data-en="Outputs" href="/en/#work">Outputs</a>
+<a data-en="Press" href="/en/#press">Press</a>
+</div>
+<div class="settings">
+<select aria-label="화면 테마 / Theme" id="theme">
+<option data-en="◐ System" value="auto">◐ System</option>
+<option data-en="☀ Light" value="light">☀ Light</option>
+<option data-en="☾ Dark" value="dark">☾ Dark</option>
+<option data-en="High contrast" value="contrast">High contrast</option>
+</select>
+<a class="language" href="/research/search/" hreflang="ko" lang="ko">한국어</a>
+</div>
+</nav></header>
+<main class="watch">
+<a href="/en/#research">← All demonstrations</a>
+<h1>Reinforcement learning for drone obstacle avoidance in forests</h1>
+<figure>
+<video controls playsinline muted preload="none" poster="/demos/search.webp" src="/demos/search.mp4" aria-label="Reinforcement learning for drone obstacle avoidance in forests" aria-describedby="summary"></video>
+<figcaption><b>00:45</b><p id="summary">During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.</p></figcaption>
+</figure>
+<div class="principles"><section><small>Path Planning</small><h2>Planning a route around trees</h2><p>The planner leaves clearance around obstacles and looks for open passages. It weighs travel distance against how much new terrain the drone can observe.</p></section><section><small>Flight Control</small><h2>Turning waypoints into smooth flight</h2><p>Straight segments turn abruptly at waypoints. A minimum-snap trajectory smooths these transitions, and the controller corrects deviations from the target position.</p></section></div>
+<section class="references">
+<h2><a href="/en/#publications">Related research</a></h2>
+<ul><li>Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments <span>(2024)</span></li><li>Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation <span>(2021)</span></li></ul>
+<a href="mailto:shchoi0226@etri.re.kr">Research inquiries · shchoi0226@etri.re.kr</a>
+</section>
+</main>
+<footer><div><a data-en="ETRI · Autonomous UAV Research Section" href="https://www.etri.re.kr/">ETRI · Autonomous UAV Research Section</a>
+<a data-en="Back to top" href="/en/#about">Back to top</a></div></footer>
+<script src="/theme.js?v=1"></script>
+</body></html>

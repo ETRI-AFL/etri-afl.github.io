@@ -4,13 +4,14 @@ const query = document.querySelector('#query')
 const paperType = document.querySelector('#paper-type')
 const groups = document.querySelectorAll('.paper-group')
 const papers = document.querySelectorAll('#publications .record')
-const toggle = document.querySelector('nav button')
-const labels = document.querySelectorAll('[data-en]')
-for (const label of labels) label.dataset.ko = label.textContent
+const languageLink = document.querySelector('.language')
+languageLink.addEventListener('click', () => {
+  languageLink.hash = location.hash
+})
 
 // Match both languages even after a visitor switches the displayed language.
 const searchable = [...papers].map(paper => [...paper.querySelectorAll('strong,.authors')]
-  .map(label => label.dataset.ko + ' ' + label.dataset.en).join(' ').toLowerCase())
+  .map(label => label.textContent + ' ' + (label.dataset.ko || label.dataset.en)).join(' ').toLowerCase())
 
 function filterPapers() {
   const terms = query.value.trim().toLowerCase().split(/\s+/)
@@ -55,32 +56,9 @@ function updateProjects() {
   }
 }
 
-toggle.onclick = () => {
-  const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko'
-  document.documentElement.lang = lang
-  document.title = 'ETRI-AFL · ' + document.querySelector('h1').dataset[lang]
-  for (const image of thumbnails) image.alt = lang === 'ko' ? image.dataset.altKo : image.dataset.altEn
-  query.placeholder = lang === 'ko' ? '논문 제목 또는 저자 검색' : 'Search by title or author'
-  toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
-  for (const label of labels) label.textContent = label.dataset[lang]
-  filterPapers()
-  updateProjects()
-}
+
 filterPapers()
 updateProjects()
-
-const themeSelector = document.querySelector('#theme')
-themeSelector.value = themeMode
-themeSelector.onchange = () => {
-  themeMode = themeSelector.value
-  applyTheme()
-  try {
-    if (themeMode === 'auto') localStorage.removeItem('afl-theme')
-    else localStorage.setItem('afl-theme', themeMode)
-  } catch {
-    // The current page still works when browser storage is disabled.
-  }
-}
 
 // Keep direct links and browser history working when switching collections.
 const categories = [...document.querySelectorAll('.jump a')]
@@ -138,8 +116,6 @@ const records = new Map([...document.querySelectorAll('.record[data-source]')].m
 const figure = detail.querySelector('figure')
 const zoom = figure.querySelector('button')
 const fullImage = zoom.querySelector('img')
-const thumbnails = document.querySelectorAll('.paper-figure')
-for (const image of thumbnails) image.dataset.altKo = image.alt
 
 zoom.onclick = () => {
   const enlarged = zoom.getAttribute('aria-pressed') !== 'true'
@@ -204,7 +180,7 @@ for (const button of demos) {
       clip.setAttribute('aria-describedby', button.getAttribute('aria-describedby'))
     }
     clip.poster = button.querySelector('img').src
-    clip.src = 'demos/' + name + '.mp4?v=4'
+    clip.src = '/demos/' + name + '.mp4?v=4'
     const pauseOthers = () => {
       for (const other of document.querySelectorAll('.demo video')) {
         if (other !== clip) other.pause()

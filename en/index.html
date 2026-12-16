@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<!-- search:start -->
+<title>ETRI Autonomous UAV Research Section | Drone Navigation and Search</title>
+<meta name="description" content="ETRI designs autonomous drones for forest search. Explore field trials, LiDAR mapping, AI obstacle avoidance, multi-drone operations and publications.">
+<link rel="canonical" href="https://etri-afl.github.io/en/">
+<link rel="alternate" hreflang="ko" href="https://etri-afl.github.io/">
+<link rel="alternate" hreflang="en" href="https://etri-afl.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://etri-afl.github.io/">
+<meta property="og:title" content="ETRI Autonomous UAV Research Section | Drone Navigation and Search">
+<meta property="og:description" content="ETRI designs autonomous drones for forest search. Explore field trials, LiDAR mapping, AI obstacle avoidance, multi-drone operations and publications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://etri-afl.github.io/en/">
+<meta property="og:image" content="https://etri-afl.github.io/demos/trajectory.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ResearchOrganization", "@id": "https://etri-afl.github.io/#lab", "name": "Autonomous UAV Research Section", "url": "https://etri-afl.github.io/en/", "parentOrganization": {"@type": "Organization", "name": "ETRI", "url": "https://www.etri.re.kr/"}, "member": [{"@type": "Person", "name": "Sanghyouk Choi", "jobTitle": "Lab Head", "image": "https://etri-afl.github.io/portraits/sanghyouk-choi.webp", "knowsAbout": ["Sensor Fusion", "Object Tracking", "Terrain Mapping"]}, {"@type": "Person", "name": "Injae Lee", "jobTitle": "CTO", "image": "https://etri-afl.github.io/portraits/injae-lee.webp", "knowsAbout": ["Ground Control", "Object Tracking", "Real-Time Map Rendering"]}, {"@type": "Person", "name": "Myungseok Ki", "jobTitle": "Principal Researcher", "image": "https://etri-afl.github.io/portraits/myungseok-ki.webp", "knowsAbout": ["Visual Perception", "EO/IR Image Classification", "Open-Vocabulary Object Detection"]}, {"@type": "Person", "name": "Yookyung Kim", "jobTitle": "Principal Researcher", "image": "https://etri-afl.github.io/portraits/yookyung-kim.webp", "knowsAbout": ["Visual Perception", "Vision-Language Models", "Training Dataset Development"]}, {"@type": "Person", "name": "Yunsu Bok", "jobTitle": "Principal Researcher", "image": "https://etri-afl.github.io/portraits/yunsu-bok.webp", "knowsAbout": ["Autonomous Navigation", "SLAM", "3D Map Visualization"]}, {"@type": "Person", "name": "Ji-Hwan Son", "jobTitle": "Principal Researcher", "image": "https://etri-afl.github.io/portraits/ji-hwan-son.webp", "knowsAbout": ["Sensor Fusion", "Camera–LiDAR Registration", "Gimbal Control"]}, {"@type": "Person", "name": "Eunyoung Chang", "jobTitle": "Principal Researcher", "image": "https://etri-afl.github.io/portraits/eunyoung-chang.webp", "knowsAbout": ["3D Mapping", "Point Cloud Compression", "Point Cloud Processing"]}, {"@type": "Person", "name": "Jihun Cha", "jobTitle": "Principal Researcher", "image": "https://etri-afl.github.io/portraits/jihun-cha.webp", "knowsAbout": ["Multi-Drone Coordination", "Task Allocation", "Ground Control"]}, {"@type": "Person", "name": "Youngsun Kwon", "jobTitle": "Senior Researcher", "image": "https://etri-afl.github.io/portraits/youngsun-kwon.webp", "knowsAbout": ["Path Planning", "Online Terrain Mapping", "LiDAR Ground Segmentation"]}, {"@type": "Person", "name": "Deokyun Kim", "jobTitle": "Senior Researcher", "image": "https://etri-afl.github.io/portraits/deokyun-kim.webp", "knowsAbout": ["Visual Perception", "Generative Models", "Object Detection"]}, {"@type": "Person", "name": "Suseong Kim", "jobTitle": "Senior Researcher", "image": "https://etri-afl.github.io/portraits/suseong-kim.webp", "knowsAbout": ["Flight Control", "Optimal Flight Trajectory Generation", "AI-Based Autonomous Flight"]}, {"@type": "Person", "name": "Giyoung Lee", "jobTitle": "Senior Researcher", "image": "https://etri-afl.github.io/portraits/giyoung-lee.webp", "knowsAbout": ["Visual Perception", "Infrared Image Synthesis", "Object Detection"]}, {"@type": "Person", "name": "Younghun John", "jobTitle": "Senior Researcher", "image": "https://etri-afl.github.io/portraits/younghun-john.webp", "knowsAbout": ["LiDAR-Based Environmental Perception", "LiDAR Moving Object Detection", "Point Cloud Processing"]}, {"@type": "Person", "name": "Youkyung Hong", "jobTitle": "Senior Researcher", "image": "https://etri-afl.github.io/portraits/youkyung-hong.webp", "knowsAbout": ["Multi-Drone Coordination", "Mission Area Partitioning", "Coverage Path Planning"]}, {"@type": "Person", "name": "Youmi Seo", "jobTitle": "Administrative Support Staff", "image": "https://etri-afl.github.io/portraits/yumi-seo.webp", "knowsAbout": []}]}, {"@type": "WebSite", "name": "ETRI Autonomous UAV Research Section", "url": "https://etri-afl.github.io/en/", "inLanguage": "en", "publisher": {"@id": "https://etri-afl.github.io/#lab"}}, {"@type": "ItemList", "name": "Papers", "itemListElement": [{"@type": "ScholarlyArticle", "headline": "Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Youngsun Kwon"}, {"@type": "Person", "name": "Sanghyouk Choi"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Extensions of Receding Horizon Task Assignment for Area Coverage in Dynamic Environments", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Sunggoo Jung"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Collision‐free local planner for unknown subterranean navigation", "author": [{"@type": "Person", "name": "Sunggoo Jung"}, {"@type": "Person", "name": "Hanseob Lee"}, {"@type": "Person", "name": "David Hyunchul Shim"}, {"@type": "Person", "name": "Ali-akbar Agha-mohammadi"}]}, {"@type": "ScholarlyArticle", "headline": "Autonomous Mission of Multi-UAV for Optimal Area Coverage", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Sunggoo Jung"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Class-wise LoRA Anchoring for Continual Post-Training of Open-Vocabulary Detectors", "author": [{"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Giyoung Lee"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue", "author": [{"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Giyoung Lee"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Myungseok Ki"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection", "author": [{"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Jeongjun Lee"}, {"@type": "Person", "name": "Jungwon Choi"}, {"@type": "Person", "name": "Jonggeon Park"}, {"@type": "Person", "name": "Giyoung Lee"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Myungseok Ki"}, {"@type": "Person", "name": "Juho Lee"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Mission area partitioning using constrained K-means clustering", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Real-Time 3D Map Visualization and Update System using GPU-Based Point Cloud Rendering", "author": [{"@type": "Person", "name": "Injae Lee"}, {"@type": "Person", "name": "Yunsu Bok"}, {"@type": "Person", "name": "Eunyoung Chang"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Dynamic Object Detection Using 3D LiDAR: A Brief Survey", "author": [{"@type": "Person", "name": "Younghun John"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Autonomous Structural Inspection with an Octocopter UAV: Integration of 3D LiDAR and Gimbal-Mounted Camera", "author": [{"@type": "Person", "name": "Ji-Hwan Son"}, {"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Online Terrain Mapping for Exploring Dense Forests on Unmanned Aerial Vehicles", "author": [{"@type": "Person", "name": "Youngsun Kwon"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Sanghyouk Choi"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Optimization of Video Streaming Using SRT Protocol in Mobile Communication Network", "author": [{"@type": "Person", "name": "Jeong-Hwan Lee"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Multi-UAV Routing with Priority using Mixed Integer Linear Programming", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Sunggoo Jung"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Integrated Global and Local Path Planning for Quadrotor Using Particle Swarm Optimization", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Switching Algorithm in Deep Urban Area Using DGNSS/RTK Technique and Multi-GNSS Carrier Phase Variation", "author": [{"@type": "Person", "name": "Yongjun Lee"}, {"@type": "Person", "name": "Cheolsoon Lim"}, {"@type": "Person", "name": "Hyojung Yoon"}, {"@type": "Person", "name": "Yebin Lee"}, {"@type": "Person", "name": "Jeounghyeon Yun"}, {"@type": "Person", "name": "Byungwoon Park"}, {"@type": "Person", "name": "Yoola Hwang"}, {"@type": "Person", "name": "Byoung-Sun Lee"}, {"@type": "Person", "name": "Jaeyoung Ahn"}]}, {"@type": "ScholarlyArticle", "headline": "Direct Estimation of Multipath in a Deep Urban Area using Multi-GNSS Carrier Phase Variation and Previous Position", "author": [{"@type": "Person", "name": "Yongjun Lee"}, {"@type": "Person", "name": "Byungwoon Park"}, {"@type": "Person", "name": "Yoola Hwang"}, {"@type": "Person", "name": "Byoung-Sun Lee"}, {"@type": "Person", "name": "Jaeyoung Ahn"}]}, {"@type": "ScholarlyArticle", "headline": "Deep Learning-based Detection of Military Equipment with Synthetic Infrared Images", "author": [{"@type": "Person", "name": "Giyoung Lee"}, {"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Deep Learning-based Soldier Detection in Forested Environments", "author": [{"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Giyoung Lee"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Survey on Developing Path Planning for Unmanned Aerial Vehicles", "author": [{"@type": "Person", "name": "Youngsun Kwon"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Autonomous Flights of Unmanned Aerial Vehicles", "author": [{"@type": "Person", "name": "Kicheoul Wang"}, {"@type": "Person", "name": "Byoung-Sun Lee"}, {"@type": "Person", "name": "Jaeyoung Ahn"}]}, {"@type": "ScholarlyArticle", "headline": "Research Trends on Environmental Perception and Motion Planning for Unmanned Aerial Vehicles", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Heesoo Lee"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Development of a Ground Control System for Multi-Drone Autonomous Missions", "author": [{"@type": "Person", "name": "Injae Lee"}, {"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Yunsu Bok"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "A Study on Flight Data Transmission and Reception Between Drones and Control Systems in Mobile Communication Environments", "author": [{"@type": "Person", "name": "Jeong-Hwan Lee"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Experimental Analysis of Detector Candidates to Develop a Missing Person Search Drone Detector", "author": [{"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "A Concept of Distributed Architecture for UAM Autonomous Flight Simulation in Highly Dense Corridor", "author": [{"@type": "Person", "name": "Uihwan Choi"}, {"@type": "Person", "name": "Jeonggi Yang"}, {"@type": "Person", "name": "Soo Jeon Lee"}]}, {"@type": "ScholarlyArticle", "headline": "Implementation of a 3D Renderer based on Large-Scale Point Cloud Data", "author": [{"@type": "Person", "name": "Injae Lee"}, {"@type": "Person", "name": "Yunsu Bok"}, {"@type": "Person", "name": "Eunyoung Chang"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Analyzing Detection Performance on Missing Person Dataset: The Impact of Gender, Posture, and Visibility", "author": [{"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Myungseok Ki"}, {"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Receding Horizon Task Assignment Algorithm Performance Analysis for Area Coverage Mission in Dynamic Environments", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Generalized Performance Analysis of Object Detection Algorithms for Search and Rescue Drones", "author": [{"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "A study on the development of an EO/IR image-based object classification artificial intelligence model", "author": [{"@type": "Person", "name": "Jeong-Hwan Lee"}, {"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Myungseok Ki"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Development and Test on the Drone Control Platform for operating Heterogeneous Drones in 5G network", "author": [{"@type": "Person", "name": "In Jun Kim"}, {"@type": "Person", "name": "Jeonggi Yang"}, {"@type": "Person", "name": "Kyungrak Lee"}, {"@type": "Person", "name": "Taein Choi"}]}, {"@type": "ScholarlyArticle", "headline": "Task assignment and path planning for optimal area coverage of multiple UAVs", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Scene Understanding for Unmanned Aerial Vehicle with Semantic Segmentation and Monocular Depth Estimation", "author": [{"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Han Oh"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Development of Autonomous Inspection System for Structural Safety Diagnosis using a UAV", "author": [{"@type": "Person", "name": "Ji-Hwan Son"}, {"@type": "Person", "name": "Deokyun Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "5G Technology for Autonomous Flight of Drone at Non-Visual Line of Sight", "author": [{"@type": "Person", "name": "Tae Chul Hong"}, {"@type": "Person", "name": "Byoung-Sun Lee"}]}, {"@type": "ScholarlyArticle", "headline": "Optimal area coverage of multiple unmanned aerial vehicles using greedy algorithm", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Area coverage of unmanned aerial vehicles using mixed integer linear programming", "author": [{"@type": "Person", "name": "Youkyung Hong"}, {"@type": "Person", "name": "Jihun Cha"}]}, {"@type": "ScholarlyArticle", "headline": "Point Clouds based Moving Obstacles Detection for Unmanned Aerial Vehicle", "author": [{"@type": "Person", "name": "Yookyung Kim"}, {"@type": "Person", "name": "Suseong Kim"}, {"@type": "Person", "name": "Jihun Cha"}]}]}]}</script>
+<!-- search:end -->
+<link href="/flight.svg?v=2" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<script>
+  // Apply the stored preference before rendering the first frame.
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
+  const systemContrast = window.matchMedia('(prefers-contrast: more)')
+  let themeMode = 'auto'
+  try {
+    const saved = localStorage.getItem('afl-theme')
+    if (['dark', 'light', 'contrast'].includes(saved)) themeMode = saved
+  } catch {}
+  function applyTheme() {
+    const automatic = systemContrast.matches ? 'contrast' : (systemTheme.matches ? 'dark' : 'light')
+    document.documentElement.dataset.theme = themeMode === 'auto' ? automatic : themeMode
+  }
+  applyTheme()
+  systemTheme.addEventListener('change', applyTheme)
+  systemContrast.addEventListener('change', applyTheme)
+</script>
+<link href="/style.css?v=42" rel="stylesheet"/>
+<header><nav>
+<a aria-label="ETRI-AFL" class="brand" href="#about">
+<img alt="ETRI-AFL" class="logo-light" height="64" src="/etri-afl.svg?v=2" width="326"/>
+<img alt="ETRI-AFL" class="logo-dark" height="64" src="/etri-afl-dark.svg?v=2" width="326"/>
+</a>
+<div class="section-links">
+<a data-en="About" href="#about">About</a>
+<a data-en="Research" href="#research">Research</a>
+<a data-en="Team" href="#team">Team</a>
+<a data-en="Outputs" href="#work">Outputs</a>
+<a data-en="Press" href="#press">Press</a>
+</div>
+<div class="settings">
+<select aria-label="화면 테마 / Theme" id="theme">
+<option data-en="◐ System" value="auto">◐ System</option>
+<option data-en="☀ Light" value="light">☀ Light</option>
+<option data-en="☾ Dark" value="dark">☾ Dark</option>
+<option data-en="High contrast" value="contrast">High contrast</option>
+</select>
+<a class="language" href="/" hreflang="ko" lang="ko">한국어</a>
+</div>
+</nav></header>
+<main id="about">
+<section class="intro">
+<div class="hero-copy">
+<div class="hero-text">
+<a class="institute" data-en="Electronics and Telecommunications Research Institute" href="https://www.etri.re.kr/">Electronics and Telecommunications Research Institute</a>
+<div class="affiliation" data-en="AI Robot &amp; Mobility Research Division, Physical AI Research Laboratory">AI Robot &amp; Mobility Research Division, Physical AI Research Laboratory</div>
+<h1 data-en="Autonomous UAV Research Section">Autonomous UAV Research Section</h1>
+<p data-en="We design and build autonomous drones in-house. They navigate between trees, share maps and work together to find missing people.">We design and build autonomous drones in-house. They navigate between trees, share maps and work together to find missing people.</p>
+<div class="hero-links">
+<a data-en="Flight demos" href="#research">Flight demos</a>
+<a data-en="Papers" href="#publications">Papers</a>
+</div>
+<address class="lab-contact">
+<strong data-en="Research inquiries · Sanghyouk Choi, Lab Head">Research inquiries · Sanghyouk Choi, Lab Head</strong>
+<div><a href="mailto:shchoi0226@etri.re.kr">shchoi0226@etri.re.kr</a>
+<div class="office-phone"><b data-en="Office">Office</b> <a href="tel:+82428600931"><bdi data-en="+82 42 860 0931">+82 42 860 0931</bdi></a></div></div>
+</address>
+</div>
+<article class="demo">
+<button aria-labelledby="play-label title-trajectory" data-clip="trajectory" type="button">
+<img alt="" fetchpriority="high" src="/demos/trajectory.webp"/>
+<span aria-hidden="true">00:14</span>
+</button>
+<a class="demo-link" href="/en/research/trajectory/"><h3 data-en="Flight trajectory optimization" id="title-trajectory">Flight trajectory optimization</h3></a>
+<p data-en="The drone follows a smooth trajectory through gaps between trees, turning as it passes through the forest.">The drone follows a smooth trajectory through gaps between trees, turning as it passes through the forest.</p>
+</article>
+</div>
+</section>
+<section id="research">
+<div id="demos">
+<small>FLIGHT DEMOS</small>
+<h2 data-en="Technology demonstrations">Technology demonstrations</h2>
+<span data-en="Play video" hidden="" id="play-label">Play video</span>
+<div class="demo-grid">
+<article class="demo">
+<button aria-labelledby="play-label title-search" data-clip="search" type="button">
+<img alt="" loading="lazy" src="/demos/search.webp"/>
+<span aria-hidden="true">00:45</span>
+</button>
+<a class="demo-link" href="/en/research/search/"><h3 data-en="Obstacle avoidance with reinforcement learning" id="title-search">Obstacle avoidance with reinforcement learning</h3></a>
+<p data-en="During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.">During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.</p>
+</article>
+<article class="demo">
+<button aria-labelledby="play-label title-night" data-clip="night" type="button">
+<img alt="" loading="lazy" src="/demos/night.webp"/>
+<span aria-hidden="true">00:40</span>
+</button>
+<a class="demo-link" href="/en/research/night/"><h3 data-en="Nighttime infrared detection" id="title-night">Nighttime infrared detection</h3></a>
+<p data-en="Night flight footage appears alongside infrared imagery. Red boxes mark people detected in the thermal view.">Night flight footage appears alongside infrared imagery. Red boxes mark people detected in the thermal view.</p>
+</article>
+<article class="demo">
+<button aria-describedby="speed-coaxial" aria-labelledby="play-label title-coaxial" data-clip="coaxial" type="button">
+<img alt="" loading="lazy" src="/demos/coaxial.webp"/>
+<span aria-hidden="true">00:40</span>
+</button>
+<div class="demo-heading">
+<a class="demo-link" href="/en/research/coaxial/"><h3 data-en="3D mapping with a coaxial drone" id="title-coaxial">3D mapping with a coaxial drone</h3></a>
+<span class="demo-speed" data-en="Flight 4× · Map 1×" id="speed-coaxial">Flight 4× · Map 1×</span>
+</div>
+<p data-en="A coaxial drone flies between trees. The following 3D point cloud reveals tree trunks and the forest floor.">A coaxial drone flies between trees. The following 3D point cloud reveals tree trunks and the forest floor.</p>
+</article>
+<article class="demo">
+<button aria-describedby="speed-control" aria-labelledby="play-label title-control" data-clip="control" type="button">
+<img alt="" loading="lazy" src="/demos/control.webp"/>
+<span aria-hidden="true">00:40</span>
+</button>
+<div class="demo-heading">
+<a class="demo-link" href="/en/research/control/"><h3 data-en="Multi-drone search coordination" id="title-control">Multi-drone search coordination</h3></a>
+<span class="demo-speed" data-en="8× speed" id="speed-control">8× speed</span>
+</div>
+<p data-en="The control station shows assigned search zones, coverage and live camera feeds so operators can monitor the mission.">The control station shows assigned search zones, coverage and live camera feeds so operators can monitor the mission.</p>
+</article>
+<article class="demo">
+<button aria-describedby="speed-terrain" aria-labelledby="play-label title-terrain" data-clip="terrain" type="button">
+<img alt="" loading="lazy" src="/demos/terrain.webp"/>
+<span aria-hidden="true">00:38</span>
+</button>
+<div class="demo-heading">
+<a class="demo-link" href="/en/research/terrain/"><h3 data-en="LiDAR terrain estimation" id="title-terrain">LiDAR terrain estimation</h3></a>
+<span class="demo-speed" data-en="8× speed" id="speed-terrain">8× speed</span>
+</div>
+<p data-en="LiDAR measurements reveal the height of the forest floor. The color map beside the flight footage shows elevation changes.">LiDAR measurements reveal the height of the forest floor. The color map beside the flight footage shows elevation changes.</p>
+</article>
+<article class="demo">
+<button aria-labelledby="play-label title-planning" data-clip="planning" type="button">
+<img alt="" loading="lazy" src="/demos/planning.webp"/>
+<span aria-hidden="true">00:38</span>
+</button>
+<a class="demo-link" href="/en/research/planning/"><h3 data-en="Real-time mapping and search path planning" id="title-planning">Real-time mapping and search path planning</h3></a>
+<p data-en="The drone maps open space, obstacles and unexplored areas in real time. As the map expands, it updates the search route.">The drone maps open space, obstacles and unexplored areas in real time. As the map expands, it updates the search route.</p>
+</article>
+<article class="demo">
+<button aria-labelledby="play-label title-navigation" data-clip="navigation" type="button">
+<img alt="" loading="lazy" src="/demos/navigation.webp"/>
+<span aria-hidden="true">00:28</span>
+</button>
+<a class="demo-link" href="/en/research/navigation/"><h3 data-en="High-speed autonomous navigation" id="title-navigation">High-speed autonomous navigation</h3></a>
+<p data-en="On this flight to a designated destination, the drone averaged 5 m/s. Onboard and external views show the same flight.">On this flight to a designated destination, the drone averaged 5 m/s. Onboard and external views show the same flight.</p>
+</article>
+</div>
+</div>
+<small>RESEARCH</small>
+<h2 data-en="Research Areas">Research Areas</h2>
+<div class="overview-layout">
+<figure class="overview">
+<a href="/lab-overview.webp" rel="noopener" target="_blank">
+<img alt="자율비행 드론 시스템 구성과 활용 분야 / Autonomous drone system and applications" height="1849" src="/lab-overview.webp" width="2400"/>
+<figcaption data-en="Autonomous flight technology and applications · View full image (Korean)">Autonomous flight technology and applications · View full image (Korean)</figcaption>
+</a>
+</figure>
+<div class="research-copy">
+<h3 data-en="How do drones search beneath a forest canopy?">How do drones search beneath a forest canopy?</h3>
+<p data-en="Each drone measures the distance to nearby trees and builds a map as it flies. Even under weak GPS signals, it estimates its position and plans a route through gaps in the forest.">Each drone measures the distance to nearby trees and builds a map as it flies. Even under weak GPS signals, it estimates its position and plans a route through gaps in the forest.</p>
+<p data-en="The drones split up the search area and combine their observations into one 3D map. When a camera spots a possible match, the team can review the image and its location together.">The drones split up the search area and combine their observations into one 3D map. When a camera spots a possible match, the team can review the image and its location together.</p>
+</div>
+</div>
+<h3 class="tech-heading" data-en="Core technologies">Core technologies</h3>
+<p class="research-note" data-en="Select a technology to explore a forest search scenario. The diagrams are illustrative.">Select a technology to explore a forest search scenario. The diagrams are illustrative.</p>
+<div class="explorer">
+<article id="tech-airframe">
+<h3 data-en="Drone Design and Fabrication">Drone Design and Fabrication</h3>
+<div class="explanation">
+<h4 data-en="We build drones for flight beneath the forest canopy">We build drones for flight beneath the forest canopy</h4>
+<p data-en="We design and build the airframe to carry the sensors needed for a search. We integrate LiDAR, cameras and flight and mission computers, then test the complete drone in the forest.">We design and build the airframe to carry the sensors needed for a search. We integrate LiDAR, cameras and flight and mission computers, then test the complete drone in the forest.</p>
+<a class="related" data-en="Coaxial Counter-Rotating Drone System" href="#technology">Coaxial Counter-Rotating Drone System</a>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="LiDAR and camera">LiDAR and camera</span><span data-en="Flight and mission computers">Flight and mission computers</span></div>
+</div>
+</article>
+<article id="tech-1">
+<h3 data-en="Visual Perception">Visual Perception</h3>
+<div class="explanation">
+<h4 data-en="How do we spot people among trees?">How do we spot people among trees?</h4>
+<p data-en="A detector marks possible sightings in camera images. Forest imagery helps us train and test it across different poses and partial occlusions.">A detector marks possible sightings in camera images. Forest imagery helps us train and test it across different poses and partial occlusions.</p>
+<button aria-haspopup="dialog" class="related" data-en="ForestPersons dataset" data-record="article-72584" type="button">ForestPersons dataset</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Camera view">Camera view</span><span data-en="Possible sighting">Possible sighting</span></div>
+</div>
+</article>
+<article id="tech-2">
+<h3 data-en="Sensor Fusion">Sensor Fusion</h3>
+<div class="explanation">
+<h4 data-en="Matching depth to camera images">Matching depth to camera images</h4>
+<p data-en="The camera captures appearance while LiDAR measures distance. Aligning their coordinate frames lets us estimate the range to an object in the image.">The camera captures appearance while LiDAR measures distance. Aligning their coordinate frames lets us estimate the range to an object in the image.</p>
+<button aria-haspopup="dialog" class="related" data-en="Integrating 3D LiDAR and a gimbal camera" data-record="article-69666" type="button">Integrating 3D LiDAR and a gimbal camera</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Camera view">Camera view</span><span data-en="LiDAR returns">LiDAR returns</span></div>
+</div>
+</article>
+<article id="tech-3">
+<h3 data-en="Autonomous Navigation">Autonomous Navigation</h3>
+<div class="explanation">
+<h4 data-en="Finding a position without reliable GPS">Finding a position without reliable GPS</h4>
+<p data-en="SLAM estimates the drone’s position while building a map. Matching tree locations across successive scans reveals how far and in which direction the drone has moved.">SLAM estimates the drone’s position while building a map. Matching tree locations across successive scans reveals how far and in which direction the drone has moved.</p>
+<a class="related" data-en="Autonomous Searching Drone System" href="#technology">Autonomous Searching Drone System</a>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Estimated track">Estimated track</span><span data-en="Landmarks">Landmarks</span></div>
+</div>
+</article>
+<article id="tech-4">
+<h3 data-en="Path Planning">Path Planning</h3>
+<div class="explanation">
+<h4 data-en="Planning a route around trees">Planning a route around trees</h4>
+<p data-en="The planner leaves clearance around obstacles and looks for open passages. It weighs travel distance against how much new terrain the drone can observe.">The planner leaves clearance around obstacles and looks for open passages. It weighs travel distance against how much new terrain the drone can observe.</p>
+<button aria-haspopup="dialog" class="related" data-en="Exploration planning in forests" data-record="article-69907" type="button">Exploration planning in forests</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Planned route">Planned route</span><span data-en="Clearance zones">Clearance zones</span></div>
+</div>
+</article>
+<article id="tech-5">
+<h3 data-en="Flight Control">Flight Control</h3>
+<div class="explanation">
+<h4 data-en="Turning waypoints into smooth flight">Turning waypoints into smooth flight</h4>
+<p data-en="Straight segments turn abruptly at waypoints. A minimum-snap trajectory smooths these transitions, and the controller corrects deviations from the target position.">Straight segments turn abruptly at waypoints. A minimum-snap trajectory smooths these transitions, and the controller corrects deviations from the target position.</p>
+<button aria-haspopup="dialog" class="related" data-en="A* search and minimum-snap trajectories" data-record="article-64730" type="button">A* search and minimum-snap trajectories</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Target trajectory">Target trajectory</span><span data-en="Waypoints">Waypoints</span></div>
+</div>
+</article>
+<article id="tech-6">
+<h3 data-en="Multi-Drone Coordination">Multi-Drone Coordination</h3>
+<div class="explanation">
+<h4 data-en="Dividing the search area">Dividing the search area</h4>
+<p data-en="We partition the search area to limit overlap. Each drone receives a sector and a coverage path that sweeps across it.">We partition the search area to limit overlap. Each drone receives a sector and a coverage path that sweeps across it.</p>
+<button aria-haspopup="dialog" class="related" data-en="Constrained mission area partitioning" data-record="article-71956" type="button">Constrained mission area partitioning</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Coverage paths">Coverage paths</span><span data-en="Sector boundaries">Sector boundaries</span></div>
+</div>
+</article>
+<article id="tech-7">
+<h3 data-en="3D Mapping">3D Mapping</h3>
+<div class="explanation">
+<h4 data-en="Reconstructing the forest in 3D">Reconstructing the forest in 3D</h4>
+<p data-en="LiDAR samples accumulate in a shared coordinate frame to form a point cloud. Separating ground from vegetation and updating new observations reveals changes in elevation.">LiDAR samples accumulate in a shared coordinate frame to form a point cloud. Separating ground from vegetation and updating new observations reveals changes in elevation.</p>
+<button aria-haspopup="dialog" class="related" data-en="Real-time 3D map visualization" data-record="article-71745" type="button">Real-time 3D map visualization</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Ground points">Ground points</span><span data-en="Vegetation points">Vegetation points</span></div>
+</div>
+</article>
+<article id="tech-8">
+<h3 data-en="Ground Control">Ground Control</h3>
+<div class="explanation">
+<h4 data-en="Linking sightings to locations">Linking sightings to locations</h4>
+<p data-en="The ground station brings drone positions and flight tracks together on one map. The search team can review each potential sighting alongside the corresponding camera image.">The ground station brings drone positions and flight tracks together on one map. The search team can review each potential sighting alongside the corresponding camera image.</p>
+<button aria-haspopup="dialog" class="related" data-en="Multi-drone ground control system" data-record="article-69824" type="button">Multi-drone ground control system</button>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="Drone tracks">Drone tracks</span><span data-en="Sighting to review">Sighting to review</span></div>
+</div>
+</article>
+</div>
+</section>
+<section id="team">
+<small>TEAM</small>
+<h2 data-en="Team">Team</h2>
+<div id="members">
+<ul class="member-group leadership">
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/sanghyouk-choi.webp" width="168"/><a data-en="Sanghyouk Choi" data-person="c8b2c225-5b04-44a3-9666-11e4fd31bf99" href="#publications">Sanghyouk Choi</a>
+<p class="role" data-en="Lab Head">Lab Head</p>
+<ul class="interests">
+<li data-en="Sensor Fusion">Sensor Fusion</li>
+<li data-en="Object Tracking">Object Tracking</li>
+<li data-en="Terrain Mapping">Terrain Mapping</li>
+</ul>
+<address class="head-contact">
+<a href="mailto:shchoi0226@etri.re.kr">shchoi0226@etri.re.kr</a>
+<div class="office-phone"><b data-en="Office">Office</b> <a href="tel:+82428600931"><bdi data-en="+82 42 860 0931">+82 42 860 0931</bdi></a></div>
+</address>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/injae-lee.webp" width="168"/><a data-en="Injae Lee" data-person="68a920e7-8009-4384-9f2b-fbc6fa7e91ff" href="#publications">Injae Lee</a>
+<p class="role" data-en="CTO">CTO</p>
+<ul class="interests">
+<li data-en="Ground Control">Ground Control</li>
+<li data-en="Object Tracking">Object Tracking</li>
+<li data-en="Real-Time Map Rendering">Real-Time Map Rendering</li>
+</ul>
+</li>
+</ul>
+<ul class="member-group principal">
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/myungseok-ki.webp" width="168"/><a data-en="Myungseok Ki" data-person="b50704d9-f454-4791-94f0-de3edeb8d2db" href="#publications">Myungseok Ki</a>
+<p class="role" data-en="Principal Researcher">Principal Researcher</p>
+<ul class="interests">
+<li data-en="Visual Perception">Visual Perception</li>
+<li data-en="EO/IR Image Classification">EO/IR Image Classification</li>
+<li data-en="Open-Vocabulary Object Detection">Open-Vocabulary Object Detection</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/yookyung-kim.webp" width="168"/><a data-en="Yookyung Kim" data-person="a81fea43-b3bc-4ddf-b38b-803668df8ecd" href="#publications">Yookyung Kim</a>
+<p class="role" data-en="Principal Researcher">Principal Researcher</p>
+<ul class="interests">
+<li data-en="Visual Perception">Visual Perception</li>
+<li data-en="Vision-Language Models">Vision-Language Models</li>
+<li data-en="Training Dataset Development">Training Dataset Development</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/yunsu-bok.webp" width="168"/><a data-en="Yunsu Bok" data-person="17888469-bff8-4867-a4b2-df47037a3018" href="#publications">Yunsu Bok</a>
+<p class="role" data-en="Principal Researcher">Principal Researcher</p>
+<ul class="interests">
+<li data-en="Autonomous Navigation">Autonomous Navigation</li>
+<li data-en="SLAM">SLAM</li>
+<li data-en="3D Map Visualization">3D Map Visualization</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/ji-hwan-son.webp" width="168"/><a data-en="Ji-Hwan Son" data-person="9876082d-2bda-437e-9a99-9675cc875598" href="#publications">Ji-Hwan Son</a>
+<p class="role" data-en="Principal Researcher">Principal Researcher</p>
+<ul class="interests">
+<li data-en="Sensor Fusion">Sensor Fusion</li>
+<li data-en="Camera–LiDAR Registration">Camera–LiDAR Registration</li>
+<li data-en="Gimbal Control">Gimbal Control</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/eunyoung-chang.webp" width="168"/><a data-en="Eunyoung Chang" data-person="83b0d9b9-db79-4451-b2ca-82b69e97a728" href="#publications">Eunyoung Chang</a>
+<p class="role" data-en="Principal Researcher">Principal Researcher</p>
+<ul class="interests">
+<li data-en="3D Mapping">3D Mapping</li>
+<li data-en="Point Cloud Compression">Point Cloud Compression</li>
+<li data-en="Point Cloud Processing">Point Cloud Processing</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/jihun-cha.webp" width="168"/><a data-en="Jihun Cha" data-person="84397c82-c88e-480a-9ba6-f5c53297ab02" href="#publications">Jihun Cha</a>
+<p class="role" data-en="Principal Researcher">Principal Researcher</p>
+<ul class="interests">
+<li data-en="Multi-Drone Coordination">Multi-Drone Coordination</li>
+<li data-en="Task Allocation">Task Allocation</li>
+<li data-en="Ground Control">Ground Control</li>
+</ul>
+</li>
+</ul>
+<ul class="member-group senior">
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/youngsun-kwon.webp" width="168"/><a data-en="Youngsun Kwon" data-person="c092e16d-28f6-45a7-a52c-a7df5ecd6123" href="#publications">Youngsun Kwon</a>
+<p class="role" data-en="Senior Researcher">Senior Researcher</p>
+<ul class="interests">
+<li data-en="Path Planning">Path Planning</li>
+<li data-en="Online Terrain Mapping">Online Terrain Mapping</li>
+<li data-en="LiDAR Ground Segmentation">LiDAR Ground Segmentation</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/deokyun-kim.webp" width="168"/><a data-en="Deokyun Kim" data-person="a48bfe14-5364-4fd8-b827-3fb365723146" href="#publications">Deokyun Kim</a>
+<p class="role" data-en="Senior Researcher">Senior Researcher</p>
+<ul class="interests">
+<li data-en="Visual Perception">Visual Perception</li>
+<li data-en="Generative Models">Generative Models</li>
+<li data-en="Object Detection">Object Detection</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/suseong-kim.webp" width="168"/><a data-en="Suseong Kim" data-person="b7b2d195-414f-4a19-a2f2-7366427a0683" href="#publications">Suseong Kim</a>
+<p class="role" data-en="Senior Researcher">Senior Researcher</p>
+<ul class="interests">
+<li data-en="Flight Control">Flight Control</li>
+<li data-en="Optimal Flight Trajectory Generation">Optimal Flight Trajectory Generation</li>
+<li data-en="AI-Based Autonomous Flight">AI-Based Autonomous Flight</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/giyoung-lee.webp" width="168"/><a data-en="Giyoung Lee" data-person="6780c129-2c5b-43fc-972a-76760825558a" href="#publications">Giyoung Lee</a>
+<p class="role" data-en="Senior Researcher">Senior Researcher</p>
+<ul class="interests">
+<li data-en="Visual Perception">Visual Perception</li>
+<li data-en="Infrared Image Synthesis">Infrared Image Synthesis</li>
+<li data-en="Object Detection">Object Detection</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/younghun-john.webp" width="168"/><a data-en="Younghun John" data-person="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9" href="#publications">Younghun John</a>
+<p class="role" data-en="Senior Researcher">Senior Researcher</p>
+<ul class="interests">
+<li data-en="LiDAR-Based Environmental Perception">LiDAR-Based Environmental Perception</li>
+<li data-en="LiDAR Moving Object Detection">LiDAR Moving Object Detection</li>
+<li data-en="Point Cloud Processing">Point Cloud Processing</li>
+</ul>
+</li>
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/youkyung-hong.webp" width="168"/><a data-en="Youkyung Hong" data-person="4a479a77-c81d-416c-a775-9d41145b9531" href="#publications">Youkyung Hong</a>
+<p class="role" data-en="Senior Researcher">Senior Researcher</p>
+<ul class="interests">
+<li data-en="Multi-Drone Coordination">Multi-Drone Coordination</li>
+<li data-en="Mission Area Partitioning">Mission Area Partitioning</li>
+<li data-en="Coverage Path Planning">Coverage Path Planning</li>
+</ul>
+</li>
+</ul>
+<ul class="member-group support">
+<li><img alt="" class="portrait" height="168" loading="lazy" src="/portraits/yumi-seo.webp" width="168"/><span data-en="Youmi Seo">Youmi Seo</span>
+<p class="role" data-en="Administrative Support Staff">Administrative Support Staff</p>
+</li>
+</ul>
+</div>
+</section>
+<section id="work">
+<small>RESEARCH OUTPUTS</small>
+<h2 data-en="Research Outputs">Research Outputs</h2>
+<div class="jump">
+<a href="#projects"><span data-en="Projects">Projects</span><b>8</b></a>
+<a href="#publications"><span data-en="Papers">Papers</span><b>40</b></a>
+<a href="#patents"><span data-en="Patents">Patents</span><b>6</b></a>
+<a href="#reports"><span data-en="Reports">Reports</span><b>26</b></a>
+<a href="#technology"><span data-en="Transfer">Transfer</span><b>3</b></a>
+</div>
+<section class="collection" id="technology">
+<h3 data-en="Technology Transfer">Technology Transfer</h3>
+<a class="record" href="https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?t_id=1520-2022-00451" hreflang="ko" rel="noopener" target="_blank">
+<strong data-en="EO/IR Image-Based Drone Detection and Tracking System">EO/IR Image-Based Drone Detection and Tracking System</strong>
+</a>
+<a class="record" href="https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?t_id=5120-2025-00322" hreflang="ko" rel="noopener" target="_blank">
+<strong data-en="Autonomous Searching Drone System">Autonomous Searching Drone System</strong>
+</a>
+<a class="record" href="https://itec.etri.re.kr/httx/itec/sub02/sub02_01_1.do?t_id=5120-2025-00485" hreflang="ko" rel="noopener" target="_blank">
+<strong data-en="Coaxial Counter-Rotating Drone System">Coaxial Counter-Rotating Drone System</strong>
+</a>
+</section>
+<section class="collection" id="projects">
+<h3 data-en="Projects">Projects</h3>
+<article class="record">
+<strong><span data-en="Development of Multimodal Task-Action Data for Drone Behavior Learning">Development of Multimodal Task-Action Data for Drone Behavior Learning</span></strong>
+<span>2026.11.01 – 2028.10.31 <b data-end="2028-10-31" data-start="2026-11-01"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="Development of Autonomous Drone Overcoming Forest Area">Development of Autonomous Drone Overcoming Forest Area</span></strong>
+<span>2022.12.01 – 2027.11.30 <b data-end="2027-11-30" data-start="2022-12-01"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">Development of Core Technologies for Autonomous Searching Drones</span></strong>
+<span>2022.01.01 – 2026.12.31 <b data-end="2026-12-31" data-start="2022-01-01"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="Development of the AI-based object detection, tracking, and classification system supporting EO/IR video signal">Development of the AI-based object detection, tracking, and classification system supporting EO/IR video signal</span></strong>
+<span>2021.06.01 – 2022.05.31 <b data-end="2022-05-31" data-start="2021-06-01"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="Development of a 5G Drone System and Remote Operation System">Development of a 5G Drone System and Remote Operation System</span></strong>
+<span>2020.04.23 – 2024.12.31 <b data-end="2024-12-31" data-start="2020-04-23"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="Planning Research for Anti-Drone R&amp;D Project">Planning Research for Anti-Drone R&amp;D Project</span></strong>
+<span>2019.04.29 – 2019.10.28 <b data-end="2019-10-28" data-start="2019-04-29"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="Police Lab · Small Drones for On-Site Police Support and Secondary Accident Prevention">Police Lab · Small Drones for On-Site Police Support and Secondary Accident Prevention</span></strong>
+<span>2018.08.01 – 2021.04.30 <b data-end="2021-04-30" data-start="2018-08-01"></b></span>
+</article>
+<article class="record">
+<strong><span data-en="ETRI R&amp;D Support Program · Development of ICT Core Technologies for Safe Unmanned Vehicles">ETRI R&amp;D Support Program · Development of ICT Core Technologies for Safe Unmanned Vehicles</span></strong>
+<span>2017.01.01 – 2021.12.31 <b data-end="2021-12-31" data-start="2017-01-01"></b></span>
+</article>
+</section>
+<section class="collection" id="publications">
+<h3 data-en="Papers">Papers</h3>
+<div hidden="" id="filters">
+<label class="paper-search">
+<svg aria-hidden="true" fill="none" height="19" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="19"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg>
+<input aria-label="논문 제목 또는 저자 검색 / Search by title or author" id="query" placeholder="Search by title or author" type="search"/>
+</label>
+<select aria-label="논문 분류 / Publication type" id="paper-type"><option data-en="All types" value="">All types</option>
+<option data-en="International Journals" value="international-journal">International Journals</option>
+<option data-en="International Conferences" value="international-conference">International Conferences</option>
+<option data-en="Domestic Journals" value="domestic-journal">Domestic Journals</option>
+<option data-en="Domestic Conferences" value="domestic-conference">Domestic Conferences</option>
+</select>
+<select aria-label="연구자 / Researcher" id="author"><option data-en="All researchers" value="">All researchers</option>
+<option data-en="Youngsun Kwon" value="c092e16d-28f6-45a7-a52c-a7df5ecd6123">Youngsun Kwon</option>
+<option data-en="Myungseok Ki" value="b50704d9-f454-4791-94f0-de3edeb8d2db">Myungseok Ki</option>
+<option data-en="Deokyun Kim" value="a48bfe14-5364-4fd8-b827-3fb365723146">Deokyun Kim</option>
+<option data-en="Suseong Kim" value="b7b2d195-414f-4a19-a2f2-7366427a0683">Suseong Kim</option>
+<option data-en="Yookyung Kim" value="a81fea43-b3bc-4ddf-b38b-803668df8ecd">Yookyung Kim</option>
+<option data-en="Yunsu Bok" value="17888469-bff8-4867-a4b2-df47037a3018">Yunsu Bok</option>
+<option data-en="Ji-Hwan Son" value="9876082d-2bda-437e-9a99-9675cc875598">Ji-Hwan Son</option>
+<option data-en="Giyoung Lee" value="6780c129-2c5b-43fc-972a-76760825558a">Giyoung Lee</option>
+<option data-en="Injae Lee" value="68a920e7-8009-4384-9f2b-fbc6fa7e91ff">Injae Lee</option>
+<option data-en="Eunyoung Chang" value="83b0d9b9-db79-4451-b2ca-82b69e97a728">Eunyoung Chang</option>
+<option data-en="Younghun John" value="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9">Younghun John</option>
+<option data-en="Jihun Cha" value="84397c82-c88e-480a-9ba6-f5c53297ab02">Jihun Cha</option>
+<option data-en="Sanghyouk Choi" value="c8b2c225-5b04-44a3-9666-11e4fd31bf99">Sanghyouk Choi</option>
+<option data-en="Youkyung Hong" value="4a479a77-c81d-416c-a775-9d41145b9531">Youkyung Hong</option>
+</select><select aria-label="연도 / Year" id="year"><option data-en="All years" value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option></select>
+<button data-en="Reset" id="reset">Reset</button><output aria-live="polite" id="count"></output>
+</div>
+<p data-en="No matching papers." hidden="" id="empty">No matching papers.</p>
+<div class="paper-group" data-type="international-journal">
+<h4><span data-en="International Journals" data-ko="국제 저널">International Journals</span> <b>5</b></h4>
+<button aria-haspopup="dialog" class="record" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69907" data-year="2024" type="button">
+<strong data-en="Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments" data-ko="산림 환경에서 무인항공기의 안전하고 효율적인 탐사 경로 계획">Safe and Efficient Exploration Path Planning for Unmanned Aerial Vehicle in Forest Environments</strong>
+<span class="authors" data-en="Youkyung Hong, Suseong Kim, Youngsun Kwon, Sanghyouk Choi, Jihun Cha" data-ko="홍유경, 김수성, 권용선, 최상혁, 차지훈">Youkyung Hong, Suseong Kim, Youngsun Kwon, Sanghyouk Choi, Jihun Cha</span><span>2024.07 · AEROSPACE</span>
+<img alt="Figure 9. Flight paths and point clouds at four stages of exploration" class="paper-figure" data-alt-en="Figure 9. Flight paths and point clouds at four stages of exploration" data-credit="10.3390/aerospace11070598 · CC BY 4.0" loading="lazy" src="/figures/thumb/69907.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66479" data-year="2023" type="button">
+<strong data-en="Extensions of Receding Horizon Task Assignment for Area Coverage in Dynamic Environments" data-ko="동적 환경에서 영역 커버리지를 위한 이동 시계 임무 할당 기법의 확장">Extensions of Receding Horizon Task Assignment for Area Coverage in Dynamic Environments</strong>
+<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha" data-ko="홍유경, 정성구, 김수성, 차지훈">Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha</span><span>2023.06 · IEEE Transactions on Aerospace and Electronic Systems</span>
+<img alt="Figure 1. Hardware and software for multi-drone task assignment" class="paper-figure" data-alt-en="Figure 1. Hardware and software for multi-drone task assignment" data-credit="10.1109/TAES.2022.3222139 · CC BY-NC-ND 4.0" loading="lazy" src="/figures/thumb/66479.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64730" data-year="2021" type="button">
+<strong data-en="Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation" data-ko="A* 탐색 알고리즘과 최소 스냅 궤적 생성을 이용한 쿼드로터 경로 계획">Quadrotor Path Planning using A* Search Algorithm and Minimum Snap Trajectory Generation</strong>
+<span class="authors" data-en="Youkyung Hong, Suseong Kim, Yookyung Kim, Jihun Cha" data-ko="홍유경, 김수성, 김유경, 차지훈">Youkyung Hong, Suseong Kim, Yookyung Kim, Jihun Cha</span><span>2021.12 · ETRI Journal</span>
+<img alt="Figure 1. A* search and trajectory generation steps" class="paper-figure" data-alt-en="Figure 1. A* search and trajectory generation steps" data-credit="10.4218/etrij.2020-0085 · KOGL 4" loading="lazy" src="/figures/thumb/64730.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-64014" data-year="2021" type="button">
+<strong data-en="Collision‐free local planner for unknown subterranean navigation" data-ko="미지의 지하 환경에서 충돌을 회피하는 국소 경로 계획기">Collision‐free local planner for unknown subterranean navigation</strong>
+<span class="authors" data-en="Sunggoo Jung, Hanseob Lee, David Hyunchul Shim, Ali-akbar Agha-mohammadi" data-ko="정성구, 이한섭, 심현철, 알리악바르 아가모하마디">Sunggoo Jung, Hanseob Lee, David Hyunchul Shim, Ali-akbar Agha-mohammadi</span><span>2021.08 · ETRI Journal</span>
+<img alt="Figure 10. Flight test and mapping in the Eagle Mine" class="paper-figure" data-alt-en="Figure 10. Flight test and mapping in the Eagle Mine" data-credit="10.4218/etrij.2021-0087 · KOGL 4" loading="lazy" src="/figures/thumb/64014.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-64698" data-year="2021" type="button">
+<strong data-en="Autonomous Mission of Multi-UAV for Optimal Area Coverage" data-ko="최적 영역 커버리지를 위한 다중 무인항공기의 자율 임무 수행">Autonomous Mission of Multi-UAV for Optimal Area Coverage</strong>
+<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha" data-ko="홍유경, 정성구, 김수성, 차지훈">Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha</span><span>2021.04 · Sensors</span>
+<img alt="Figure 15. Flight trajectories of two drones during the coverage experiment" class="paper-figure" data-alt-en="Figure 15. Flight trajectories of two drones during the coverage experiment" data-credit="10.3390/s21072482 · CC BY 4.0" loading="lazy" src="/figures/thumb/64698.webp"/>
+</button>
+</div>
+<div class="paper-group" data-type="international-conference">
+<h4><span data-en="International Conferences" data-ko="국제 학회">International Conferences</span> <b>13</b></h4>
+<button aria-haspopup="dialog" class="record" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-73825" data-year="2026" type="button">
+<strong data-en="Class-wise LoRA Anchoring for Continual Post-Training of Open-Vocabulary Detectors" data-ko="개방형 어휘 탐지기의 지속적 사후 학습을 위한 클래스별 LoRA 앵커링">Class-wise LoRA Anchoring for Continual Post-Training of Open-Vocabulary Detectors</strong>
+<span class="authors" data-en="Deokyun Kim, Giyoung Lee, Yookyung Kim, Jihun Cha" data-ko="김덕윤, 이기영, 김유경, 차지훈">Deokyun Kim, Giyoung Lee, Yookyung Kim, Jihun Cha</span><span>2026.12 · Conference on Neural Information Processing Systems (NeurIPS) 2026 Workshop : Continual Learning in the Era of Foundation Models and Embodied Agents</span>
+<img alt="Figure 1. Class-wise LoRA anchoring workflow" class="paper-figure" data-alt-en="Figure 1. Class-wise LoRA anchoring workflow" data-credit="arXiv 2611.40626" loading="lazy" src="/figures/thumb/73825.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-73826" data-year="2026" type="button">
+<strong data-en="Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue" data-ko="숲속 수색·구조 환경에서 개방형 어휘 탐지기의 질의 구성 민감도">Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue</strong>
+<span class="authors" data-en="Deokyun Kim, Giyoung Lee, Yookyung Kim, Myungseok Ki, Jihun Cha" data-ko="김덕윤, 이기영, 김유경, 기명석, 차지훈">Deokyun Kim, Giyoung Lee, Yookyung Kim, Myungseok Ki, Jihun Cha</span><span>2026.12 · Conference on Neural Information Processing Systems (NeurIPS) 2026 Workshop : Grounded and Faithful Vision-Language Models for Real-World Deployment</span>
+<img alt="Figure 1. Under-canopy detections for different text queries" class="paper-figure" data-alt-en="Figure 1. Under-canopy detections for different text queries" data-credit="arXiv 2611.40643" loading="lazy" src="/figures/thumb/73826.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72584" data-year="2026" type="button">
+<strong data-en="ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection" data-ko="ForestPersons: 수관 아래 실종자 탐지를 위한 대규모 데이터셋">ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection</strong>
+<span class="authors" data-en="Deokyun Kim, Jeongjun Lee, Jungwon Choi, Jonggeon Park, Giyoung Lee, Yookyung Kim, Myungseok Ki, Juho Lee, Jihun Cha" data-ko="김덕윤, 이정준, 최정원, 박종건, 이기영, 김유경, 기명석, 이주호, 차지훈">Deokyun Kim, Jeongjun Lee, Jungwon Choi, Jonggeon Park, Giyoung Lee, Yookyung Kim, Myungseok Ki, Juho Lee, Jihun Cha</span><span>2026.04 · International Conference on Learning Representations (ICLR) 2026</span>
+<img alt="Figure 1. Person search above and below the canopy" class="paper-figure" data-alt-en="Figure 1. Person search above and below the canopy" data-credit="ForestPersons · ICLR 2026 · CC BY" loading="lazy" src="/figures/thumb/72584.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-71956" data-year="2025" type="button">
+<strong data-en="Mission area partitioning using constrained K-means clustering" data-ko="제약 조건을 적용한 K-평균 군집화 기반 임무 영역 분할">Mission area partitioning using constrained K-means clustering</strong>
+<span class="authors" data-en="Youkyung Hong, Jihun Cha" data-ko="홍유경, 차지훈">Youkyung Hong, Jihun Cha</span><span>2025.08 · International Conference for Women in Science and Technology (BIEN) 2025</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71745" data-year="2025" type="button">
+<strong data-en="Real-Time 3D Map Visualization and Update System using GPU-Based Point Cloud Rendering" data-ko="GPU 기반 포인트 클라우드 렌더링을 활용한 실시간 3차원 지도 시각화 및 갱신 시스템">Real-Time 3D Map Visualization and Update System using GPU-Based Point Cloud Rendering</strong>
+<span class="authors" data-en="Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha" data-ko="이인재, 복윤수, 장은영, 차지훈">Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha</span><span>2025.08 · International Conference for Women in Science and Technology (BIEN) 2025</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="26605c02-8ba2-4ecf-a28c-d88c7aaab1e9 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69863" data-year="2024" type="button">
+<strong data-en="Dynamic Object Detection Using 3D LiDAR: A Brief Survey" data-ko="3차원 라이다를 이용한 동적 객체 탐지 기술 동향">Dynamic Object Detection Using 3D LiDAR: A Brief Survey</strong>
+<span class="authors" data-en="Younghun John, Jihun Cha" data-ko="전영훈, 차지훈">Younghun John, Jihun Cha</span><span>2024.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2024</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69666" data-year="2024" type="button">
+<strong data-en="Autonomous Structural Inspection with an Octocopter UAV: Integration of 3D LiDAR and Gimbal-Mounted Camera" data-ko="옥토콥터 무인기를 이용한 자율 구조물 점검: 3차원 라이다와 짐벌 카메라의 통합">Autonomous Structural Inspection with an Octocopter UAV: Integration of 3D LiDAR and Gimbal-Mounted Camera</strong>
+<span class="authors" data-en="Ji-Hwan Son, Deokyun Kim, Jihun Cha" data-ko="손지환, 김덕윤, 차지훈">Ji-Hwan Son, Deokyun Kim, Jihun Cha</span><span>2024.10 · International Conference on Systems, Man, and Cybernetics (SMC) 2024</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 c8b2c225-5b04-44a3-9666-11e4fd31bf99 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69774" data-year="2024" type="button">
+<strong data-en="Online Terrain Mapping for Exploring Dense Forests on Unmanned Aerial Vehicles" data-ko="울창한 숲을 탐사하는 무인항공기의 실시간 지형 지도 작성">Online Terrain Mapping for Exploring Dense Forests on Unmanned Aerial Vehicles</strong>
+<span class="authors" data-en="Youngsun Kwon, Suseong Kim, Youkyung Hong, Sanghyouk Choi, Jihun Cha" data-ko="권용선, 김수성, 홍유경, 최상혁, 차지훈">Youngsun Kwon, Suseong Kim, Youkyung Hong, Sanghyouk Choi, Jihun Cha</span><span>2024.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2024</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67492" data-year="2023" type="button">
+<strong data-en="Optimization of Video Streaming Using SRT Protocol in Mobile Communication Network" data-ko="이동통신망에서 SRT 프로토콜을 이용한 영상 스트리밍 최적화">Optimization of Video Streaming Using SRT Protocol in Mobile Communication Network</strong>
+<span class="authors" data-en="Jeong-Hwan Lee, Jihun Cha" data-ko="이정환, 차지훈">Jeong-Hwan Lee, Jihun Cha</span><span>2023.10 · International Conference on Information and Communication Technology Convergence (ICTC) 2023</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63107" data-year="2020" type="button">
+<strong data-en="Multi-UAV Routing with Priority using Mixed Integer Linear Programming" data-ko="혼합정수 선형계획법을 이용한 우선순위 기반 다중 무인항공기 경로 설정">Multi-UAV Routing with Priority using Mixed Integer Linear Programming</strong>
+<span class="authors" data-en="Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha" data-ko="홍유경, 정성구, 김수성, 차지훈">Youkyung Hong, Sunggoo Jung, Suseong Kim, Jihun Cha</span><span>2020.10 · International Conference on Control, Automation and Systems (ICCAS) 2020</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63138" data-year="2020" type="button">
+<strong data-en="Integrated Global and Local Path Planning for Quadrotor Using Particle Swarm Optimization" data-ko="입자 군집 최적화를 이용한 쿼드로터의 전역·국소 통합 경로 계획">Integrated Global and Local Path Planning for Quadrotor Using Particle Swarm Optimization</strong>
+<span class="authors" data-en="Youkyung Hong, Suseong Kim, Jihun Cha" data-ko="홍유경, 김수성, 차지훈">Youkyung Hong, Suseong Kim, Jihun Cha</span><span>2020.07 · IFAC World Congress 2020</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-61674" data-year="2019" type="button">
+<strong data-en="Switching Algorithm in Deep Urban Area Using DGNSS/RTK Technique and Multi-GNSS Carrier Phase Variation" data-ko="도심 밀집 지역에서 DGNSS/RTK 기법과 다중 GNSS 반송파 위상 변화를 이용한 전환 알고리즘">Switching Algorithm in Deep Urban Area Using DGNSS/RTK Technique and Multi-GNSS Carrier Phase Variation</strong>
+<span class="authors" data-en="Yongjun Lee, Cheolsoon Lim, Hyojung Yoon, Yebin Lee, Jeounghyeon Yun, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn" data-ko="이용준, 임철순, 윤효정, 이예빈, 윤정현, 박병운, 황유라, 이병선, 안재영">Yongjun Lee, Cheolsoon Lim, Hyojung Yoon, Yebin Lee, Jeounghyeon Yun, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn</span><span>2019.10 · International Symposium on Global Navigation Satellite System (ISGNSS) 2019</span>
+<img alt="Figure 1. Positioning errors from the dynamic test" class="paper-figure" data-alt-en="Figure 1. Positioning errors from the dynamic test" data-credit="ISGNSS 2019 · isgnss2019-011" loading="lazy" src="/figures/thumb/61674.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-61676" data-year="2019" type="button">
+<strong data-en="Direct Estimation of Multipath in a Deep Urban Area using Multi-GNSS Carrier Phase Variation and Previous Position" data-ko="도심 밀집 지역에서 다중 GNSS 반송파 위상 변화와 이전 위치를 활용한 다중경로 오차 직접 추정">Direct Estimation of Multipath in a Deep Urban Area using Multi-GNSS Carrier Phase Variation and Previous Position</strong>
+<span class="authors" data-en="Yongjun Lee, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn" data-ko="이용준, 박병운, 황유라, 이병선, 안재영">Yongjun Lee, Byungwoon Park, Yoola Hwang, Byoung-Sun Lee, Jaeyoung Ahn</span><span>2019.04 · ION Pacific PNT 2019</span>
+</button>
+</div>
+<div class="paper-group" data-type="domestic-journal">
+<h4><span data-en="Domestic Journals" data-ko="국내 저널">Domestic Journals</span> <b>5</b></h4>
+<button aria-haspopup="dialog" class="record" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-72950" data-year="2026" type="button">
+<strong data-en="Deep Learning-based Detection of Military Equipment with Synthetic Infrared Images" data-ko="합성 적외선 영상을 활용한 딥러닝 기반 군장비 탐지">Deep Learning-based Detection of Military Equipment with Synthetic Infrared Images</strong>
+<span class="authors" data-en="Giyoung Lee, Deokyun Kim, Yookyung Kim, Jihun Cha" data-ko="이기영, 김덕윤, 김유경, 차지훈">Giyoung Lee, Deokyun Kim, Yookyung Kim, Jihun Cha</span><span>2026.06 · 한국군사과학기술학회지</span>
+<img alt="Figure 1. Visible images compared with real and synthetic infrared images" class="paper-figure" data-alt-en="Figure 1. Visible images compared with real and synthetic infrared images" data-credit="10.9766/KIMST.2026.29.3.203 · CC BY-NC" loading="lazy" src="/figures/thumb/72950.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 6780c129-2c5b-43fc-972a-76760825558a 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-71255" data-year="2025" type="button">
+<strong data-en="Deep Learning-based Soldier Detection in Forested Environments" data-ko="수목 지역에서의 딥러닝 기반 군인 탐지">Deep Learning-based Soldier Detection in Forested Environments</strong>
+<span class="authors" data-en="Deokyun Kim, Yookyung Kim, Giyoung Lee, Jihun Cha" data-ko="김덕윤, 김유경, 이기영, 차지훈">Deokyun Kim, Yookyung Kim, Giyoung Lee, Jihun Cha</span><span>2025.10 · 한국군사과학기술학회지</span>
+<img alt="Figure 3. Precision–recall curves for the detection models" class="paper-figure" data-alt-en="Figure 3. Precision–recall curves for the detection models" data-credit="10.9766/KIMST.2025.28.5.496 · CC BY-NC" loading="lazy" src="/figures/thumb/71255.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="c092e16d-28f6-45a7-a52c-a7df5ecd6123 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-69775" data-year="2024" type="button">
+<strong data-en="Survey on Developing Path Planning for Unmanned Aerial Vehicles" data-ko="무인비행체 경로계획 기술 동향">Survey on Developing Path Planning for Unmanned Aerial Vehicles</strong>
+<span class="authors" data-en="Youngsun Kwon, Jihun Cha" data-ko="권용선, 차지훈">Youngsun Kwon, Jihun Cha</span><span>2024.08 · 전자통신동향분석</span>
+<img alt="Figure 1. A* path search on a grid map" class="paper-figure" data-alt-en="Figure 1. A* path search on a grid map" data-credit="10.22648/ETRI.2024.J.390402 · KOGL 4" loading="lazy" src="/figures/thumb/69775.webp"/>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-61220" data-year="2019" type="button">
+<strong data-en="Autonomous Flights of Unmanned Aerial Vehicles" data-ko="무인기 자율 비행 기술 동향">Autonomous Flights of Unmanned Aerial Vehicles</strong>
+<span class="authors" data-en="Kicheoul Wang, Byoung-Sun Lee, Jaeyoung Ahn" data-ko="왕기철, 이병선, 안재영">Kicheoul Wang, Byoung-Sun Lee, Jaeyoung Ahn</span><span>2019.10 · Smart Device Trend magazine</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-61100" data-year="2019" type="button">
+<strong data-en="Research Trends on Environmental Perception and Motion Planning for Unmanned Aerial Vehicles" data-ko="무인 비행체의 환경 인지 및 경로 계획 연구 동향">Research Trends on Environmental Perception and Motion Planning for Unmanned Aerial Vehicles</strong>
+<span class="authors" data-en="Youkyung Hong, Yookyung Kim, Suseong Kim, Heesoo Lee, Jihun Cha" data-ko="홍유경, 김유경, 김수성, 이희수, 차지훈">Youkyung Hong, Yookyung Kim, Suseong Kim, Heesoo Lee, Jihun Cha</span><span>2019.06 · 전자통신동향분석</span>
+<img alt="Figure 1. System architecture for perception and path planning" class="paper-figure" data-alt-en="Figure 1. System architecture for perception and path planning" data-credit="10.22648/ETRI.2019.J.340305 · KOGL 4" loading="lazy" src="/figures/thumb/61100.webp"/>
+</button>
+</div>
+<div class="paper-group" data-type="domestic-conference">
+<h4><span data-en="Domestic Conferences" data-ko="국내 학회">Domestic Conferences</span> <b>17</b></h4>
+<button aria-haspopup="dialog" class="record" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-69824" data-year="2024" type="button">
+<strong data-en="Development of a Ground Control System for Multi-Drone Autonomous Missions" data-ko="복수 드론 자율 임무 수행을 위한 지상관제 시스템 개발">Development of a Ground Control System for Multi-Drone Autonomous Missions</strong>
+<span class="authors" data-en="Injae Lee, Youkyung Hong, Yunsu Bok, Jihun Cha" data-ko="이인재, 홍유경, 복윤수, 차지훈">Injae Lee, Youkyung Hong, Yunsu Bok, Jihun Cha</span><span>2024.11 · 대한전자공학회 학술 대회 (추계) 2024</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67891" data-year="2023" type="button">
+<strong data-en="A Study on Flight Data Transmission and Reception Between Drones and Control Systems in Mobile Communication Environments" data-ko="이동통신 환경에서의 드론과 관제시스템간 비행데이터 연동에 관한 연구">A Study on Flight Data Transmission and Reception Between Drones and Control Systems in Mobile Communication Environments</strong>
+<span class="authors" data-en="Jeong-Hwan Lee, Jihun Cha" data-ko="이정환, 차지훈">Jeong-Hwan Lee, Jihun Cha</span><span>2023.11 · 한국항공우주학회 학술 대회 (추계) 2023</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67892" data-year="2023" type="button">
+<strong data-en="Experimental Analysis of Detector Candidates to Develop a Missing Person Search Drone Detector" data-ko="실종자 수색 드론 탐지기 개발을 위한 후보 탐지기 실험 분석">Experimental Analysis of Detector Candidates to Develop a Missing Person Search Drone Detector</strong>
+<span class="authors" data-en="Yookyung Kim, Jihun Cha" data-ko="김유경, 차지훈">Yookyung Kim, Jihun Cha</span><span>2023.11 · 한국항공우주학회 학술 대회 (추계) 2023</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-69926" data-year="2023" type="button">
+<strong data-en="A Concept of Distributed Architecture for UAM Autonomous Flight Simulation in Highly Dense Corridor" data-ko="고밀도 회랑 내 UAM 자율비행 시뮬레이션을 위한 분산형 구조 개념">A Concept of Distributed Architecture for UAM Autonomous Flight Simulation in Highly Dense Corridor</strong>
+<span class="authors" data-en="Uihwan Choi, Jeonggi Yang, Soo Jeon Lee" data-ko="최의환, 양정기, 이수전">Uihwan Choi, Jeonggi Yang, Soo Jeon Lee</span><span>2023.11 · 한국항공우주학회 학술 대회 (추계) 2023</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="17888469-bff8-4867-a4b2-df47037a3018 68a920e7-8009-4384-9f2b-fbc6fa7e91ff 83b0d9b9-db79-4451-b2ca-82b69e97a728 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-68051" data-year="2023" type="button">
+<strong data-en="Implementation of a 3D Renderer based on Large-Scale Point Cloud Data" data-ko="대용량 포인트 클라우드 기반  3D 전역 공간 렌더러 구현">Implementation of a 3D Renderer based on Large-Scale Point Cloud Data</strong>
+<span class="authors" data-en="Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha" data-ko="이인재, 복윤수, 장은영, 차지훈">Injae Lee, Yunsu Bok, Eunyoung Chang, Jihun Cha</span><span>2023.11 · 대한전자공학회 학술 대회 (추계) 2023</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-67253" data-year="2023" type="button">
+<strong data-en="Analyzing Detection Performance on Missing Person Dataset: The Impact of Gender, Posture, and Visibility" data-ko="실종자 데이터셋에서의 탐지 성능 분석: 성별, 자세, 가시성에 따른 영향">Analyzing Detection Performance on Missing Person Dataset: The Impact of Gender, Posture, and Visibility</strong>
+<span class="authors" data-en="Yookyung Kim, Myungseok Ki, Deokyun Kim, Jihun Cha" data-ko="김유경, 기명석, 김덕윤, 차지훈">Yookyung Kim, Myungseok Ki, Deokyun Kim, Jihun Cha</span><span>2023.04 · 한국항공우주학회 학술 대회 (춘계) 2023</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66195" data-year="2022" type="button">
+<strong data-en="Receding Horizon Task Assignment Algorithm Performance Analysis for Area Coverage Mission in Dynamic Environments" data-ko="동적 환경에서 영역 커버리지 임무를 위한 RHTA 알고리즘 성능분석">Receding Horizon Task Assignment Algorithm Performance Analysis for Area Coverage Mission in Dynamic Environments</strong>
+<span class="authors" data-en="Youkyung Hong, Jihun Cha" data-ko="홍유경, 차지훈">Youkyung Hong, Jihun Cha</span><span>2022.11 · 한국항공우주학회 학술 대회 (추계) 2022</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-66057" data-year="2022" type="button">
+<strong data-en="Generalized Performance Analysis of Object Detection Algorithms for Search and Rescue Drones" data-ko="실종자 수색 드론을 위한 탐지 알고리즘 일반화 성능 분석">Generalized Performance Analysis of Object Detection Algorithms for Search and Rescue Drones</strong>
+<span class="authors" data-en="Yookyung Kim, Deokyun Kim, Jihun Cha" data-ko="김유경, 김덕윤, 차지훈">Yookyung Kim, Deokyun Kim, Jihun Cha</span><span>2022.11 · 한국항공우주학회 학술 대회 (추계) 2022</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b50704d9-f454-4791-94f0-de3edeb8d2db a48bfe14-5364-4fd8-b827-3fb365723146 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-65787" data-year="2022" type="button">
+<strong data-en="A study on the development of an EO/IR image-based object classification artificial intelligence model" data-ko="EO/IR 영상 기반 객체 분류 인공지능 모델 개발에 관한 연구">A study on the development of an EO/IR image-based object classification artificial intelligence model</strong>
+<span class="authors" data-en="Jeong-Hwan Lee, Deokyun Kim, Myungseok Ki, Jihun Cha" data-ko="이정환, 김덕윤, 기명석, 차지훈">Jeong-Hwan Lee, Deokyun Kim, Myungseok Ki, Jihun Cha</span><span>2022.10 · 한국인터넷정보학회 학술 발표 대회 (추계) 2022</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-66293" data-year="2022" type="button">
+<strong data-en="Development and Test on the Drone Control Platform for operating Heterogeneous Drones in 5G network" data-ko="5G 네트워크 기반 이기종 드론 관제 플랫폼 개발 및 시험">Development and Test on the Drone Control Platform for operating Heterogeneous Drones in 5G network</strong>
+<span class="authors" data-en="In Jun Kim, Jeonggi Yang, Kyungrak Lee, Taein Choi" data-ko="김인준, 양정기, 이경락, 최태인">In Jun Kim, Jeonggi Yang, Kyungrak Lee, Taein Choi</span><span>2022.06 · 한국통신학회 종합 학술 발표회 (하계) 2022</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-66196" data-year="2022" type="button">
+<strong data-en="Task assignment and path planning for optimal area coverage of multiple UAVs" data-ko="복수 무인항공기의 최적 영역 커버리지를 위한 임무 할당 및 경로 계획">Task assignment and path planning for optimal area coverage of multiple UAVs</strong>
+<span class="authors" data-en="Youkyung Hong, Jihun Cha" data-ko="홍유경, 차지훈">Youkyung Hong, Jihun Cha</span><span>2022.04 · 한국항공우주학회 학술 대회 (춘계) 2022</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64962" data-year="2021" type="button">
+<strong data-en="Scene Understanding for Unmanned Aerial Vehicle with Semantic Segmentation and Monocular Depth Estimation" data-ko="의미론적 분할과 단안 영상 기반 깊이 추정을 동반한 무인이동체를 위한 장면 이해">Scene Understanding for Unmanned Aerial Vehicle with Semantic Segmentation and Monocular Depth Estimation</strong>
+<span class="authors" data-en="Yookyung Kim, Han Oh, Jihun Cha" data-ko="김유경, 오한, 차지훈">Yookyung Kim, Han Oh, Jihun Cha</span><span>2021.07 · 한국항공우주학회 학술 대회 (춘계) 2021</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="a48bfe14-5364-4fd8-b827-3fb365723146 9876082d-2bda-437e-9a99-9675cc875598 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64016" data-year="2021" type="button">
+<strong data-en="Development of Autonomous Inspection System for Structural Safety Diagnosis using a UAV" data-ko="구조물 안전 진단을 위한 무인비행체 기반 자동 검진 시스템 개발">Development of Autonomous Inspection System for Structural Safety Diagnosis using a UAV</strong>
+<span class="authors" data-en="Ji-Hwan Son, Deokyun Kim, Jihun Cha" data-ko="손지환, 김덕윤, 차지훈">Ji-Hwan Son, Deokyun Kim, Jihun Cha</span><span>2021.06 · 제어·로봇·시스템학회 학술 대회 (ICROS) 2021</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="" data-source="article-62896" data-year="2020" type="button">
+<strong data-en="5G Technology for Autonomous Flight of Drone at Non-Visual Line of Sight" data-ko="비가시권 드론 자율비행을 위한 5G 기술">5G Technology for Autonomous Flight of Drone at Non-Visual Line of Sight</strong>
+<span class="authors" data-en="Tae Chul Hong, Byoung-Sun Lee" data-ko="홍태철, 이병선">Tae Chul Hong, Byoung-Sun Lee</span><span>2020.11 · 한국항공우주학회 학술 대회 (추계) 2020</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63105" data-year="2020" type="button">
+<strong data-en="Optimal area coverage of multiple unmanned aerial vehicles using greedy algorithm" data-ko="Greedy 알고리즘을 이용한 복수 무인항공기의 최적 영역 커버리지">Optimal area coverage of multiple unmanned aerial vehicles using greedy algorithm</strong>
+<span class="authors" data-en="Youkyung Hong, Jihun Cha" data-ko="홍유경, 차지훈">Youkyung Hong, Jihun Cha</span><span>2020.11 · 한국항공우주학회 학술 대회 (추계) 2020</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="84397c82-c88e-480a-9ba6-f5c53297ab02 4a479a77-c81d-416c-a775-9d41145b9531" data-source="article-63106" data-year="2020" type="button">
+<strong data-en="Area coverage of unmanned aerial vehicles using mixed integer linear programming" data-ko="혼합정수 선형계획법을 이용한 무인항공기의 영역 커버리지">Area coverage of unmanned aerial vehicles using mixed integer linear programming</strong>
+<span class="authors" data-en="Youkyung Hong, Jihun Cha" data-ko="홍유경, 차지훈">Youkyung Hong, Jihun Cha</span><span>2020.07 · 한국항공우주학회 학술 대회 (춘계) 2020</span>
+</button>
+<button aria-haspopup="dialog" class="record" data-authors="b7b2d195-414f-4a19-a2f2-7366427a0683 a81fea43-b3bc-4ddf-b38b-803668df8ecd 84397c82-c88e-480a-9ba6-f5c53297ab02" data-source="article-64963" data-year="2019" type="button">
+<strong data-en="Point Clouds based Moving Obstacles Detection for Unmanned Aerial Vehicle" data-ko="무인이동체를 위한 포인트 클라우드 기반 동적 장애물 탐지">Point Clouds based Moving Obstacles Detection for Unmanned Aerial Vehicle</strong>
+<span class="authors" data-en="Yookyung Kim, Suseong Kim, Jihun Cha" data-ko="김유경, 김수성, 차지훈">Yookyung Kim, Suseong Kim, Jihun Cha</span><span>2019.11 · 한국항공우주학회 학술 대회 (추계) 2019</span>
+</button>
+</div>
+</section>
+<section class="collection" id="patents">
+<h3 data-en="Patents">Patents</h3>
+<button aria-haspopup="dialog" class="record" data-source="patent-PR20240596US" type="button">
+<strong><span data-en="METHOD AND APPARATUS FOR CONTROLLING FLIGHT OF UNMANNED AERIAL VEHICLE">METHOD AND APPARATUS FOR CONTROLLING FLIGHT OF UNMANNED AERIAL VEHICLE</span></strong>
+<span><span data-en="Registered 2024 UNITED STATES">Registered 2024 UNITED STATES</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="patent-PR20210617KRa" type="button">
+<strong><span data-en="ENCODING APPARATUS PERFORMING INTER PREDICTION OPERATION BASED ON AN OVERLAP FRAME, AND OPERATING METHOD THEREOF">ENCODING APPARATUS PERFORMING INTER PREDICTION OPERATION BASED ON AN OVERLAP FRAME, AND OPERATING METHOD THEREOF</span></strong>
+<span><span data-en="Registered 2023 KOREA">Registered 2023 KOREA</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="patent-PR20200664KR" type="button">
+<strong><span data-en="METHOD AND APPARATUS FOR GENERATING OPTIMAL PATH FOR AN UNMANNED AERIAL VEHICLE">METHOD AND APPARATUS FOR GENERATING OPTIMAL PATH FOR AN UNMANNED AERIAL VEHICLE</span></strong>
+<span><span data-en="Registered 2021 KOREA">Registered 2021 KOREA</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="patent-PR20200271US" type="button">
+<strong><span data-en="METHOD OF COMPRESSING OCCUPANCY MAP OF THREE-DIMENSIONAL POINT CLOUD">METHOD OF COMPRESSING OCCUPANCY MAP OF THREE-DIMENSIONAL POINT CLOUD</span></strong>
+<span><span data-en="Registered 2021 UNITED STATES">Registered 2021 UNITED STATES</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="patent-PR20200271KRa" type="button">
+<strong><span data-en="METHOD FOR COMPRESSING OCCUPANCY MAP OF THREE-DIMENSIONAL POINT CLOUD">METHOD FOR COMPRESSING OCCUPANCY MAP OF THREE-DIMENSIONAL POINT CLOUD</span></strong>
+<span><span data-en="Registered 2021 KOREA">Registered 2021 KOREA</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="patent-PR20190968KR" type="button">
+<strong><span data-en="Satellite navigation positioning system">Satellite navigation positioning system</span></strong>
+<span><span data-en="Registered 2020 KOREA">Registered 2020 KOREA</span></span>
+</button>
+</section>
+<section class="collection" id="reports">
+<h3 data-en="Reports">Reports</h3>
+<button aria-haspopup="dialog" class="record" data-source="report-38068" type="button">
+<strong><span data-en="5G Drone System and Remote Operation System Development">5G Drone System and Remote Operation System Development</span></strong>
+<span><span data-en="Jihun Cha Final Report 2024">Jihun Cha Final Report 2024</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-37988" type="button">
+<strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">Development of Core Technologies for Autonomous Searching Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2024">Jihun Cha Annual Report 2024</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-37099" type="button">
+<strong><span data-en="자율드론 활용 1차 숲속 수색 실증 및 전문가 자문위원회 운영">자율드론 활용 1차 숲속 수색 실증 및 전문가 자문위원회 운영</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2024">Jihun Cha Annual Report (Commissioned) 2024</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-37095" type="button">
+<strong><span data-en="다중 속성 LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 개발">다중 속성 LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 개발</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2024">Jihun Cha Annual Report (Commissioned) 2024</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-36549" type="button">
+<strong><span data-en="5G Drone System and Remote Operation System Development">5G Drone System and Remote Operation System Development</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2023">Jihun Cha Annual Report 2023</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35980" type="button">
+<strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">Development of Core Technologies for Autonomous Searching Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2023">Jihun Cha Annual Report 2023</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-38806" type="button">
+<strong><span data-en="안정성 및 실시간성이 향상된 인공지능 기반 자율비행 기술 개발">안정성 및 실시간성이 향상된 인공지능 기반 자율비행 기술 개발</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2022">Jihun Cha Annual Report (Commissioned) 2022</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35206" type="button">
+<strong><span data-en="5G Drone System and Remote Operation System Development">5G Drone System and Remote Operation System Development</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2022">Jihun Cha Annual Report 2022</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35545" type="button">
+<strong><span data-en="숲속 실종자 및 유류품 수색 운용 개념 연구">숲속 실종자 및 유류품 수색 운용 개념 연구</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2022">Jihun Cha Annual Report (Commissioned) 2022</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35069" type="button">
+<strong><span data-en="Development of Core Technologies for Autonomous Searching Drones">Development of Core Technologies for Autonomous Searching Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2022">Jihun Cha Annual Report 2022</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35523" type="button">
+<strong><span data-en="LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 연구">LiDAR 센서 데이터 기반 동적 포인트 클라우드 압축 기술 연구</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2022">Jihun Cha Annual Report (Commissioned) 2022</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35438" type="button">
+<strong><span data-en="안전성 및 실시간성이 향상된 인공지능 기반 자율 비행 기술 개발">안전성 및 실시간성이 향상된 인공지능 기반 자율 비행 기술 개발</span></strong>
+<span><span data-en="Chae Deok Lim Annual Report (Commissioned) 2022">Chae Deok Lim Annual Report (Commissioned) 2022</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-31559" type="button">
+<strong><span data-en="현장 경찰 지원용 소형 드론의 제어 기술 개발">현장 경찰 지원용 소형 드론의 제어 기술 개발</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2021">Jihun Cha Annual Report (Commissioned) 2021</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-29871" type="button">
+<strong><span data-en="소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (최종)">소형 드론을 활용한 현장 경찰 지원 및 2차 사고 방지 시스템 개발 (최종)</span></strong>
+<span><span data-en="Jihun Cha Final Report 2021">Jihun Cha Final Report 2021</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-30795" type="button">
+<strong><span data-en="5G Drone System and Remote Operation System Development">5G Drone System and Remote Operation System Development</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2021">Jihun Cha Annual Report 2021</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-33487" type="button">
+<strong><span data-en="Development of Multi-layer Mission Management and Mission Rest Technology for Multiple Drones">Development of Multi-layer Mission Management and Mission Rest Technology for Multiple Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2021">Jihun Cha Annual Report (Commissioned) 2021</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-33498" type="button">
+<strong><span data-en="딥러닝을 이용한 드론용 AI 학습 및 추론 기술 연구">딥러닝을 이용한 드론용 AI 학습 및 추론 기술 연구</span></strong>
+<span><span data-en="Chae Deok Lim Annual Report (Commissioned) 2021">Chae Deok Lim Annual Report (Commissioned) 2021</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-27101" type="button">
+<strong><span data-en="현장 경찰 지원용 소형 드론의 제어 기술 개발">현장 경찰 지원용 소형 드론의 제어 기술 개발</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2020">Jihun Cha Annual Report (Commissioned) 2020</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-35678" type="button">
+<strong><span data-en="Development of On-Site Police Support System using Small Drones">Development of On-Site Police Support System using Small Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2020">Jihun Cha Annual Report 2020</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-27105" type="button">
+<strong><span data-en="5G Drone System and Remote Operation System Development">5G Drone System and Remote Operation System Development</span></strong>
+<span><span data-en="Byoung-Sun Lee Annual Report 2020">Byoung-Sun Lee Annual Report 2020</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-27877" type="button">
+<strong><span data-en="자율 비행 가상 환경 구현 및 HILS 기반 강화 학습">자율 비행 가상 환경 구현 및 HILS 기반 강화 학습</span></strong>
+<span><span data-en="Do Hyun Kim Annual Report (Commissioned) 2020">Do Hyun Kim Annual Report (Commissioned) 2020</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-18686" type="button">
+<strong><span data-en="현장 경찰 지원용 소형 드론의 제어 기술 개발">현장 경찰 지원용 소형 드론의 제어 기술 개발</span></strong>
+<span><span data-en="Jihun Cha Annual Report (Commissioned) 2019">Jihun Cha Annual Report (Commissioned) 2019</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-18394" type="button">
+<strong><span data-en="Development of On-Site Police Support and Second Accident Prevention System Using Small Drones">Development of On-Site Police Support and Second Accident Prevention System Using Small Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2019">Jihun Cha Annual Report 2019</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-26845" type="button">
+<strong><span data-en="Development of On-Site Police Support and Second Accident Prevention System Using Small Drones">Development of On-Site Police Support and Second Accident Prevention System Using Small Drones</span></strong>
+<span><span data-en="Jihun Cha Annual Report 2019">Jihun Cha Annual Report 2019</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-18173" type="button">
+<strong><span data-en="Planning Research for Counter-UAS R&amp;D Project">Planning Research for Counter-UAS R&amp;D Project</span></strong>
+<span><span data-en="Jihun Cha Final Report 2019">Jihun Cha Final Report 2019</span></span>
+</button>
+<button aria-haspopup="dialog" class="record" data-source="report-18557" type="button">
+<strong><span data-en="The Research on the Autonomous Drone Navigation System using Reinforcement Learning in the CPS Environment">The Research on the Autonomous Drone Navigation System using Reinforcement Learning in the CPS Environment</span></strong>
+<span><span data-en="Jeongil Seo Annual Report (Commissioned) 2019">Jeongil Seo Annual Report (Commissioned) 2019</span></span>
+</button>
+</section>
+</section>
+<section id="press">
+<small>IN THE NEWS</small>
+<h2 data-en="Media Coverage">Media Coverage</h2>
+<details class="press-group" open=""><summary><span data-en="Five drones search together at Hanbat Arboretum">Five drones search together at Hanbat Arboretum</span></summary>
+<div class="coverage">
+<p data-en="On November 3, 2026, five drones divided the search area at Hanbat Arboretum in Daejeon. The team demonstrated how to locate people and belongings in a simulated forest search.">On November 3, 2026, five drones divided the search area at Hanbat Arboretum in Daejeon. The team demonstrated how to locate people and belongings in a simulated forest search.</p>
+<div class="press-count" data-en="14 articles">14 articles</div>
+<a href="https://tjmbc.co.kr/NewsArticle/875289" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-25">2026.11.25</time>
+<span data-en="Daejeon MBC · KO">Daejeon MBC · KO</span>
+<strong data-en="AI drones navigate forests without GPS to search for missing people">AI drones navigate forests without GPS to search for missing people</strong>
+</a>
+<a href="https://news.sbs.co.kr/english/article.do?news_id=N1008862757" hreflang="en" rel="noopener" target="_blank">
+<time datetime="2026-11-25">2026.11.25</time>
+<span data-en="SBS News · EN">SBS News · EN</span>
+<strong data-en="Advanced Autonomous Drone Tech Found Missing Persons Deep in Forests Without GPS">Advanced Autonomous Drone Tech Found Missing Persons Deep in Forests Without GPS</strong>
+</a>
+<a href="https://www.k-ainews.com/news/articleView.html?idxno=12131" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-25">2026.11.25</time>
+<span data-en="Korea AI News · KO">Korea AI News · KO</span>
+<strong data-en="ETRI demonstrates five-drone search ahead of planned police handover">ETRI demonstrates five-drone search ahead of planned police handover</strong>
+</a>
+<details>
+<summary><span data-en="Show 11 more">Show 11 more</span><span data-en="Show fewer">Show fewer</span></summary>
+<a href="https://www.yna.co.kr/view/AKR20261124082500063" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="Yonhap · KO">Yonhap · KO</span>
+<strong data-en="Five autonomous drones search forests to save time in rescue operations">Five autonomous drones search forests to save time in rescue operations</strong>
+</a>
+<a href="https://www.newsis.com/view/NISX20261124_0003880656" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="Newsis · KO">Newsis · KO</span>
+<strong data-en="ETRI develops a five-drone system to speed up forest searches">ETRI develops a five-drone system to speed up forest searches</strong>
+</a>
+<a href="https://www.etnews.com/20261124000501" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="ETNews · KO">ETNews · KO</span>
+<strong data-en="ETRI demonstrates a fleet of autonomous drones for forest search">ETRI demonstrates a fleet of autonomous drones for forest search</strong>
+</a>
+<a href="https://dongascience.com/ko/news/81037" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="DongA Science · KO">DongA Science · KO</span>
+<strong data-en="Five drones search without GPS to help find missing people sooner">Five drones search without GPS to help find missing people sooner</strong>
+</a>
+<a href="https://www.news1.kr/local/daejeon-chungnam/6363986" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="News1 · KO">News1 · KO</span>
+<strong data-en="ETRI tests mobile control of five autonomous search drones">ETRI tests mobile control of five autonomous search drones</strong>
+</a>
+<a href="https://www.newspim.com/news/view/20261124000300" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="NewsPim · KO">NewsPim · KO</span>
+<strong data-en="Five autonomous drones search forests for missing people">Five autonomous drones search forests for missing people</strong>
+</a>
+<a href="https://biz.heraldcorp.com/article/10946881" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="Herald Business · KO">Herald Business · KO</span>
+<strong data-en="ETRI tests five drones in forests without GPS coverage">ETRI tests five drones in forests without GPS coverage</strong>
+</a>
+<a href="https://www.ccnnews.co.kr/news/articleView.html?idxno=418271" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="Chungcheong News · KO">Chungcheong News · KO</span>
+<strong data-en="ETRI deploys five autonomous drones simultaneously in a forest search trial">ETRI deploys five autonomous drones simultaneously in a forest search trial</strong>
+</a>
+<a href="https://www.e4ds.com/sub_view.asp?idx=24208" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="e4ds News · KO">e4ds News · KO</span>
+<strong data-en="ETRI coordinates five drones in a search for missing people">ETRI coordinates five drones in a search for missing people</strong>
+</a>
+<a href="https://www.epnc.co.kr/news/articleView.html?idxno=410202" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="TechWorld · KO">TechWorld · KO</span>
+<strong data-en="Five autonomous drones take flight for forest searches">Five autonomous drones take flight for forest searches</strong>
+</a>
+<a href="https://industryjournal.co.kr/news/248245" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-11-24">2026.11.24</time>
+<span data-en="Industry Journal · KO">Industry Journal · KO</span>
+<strong data-en="SLAM and AI help five drones search woodland">SLAM and AI help five drones search woodland</strong>
+</a>
+</details>
+</div>
+</details>
+<details class="press-group"><summary><span data-en="Autonomous search drones at TechBiz Korea 2026">Autonomous search drones at TechBiz Korea 2026</span></summary>
+<div class="coverage">
+<p data-en="ETRI presented its autonomous drone system for missing person searches at TechBiz Korea 2026.">ETRI presented its autonomous drone system for missing person searches at TechBiz Korea 2026.</p>
+<div class="press-count" data-en="1 article">1 article</div>
+<a href="https://www.etnews.com/20260324000016" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2026-03-24">2026.03.24</time>
+<span data-en="ETNews · KO">ETNews · KO</span>
+<strong data-en="TechBiz Korea 2026: ETRI’s autonomous search drone system">TechBiz Korea 2026: ETRI’s autonomous search drone system</strong>
+</a>
+</div>
+</details>
+<details class="press-group"><summary><span data-en="Three-drone field trial at Jaun-dae Solbat Park">Three-drone field trial at Jaun-dae Solbat Park</span></summary>
+<div class="coverage">
+<p data-en="On November 6, 2024, the team tested three drones in a simulated search at Solbat Park. The drones mapped their surroundings and navigated through trees with limited GPS reception.">On November 6, 2024, the team tested three drones in a simulated search at Solbat Park. The drones mapped their surroundings and navigated through trees with limited GPS reception.</p>
+<div class="press-count" data-en="7 articles">7 articles</div>
+<a href="https://www.yna.co.kr/view/AKR20241211086600063" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="Yonhap · KO">Yonhap · KO</span>
+<strong data-en="Drones search for missing people in forests without GPS reception">Drones search for missing people in forests without GPS reception</strong>
+</a>
+<a href="https://www.dongascience.com/en/news/68936" hreflang="en" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="DongA Science · EN">DongA Science · EN</span>
+<strong data-en="Autonomous Drone Successfully Conducts Search for Missing Persons Without GPS">Autonomous Drone Successfully Conducts Search for Missing Persons Without GPS</strong>
+</a>
+<a href="https://www.etnews.com/20241211000146" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="ETNews · KO">ETNews · KO</span>
+<strong data-en="Autonomous flight technology for searches in dense forests">Autonomous flight technology for searches in dense forests</strong>
+</a>
+<details>
+<summary><span data-en="Show 4 more">Show 4 more</span><span data-en="Show fewer">Show fewer</span></summary>
+<a href="https://biz.chosun.com/science-chosun/technology/2024/12/11/EWH3KMKL2ZAM3OMQJD5EFFHULI/" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="ChosunBiz · KO">ChosunBiz · KO</span>
+<strong data-en="Autonomous drones aim to save critical time in forest searches">Autonomous drones aim to save critical time in forest searches</strong>
+</a>
+<a href="https://news.tvchosun.com/site/data/html_dir/2024/12/11/2024121190075.html" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="TV Chosun · KO">TV Chosun · KO</span>
+<strong data-en="Autonomous drones help search teams make the most of the first hours">Autonomous drones help search teams make the most of the first hours</strong>
+</a>
+<a href="https://www.cctoday.co.kr/news/articleView.html?idxno=2205214" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="Chungcheong Today · KO">Chungcheong Today · KO</span>
+<strong data-en="Searching forests for missing people with drones">Searching forests for missing people with drones</strong>
+</a>
+<a href="https://www.donga.com/news/Society/article/all/20241211/130618414/1" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-12-11">2024.12.11</time>
+<span data-en="Dong-A Ilbo · KO">Dong-A Ilbo · KO</span>
+<strong data-en="ETRI uses autonomous flight to search forests for missing people">ETRI uses autonomous flight to search forests for missing people</strong>
+</a>
+</details>
+</div>
+</details>
+<details class="press-group"><summary><span data-en="Drone detection research and technology transfer">Drone detection research and technology transfer</span></summary>
+<div class="coverage">
+<p data-en="In August 2024, ETRI announced the transfer of its drone detection technology to Samjung Solution. The coverage includes comments from Jihun Cha, then head of the Autonomous UAV Research Section.">In August 2024, ETRI announced the transfer of its drone detection technology to Samjung Solution. The coverage includes comments from Jihun Cha, then head of the Autonomous UAV Research Section.</p>
+<div class="press-count" data-en="9 articles">9 articles</div>
+<a href="https://www.tjb.co.kr/news07/reporter/view/id/70300/version/1" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-21">2024.08.21</time>
+<span data-en="TJB · KO">TJB · KO</span>
+<strong data-en="TJB reports on ETRI’s drone tracking demonstration">TJB reports on ETRI’s drone tracking demonstration</strong>
+</a>
+<a href="https://www.yna.co.kr/view/AKR20240820074900063" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="Yonhap · KO">Yonhap · KO</span>
+<strong data-en="ETRI transfers its drone detection technology to industry">ETRI transfers its drone detection technology to industry</strong>
+</a>
+<a href="https://www.newsis.com/view/NISX20240820_0002855759" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="Newsis · KO">Newsis · KO</span>
+<strong data-en="ETRI’s drone detection and tracking technology nears commercialization">ETRI’s drone detection and tracking technology nears commercialization</strong>
+</a>
+<details>
+<summary><span data-en="Show 6 more">Show 6 more</span><span data-en="Show fewer">Show fewer</span></summary>
+<a href="https://www.etnews.com/20240820000087" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="ETNews · KO">ETNews · KO</span>
+<strong data-en="ETRI develops technology to detect and track drones up to 5 km away">ETRI develops technology to detect and track drones up to 5 km away</strong>
+</a>
+<a href="https://zdnet.co.kr/view/?no=20240820202409" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="ZDNet Korea · KO">ZDNet Korea · KO</span>
+<strong data-en="ETRI and Samjung Solution register drone detection technology for public procurement">ETRI and Samjung Solution register drone detection technology for public procurement</strong>
+</a>
+<a href="https://www.pressian.com/pages/articles/2024082014004350376" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="Pressian · KO">Pressian · KO</span>
+<strong data-en="ETRI brings drone tracking research into practical use">ETRI brings drone tracking research into practical use</strong>
+</a>
+<a href="https://biz.heraldcorp.com/article/3456924" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="Herald Business · KO">Herald Business · KO</span>
+<strong data-en="ETRI develops detection and tracking technology for unauthorized drones">ETRI develops detection and tracking technology for unauthorized drones</strong>
+</a>
+<a href="https://idailynews.co.kr/article/etri-%EB%B6%88%EB%B2%95%EB%93%9C%EB%A1%A0-%ED%83%90%EC%A7%80%EA%B8%B0%EC%88%A0-%EC%95%88%ED%8B%B0-%EB%93%9C%EB%A1%A0%EA%B8%B0%EC%97%85-%EC%82%BC%EC%A0%95%EC%86%94%EB%A3%A8%EC%85%98%EC%97%90-%EC%9D%B4%EC%A0%84-00149f24a2482f0dd6cf" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="Daily News · KO">Daily News · KO</span>
+<strong data-en="ETRI transfers detection technology to Samjung Solution">ETRI transfers detection technology to Samjung Solution</strong>
+</a>
+<a href="https://www.dongascience.com/ko/news/67055" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2024-08-20">2024.08.20</time>
+<span data-en="DongA Science · KO">DongA Science · KO</span>
+<strong data-en="Research on preventing criminal misuse of drones">Research on preventing criminal misuse of drones</strong>
+</a>
+</details>
+</div>
+</details>
+<details class="press-group"><summary><span data-en="Police Lab · Small drones for patrol vehicles">Police Lab · Small drones for patrol vehicles</span></summary>
+<div class="coverage">
+<p data-en="In 2018, Jihun Cha’s team at ETRI announced plans for small drones to help police document incidents. The 2021 article covers the wider Police Lab program, including the patrol vehicle drone.">In 2018, Jihun Cha’s team at ETRI announced plans for small drones to help police document incidents. The 2021 article covers the wider Police Lab program, including the patrol vehicle drone.</p>
+<div class="press-count" data-en="5 articles">5 articles</div>
+<a href="https://v.daum.net/v/c7dpRuMT9a" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2021-04-06">2021.04.06</time>
+<span data-en="iNews24 via Daum · KO">iNews24 via Daum · KO</span>
+<strong data-en="Patrol vehicle drones and video calls feature in Police Lab’s work">Patrol vehicle drones and video calls feature in Police Lab’s work</strong>
+</a>
+<a href="https://www.yna.co.kr/view/AKR20180802062300017" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2018-08-02">2018.08.02</time>
+<span data-en="Yonhap · KO">Yonhap · KO</span>
+<strong data-en="Police plan patrol vehicle drones and lightweight folding shields">Police plan patrol vehicle drones and lightweight folding shields</strong>
+</a>
+<a href="https://www.viva100.com/article/201808024099815?site_preference=normal" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2018-08-02">2018.08.02</time>
+<span data-en="Bridge Economy · KO">Bridge Economy · KO</span>
+<strong data-en="Patrol vehicle drones planned for filming traffic accidents and congestion">Patrol vehicle drones planned for filming traffic accidents and congestion</strong>
+</a>
+<details>
+<summary><span data-en="Show 2 more">Show 2 more</span><span data-en="Show fewer">Show fewer</span></summary>
+<a href="https://www.etoday.co.kr/news/view/1648455" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2018-08-02">2018.08.02</time>
+<span data-en="EToday · KO">EToday · KO</span>
+<strong data-en="Science ministry and police announce patrol vehicle drone project">Science ministry and police announce patrol vehicle drone project</strong>
+</a>
+<a href="https://www.newspim.com/news/view/20180802000261" hreflang="ko" rel="noopener" target="_blank">
+<time datetime="2018-08-02">2018.08.02</time>
+<span data-en="NewsPim · KO">NewsPim · KO</span>
+<strong data-en="Drones proposed to prevent secondary crashes on highways">Drones proposed to prevent secondary crashes on highways</strong>
+</a>
+</details>
+</div>
+</details>
+<aside class="interview">
+<span data-en="ETRI Webzine · Interview · October 2024">ETRI Webzine · Interview · October 2024</span>
+<a data-en="How autonomous drones help search for missing people · Interview with Jihun Cha (Korean)" href="https://www.etri.re.kr/webzine/202410/sub02.html" hreflang="ko" rel="noopener" target="_blank">How autonomous drones help search for missing people · Interview with Jihun Cha (Korean)</a>
+</aside>
+<aside class="interview">
+<span data-en="ETRI Webzine · April 2019 · Jihun Cha, then head of the Autonomous Navigation Research Group">ETRI Webzine · April 2019 · Jihun Cha, then head of the Autonomous Navigation Research Group</span>
+<a data-en="Giving drones intelligence for smarter, safer flight (Korean)" href="https://www.etri.re.kr/webzine/20190426/sub02.html" hreflang="ko" rel="noopener" target="_blank">Giving drones intelligence for smarter, safer flight (Korean)</a>
+</aside>
+</section>
+</main>
+<footer><div><a data-en="ETRI · Autonomous UAV Research Section" href="https://www.etri.re.kr/">ETRI · Autonomous UAV Research Section</a>
+<a data-en="Back to top" href="#about">Back to top</a></div></footer>
+<dialog aria-labelledby="detail-title" id="record-detail">
+<form method="dialog"><button autofocus="" data-en="Close">Close</button></form>
+<small id="detail-category"></small>
+<h2 id="detail-title"></h2>
+<figure hidden="" id="detail-figure">
+<button aria-label="그림 확대 / Zoom figure" aria-pressed="false" type="button"><img alt=""/></button>
+<figcaption><span></span><br/><cite></cite></figcaption>
+</figure>
+<div id="detail-meta"></div>
+</dialog>
+<script src="/research.js?v=2"></script>
+<script src="/theme.js?v=1"></script>
+<script src="/directory.js?v=20"></script>
+</html>

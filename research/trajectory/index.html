@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>숲속 자율비행 드론의 최적 비행 궤적 생성 | ETRI 자율비행연구실</title>
+<meta name="description" content="나무 사이의 여유 공간을 따라 경로를 매끄럽게 연결합니다. 드론이 방향을 바꾸며 숲을 통과하는 모습을 볼 수 있습니다.">
+<link rel="canonical" href="https://etri-afl.github.io/research/trajectory/">
+<link rel="alternate" hreflang="ko" href="https://etri-afl.github.io/research/trajectory/">
+<link rel="alternate" hreflang="en" href="https://etri-afl.github.io/en/research/trajectory/">
+<link rel="alternate" hreflang="x-default" href="https://etri-afl.github.io/research/trajectory/">
+<meta property="og:title" content="숲속 자율비행 드론의 최적 비행 궤적 생성 | ETRI 자율비행연구실">
+<meta property="og:description" content="나무 사이의 여유 공간을 따라 경로를 매끄럽게 연결합니다. 드론이 방향을 바꾸며 숲을 통과하는 모습을 볼 수 있습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://etri-afl.github.io/research/trajectory/">
+<meta property="og:image" content="https://etri-afl.github.io/demos/trajectory.webp">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ResearchOrganization", "@id": "https://etri-afl.github.io/#lab", "name": "자율비행연구실", "url": "https://etri-afl.github.io/", "parentOrganization": {"@type": "Organization", "name": "ETRI", "url": "https://www.etri.re.kr/"}}, {"@type": "VideoObject", "name": "숲속 자율비행 드론의 최적 비행 궤적 생성", "description": "나무 사이의 여유 공간을 따라 경로를 매끄럽게 연결합니다. 드론이 방향을 바꾸며 숲을 통과하는 모습을 볼 수 있습니다.", "thumbnailUrl": "https://etri-afl.github.io/demos/trajectory.webp", "uploadDate": "2026-12-16T10:27:10+09:00", "duration": "PT14S", "contentUrl": "https://etri-afl.github.io/demos/trajectory.mp4", "url": "https://etri-afl.github.io/research/trajectory/", "publisher": {"@id": "https://etri-afl.github.io/#lab"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "자율비행연구실", "item": "https://etri-afl.github.io/"}, {"@type": "ListItem", "position": 2, "name": "숲속 자율비행 드론의 최적 비행 궤적 생성", "item": "https://etri-afl.github.io/research/trajectory/"}]}]}</script>
+<link rel="icon" href="/flight.svg?v=2" type="image/svg+xml">
+<script>
+  // Apply the stored preference before rendering the first frame.
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
+  const systemContrast = window.matchMedia('(prefers-contrast: more)')
+  let themeMode = 'auto'
+  try {
+    const saved = localStorage.getItem('afl-theme')
+    if (['dark', 'light', 'contrast'].includes(saved)) themeMode = saved
+  } catch {}
+  function applyTheme() {
+    const automatic = systemContrast.matches ? 'contrast' : (systemTheme.matches ? 'dark' : 'light')
+    document.documentElement.dataset.theme = themeMode === 'auto' ? automatic : themeMode
+  }
+  applyTheme()
+  systemTheme.addEventListener('change', applyTheme)
+  systemContrast.addEventListener('change', applyTheme)
+</script>
+<link rel="stylesheet" href="/style.css?v=42">
+</head>
+<body>
+<header><nav>
+<a aria-label="ETRI-AFL" class="brand" href="/#about">
+<img alt="ETRI-AFL" class="logo-light" height="64" src="/etri-afl.svg?v=2" width="326"/>
+<img alt="ETRI-AFL" class="logo-dark" height="64" src="/etri-afl-dark.svg?v=2" width="326"/>
+</a>
+<div class="section-links">
+<a data-en="About" href="/#about">연구실 소개</a>
+<a data-en="Research" href="/#research">연구 분야</a>
+<a data-en="Team" href="/#team">구성원</a>
+<a data-en="Outputs" href="/#work">연구 성과</a>
+<a data-en="Press" href="/#press">언론보도</a>
+</div>
+<div class="settings">
+<select aria-label="화면 테마 / Theme" id="theme">
+<option data-en="◐ System" value="auto">◐ 자동</option>
+<option data-en="☀ Light" value="light">☀ 화이트</option>
+<option data-en="☾ Dark" value="dark">☾ 다크</option>
+<option data-en="High contrast" value="contrast">고대비</option>
+</select>
+<a class="language" href="/en/research/trajectory/" hreflang="en" lang="en">EN</a>
+</div>
+</nav></header>
+<main class="watch">
+<a href="/#research">← 전체 시연 영상</a>
+<h1>숲속 자율비행 드론의 최적 비행 궤적 생성</h1>
+<figure>
+<video controls playsinline muted preload="none" poster="/demos/trajectory.webp" src="/demos/trajectory.mp4" aria-label="숲속 자율비행 드론의 최적 비행 궤적 생성" aria-describedby="summary"></video>
+<figcaption><b>00:14</b><p id="summary">나무 사이의 여유 공간을 따라 경로를 매끄럽게 연결합니다. 드론이 방향을 바꾸며 숲을 통과하는 모습을 볼 수 있습니다.</p></figcaption>
+</figure>
+<div class="principles"><section><small>비행 제어</small><h2>경유점을 부드러운 비행 궤적으로</h2><p>경유점을 잇는 직선은 모서리에서 방향이 급격히 바뀝니다. 최소 스냅 궤적으로 방향 전환을 부드럽게 만들고, 목표 위치와 실제 위치의 차이를 줄이도록 비행을 제어합니다.</p></section><section><small>경로 계획</small><h2>나무를 피해 다음 탐사 지점으로</h2><p>드론이 만든 지도에서 장애물 주변에 안전 여유를 두고 통과할 수 있는 공간을 찾습니다. 목적지까지의 거리와 새로 관측할 수 있는 영역을 고려해 경로를 선택합니다.</p></section></div>
+<section class="references">
+<h2><a href="/#publications">관련 논문</a></h2>
+<ul><li>A* 탐색 알고리즘과 최소 스냅 궤적 생성을 이용한 쿼드로터 경로 계획 <span>(2021)</span></li><li>산림 환경에서 무인항공기의 안전하고 효율적인 탐사 경로 계획 <span>(2024)</span></li></ul>
+<a href="mailto:shchoi0226@etri.re.kr">연구 협력 문의 · shchoi0226@etri.re.kr</a>
+</section>
+</main>
+<footer><div><a data-en="ETRI · Autonomous UAV Research Section" href="https://www.etri.re.kr/">한국전자통신연구원 · 자율비행연구실</a>
+<a data-en="Back to top" href="/#about">맨 위로</a></div></footer>
+<script src="/theme.js?v=1"></script>
+</body></html>
