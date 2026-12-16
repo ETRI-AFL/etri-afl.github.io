@@ -45,8 +45,8 @@ ETRI 워드마크는 [ETRI 공식 CI](https://www.etri.re.kr/engcon/sub3/sub3_02
 | trajectory | 로보월드 발표자료 23쪽 |
 | search | 별도 촬영 편집본의 8~53초 구간, 8쪽과 24쪽 기술 설명 |
 | night | 6쪽 |
-| coaxial | 5쪽 기체 시점 3~23초 구간의 4배속을 해제하고 지도 1~21초 구간은 그대로 연결 |
-| control | 4쪽 관제 화면 10~50초 구간의 8배속 해제 |
-| terrain | 21쪽 4~42초 구간의 8배속 해제 |
+| coaxial | 5쪽 기체 시점 3~23초 구간은 4배속, 지도 1~21초 구간은 1배속 |
+| control | 4쪽 관제 화면 10~50초 구간은 8배속 |
+| terrain | 21쪽 4~42초 구간은 8배속 |
 | planning | 22쪽 영상, 20쪽과 22쪽 기술 설명 |
 | navigation | 7쪽 |

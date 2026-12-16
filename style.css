@@ -411,6 +411,8 @@ html:has(#record-detail[open]){overflow:hidden}
 .demo button:is(:hover,:focus-visible)::after{background-color:white}
 .demo button span{position:absolute;right:12px;bottom:12px;font:600 13px/1.7 monospace;background:#041626;padding:1px 7px;border-radius:4px}
 .demo h3{font-size:21px;margin:16px 0 7px}
+.demo-speed{display:inline-block;margin-top:12px;padding:2px 9px;border:1px solid currentColor;border-radius:5px;font-size:.875rem;font-weight:700;color:var(--accent);background:var(--tint)}
+.demo-speed+h3{margin-top:6px}
 .demo p{margin:0;font-size:16px;line-height:1.65}
 .intro .demo h3{color:#fff;font-size:18px;margin:12px 0 0}
 .intro .demo p{display:none}
