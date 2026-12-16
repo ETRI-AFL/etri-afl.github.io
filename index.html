@@ -23,7 +23,7 @@
   systemTheme.addEventListener('change', applyTheme)
   systemContrast.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=32">
+<link rel="stylesheet" href="style.css?v=33">
 <header><nav>
 <a class="brand" href="#about" aria-label="ETRI-AFL">
 <img class="logo-light" src="etri-afl.svg?v=2" width="326" height="64" alt="ETRI-AFL">
@@ -84,8 +84,8 @@
 <img src="demos/search.webp" loading="lazy" alt="">
 <span aria-hidden="true">00:21</span>
 </button>
-<h3 id="title-search" data-en="Autonomous forest search">숲속 자율 수색</h3>
-<p data-en="Compare the view from a drone flying under the canopy with sensor readings of the terrain below.">나무 아래를 비행하는 드론의 시야와 센서가 포착한 주변 지형을 한 화면에서 비교합니다.</p>
+<h3 id="title-search" data-en="Obstacle avoidance with reinforcement learning">강화학습 기반 장애물 회피</h3>
+<p data-en="During a forest search, the drone uses depth imagery and a policy trained with reinforcement learning to steer around trees. The lower panels show what its sensors detect.">숲속을 수색하는 드론이 깊이 영상에서 장애물을 파악하고, 강화학습으로 익힌 비행 제어 정책에 따라 나무를 피해 이동합니다. 아래 화면에서 센서가 포착한 주변 환경을 함께 볼 수 있습니다.</p>
 </article>
 <article class="demo">
 <button type="button" data-clip="night" aria-haspopup="dialog" aria-labelledby="play-label title-night">
@@ -112,14 +112,6 @@
 <p data-en="The control station shows assigned search zones, coverage and live camera feeds so operators can monitor the mission.">수색 구역을 기체별로 나누고 비행 진행 상황을 확인합니다. 관제 화면에 수색 범위와 실시간 영상이 함께 표시됩니다.</p>
 </article>
 <article class="demo">
-<button type="button" data-clip="mapping" aria-haspopup="dialog" aria-labelledby="play-label title-mapping">
-<img src="demos/mapping.webp" loading="lazy" alt="">
-<span aria-hidden="true">00:08</span>
-</button>
-<h3 id="title-mapping" data-en="Real-time occupancy mapping">실시간 공간 인지</h3>
-<p data-en="As the drone moves, the map distinguishes open space, obstacles and areas the sensors have yet to observe.">드론이 이동하면서 비어 있는 공간과 장애물, 아직 관측하지 못한 영역을 지도에 구분해 표시합니다.</p>
-</article>
-<article class="demo">
 <button type="button" data-clip="terrain" aria-haspopup="dialog" aria-labelledby="play-label title-terrain">
 <img src="demos/terrain.webp" loading="lazy" alt="">
 <span aria-hidden="true">00:16</span>
@@ -132,8 +124,8 @@
 <img src="demos/planning.webp" loading="lazy" alt="">
 <span aria-hidden="true">00:24</span>
 </button>
-<h3 id="title-planning" data-en="Search path planning">수색 경로 계획</h3>
-<p data-en="Starting without a map, the drone updates its search route as it observes new parts of the area.">사전 지도가 없는 구역에서 드론이 주변을 관측할 때마다 다음에 탐색할 경로를 갱신합니다.</p>
+<h3 id="title-planning" data-en="Real-time mapping and search path planning">실시간 공간 인지와 수색 경로 계획</h3>
+<p data-en="The drone maps open space, obstacles and unexplored areas in real time. As the map expands, it updates the search route.">드론은 비어 있는 공간과 장애물, 아직 관측하지 못한 영역을 지도에 표시합니다. 지도가 넓어질 때마다 다음 수색 경로를 갱신합니다.</p>
 </article>
 <article class="demo">
 <button type="button" data-clip="navigation" aria-haspopup="dialog" aria-labelledby="play-label title-navigation">
@@ -142,14 +134,6 @@
 </button>
 <h3 id="title-navigation" data-en="High-speed autonomous navigation">목적지까지 고속 자율비행</h3>
 <p data-en="On this flight to a designated destination, the drone averaged 5 m/s. Onboard and external views show the same flight.">지정한 목적지를 향해 평균 초속 5m로 비행한 실험입니다. 드론의 시야와 외부에서 촬영한 모습을 함께 보여줍니다.</p>
-</article>
-<article class="demo">
-<button type="button" data-clip="learning" aria-haspopup="dialog" aria-labelledby="play-label title-learning">
-<img src="demos/learning.webp" loading="lazy" alt="">
-<span aria-hidden="true">00:14</span>
-</button>
-<h3 id="title-learning" data-en="Obstacle avoidance with reinforcement learning">강화학습 기반 장애물 회피</h3>
-<p data-en="A small drone flies in a given direction while avoiding trees. A trained policy uses depth images to generate flight commands.">소형 드론이 나무를 피해 지정된 방향으로 비행합니다. 깊이 영상에서 장애물을 파악하고 학습한 모델로 비행 명령을 생성합니다.</p>
 </article>
 </div>
 </div>
