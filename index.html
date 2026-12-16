@@ -23,7 +23,7 @@
   systemTheme.addEventListener('change', applyTheme)
   systemContrast.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=31">
+<link rel="stylesheet" href="style.css?v=32">
 <header><nav>
 <a class="brand" href="#about" aria-label="ETRI-AFL">
 <img class="logo-light" src="etri-afl.svg?v=2" width="326" height="64" alt="ETRI-AFL">
@@ -49,11 +49,12 @@
 <main id="about">
 <section class="intro">
 <div class="hero-copy">
+<div class="hero-text">
 <a class="institute" href="https://www.etri.re.kr/" data-en="Electronics and Telecommunications Research Institute">한국전자통신연구원</a>
 <h1 data-en="Autonomous Flight Laboratory">자율비행연구실</h1>
 <p data-en="We develop drones that navigate dense forests, share maps and work together to find missing people.">나무 사이를 스스로 비행하고, 지도를 공유하며, 함께 실종자를 찾는 드론을 연구합니다.</p>
 <div class="hero-links">
-<a href="#research" data-en="Explore research">연구 분야 보기</a>
+<a href="#research" data-en="Flight demos">보유 기술 보기</a>
 <a href="#publications" data-en="Papers">논문 보기</a>
 </div>
 <address class="lab-contact">
@@ -62,8 +63,96 @@
 <a href="tel:+82428600931"><b data-en="Office">사무실 전화</b> <bdi data-en="+82 42 860 0931">042-860-0931</bdi></a></div>
 </address>
 </div>
+<article class="demo">
+<button type="button" data-clip="trajectory" aria-haspopup="dialog" aria-labelledby="play-label title-trajectory">
+<img src="demos/trajectory.webp" fetchpriority="high" alt="">
+<span aria-hidden="true">00:14</span>
+</button>
+<h3 id="title-trajectory" data-en="Flight trajectory optimization">최적 비행 궤적 생성</h3>
+<p data-en="The drone follows a smooth trajectory through gaps between trees, turning as it passes through the forest.">나무 사이의 여유 공간을 따라 경로를 매끄럽게 연결합니다. 드론이 방향을 바꾸며 숲을 통과하는 모습을 볼 수 있습니다.</p>
+</article>
+</div>
 </section>
 <section id="research">
+<div id="demos">
+<small>FLIGHT DEMOS</small>
+<h2 data-en="Technology demonstrations">보유 기술</h2>
+<span hidden id="play-label" data-en="Play video">영상 재생</span>
+<div class="demo-grid">
+<article class="demo">
+<button type="button" data-clip="search" aria-haspopup="dialog" aria-labelledby="play-label title-search">
+<img src="demos/search.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:21</span>
+</button>
+<h3 id="title-search" data-en="Autonomous forest search">숲속 자율 수색</h3>
+<p data-en="Compare the view from a drone flying under the canopy with sensor readings of the terrain below.">나무 아래를 비행하는 드론의 시야와 센서가 포착한 주변 지형을 한 화면에서 비교합니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="night" aria-haspopup="dialog" aria-labelledby="play-label title-night">
+<img src="demos/night.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:20</span>
+</button>
+<h3 id="title-night" data-en="Nighttime infrared detection">야간 적외선 인명 탐지</h3>
+<p data-en="Night flight footage appears alongside infrared imagery. Red boxes mark people detected in the thermal view.">야간 비행 장면과 적외선 영상을 나란히 보여줍니다. 관제 화면의 빨간 상자가 사람이 탐지된 위치를 표시합니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="coaxial" aria-haspopup="dialog" aria-labelledby="play-label title-coaxial">
+<img src="demos/coaxial.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:18</span>
+</button>
+<h3 id="title-coaxial" data-en="3D mapping with a coaxial drone">동축반전 드론의 3D 지도 구축</h3>
+<p data-en="A coaxial drone flies between trees. The following 3D point cloud reveals tree trunks and the forest floor.">동축반전 드론이 나무 사이를 비행합니다. 이어지는 3차원 지도에서는 나무줄기와 지면이 점으로 나타납니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="control" aria-haspopup="dialog" aria-labelledby="play-label title-control">
+<img src="demos/control.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:18</span>
+</button>
+<h3 id="title-control" data-en="Multi-drone search coordination">다중 드론 수색 관제</h3>
+<p data-en="The control station shows assigned search zones, coverage and live camera feeds so operators can monitor the mission.">수색 구역을 기체별로 나누고 비행 진행 상황을 확인합니다. 관제 화면에 수색 범위와 실시간 영상이 함께 표시됩니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="mapping" aria-haspopup="dialog" aria-labelledby="play-label title-mapping">
+<img src="demos/mapping.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:08</span>
+</button>
+<h3 id="title-mapping" data-en="Real-time occupancy mapping">실시간 공간 인지</h3>
+<p data-en="As the drone moves, the map distinguishes open space, obstacles and areas the sensors have yet to observe.">드론이 이동하면서 비어 있는 공간과 장애물, 아직 관측하지 못한 영역을 지도에 구분해 표시합니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="terrain" aria-haspopup="dialog" aria-labelledby="play-label title-terrain">
+<img src="demos/terrain.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:16</span>
+</button>
+<h3 id="title-terrain" data-en="LiDAR terrain estimation">라이다 기반 지형 추정</h3>
+<p data-en="LiDAR measurements reveal the height of the forest floor. The color map beside the flight footage shows elevation changes.">라이다로 측정한 점에서 지면을 찾아 높이를 추정합니다. 숲속 영상 옆의 색상 지도에서 지형의 높낮이를 볼 수 있습니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="planning" aria-haspopup="dialog" aria-labelledby="play-label title-planning">
+<img src="demos/planning.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:24</span>
+</button>
+<h3 id="title-planning" data-en="Search path planning">수색 경로 계획</h3>
+<p data-en="Starting without a map, the drone updates its search route as it observes new parts of the area.">사전 지도가 없는 구역에서 드론이 주변을 관측할 때마다 다음에 탐색할 경로를 갱신합니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="navigation" aria-haspopup="dialog" aria-labelledby="play-label title-navigation">
+<img src="demos/navigation.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:20</span>
+</button>
+<h3 id="title-navigation" data-en="High-speed autonomous navigation">목적지까지 고속 자율비행</h3>
+<p data-en="On this flight to a designated destination, the drone averaged 5 m/s. Onboard and external views show the same flight.">지정한 목적지를 향해 평균 초속 5m로 비행한 실험입니다. 드론의 시야와 외부에서 촬영한 모습을 함께 보여줍니다.</p>
+</article>
+<article class="demo">
+<button type="button" data-clip="learning" aria-haspopup="dialog" aria-labelledby="play-label title-learning">
+<img src="demos/learning.webp" loading="lazy" alt="">
+<span aria-hidden="true">00:14</span>
+</button>
+<h3 id="title-learning" data-en="Obstacle avoidance with reinforcement learning">강화학습 기반 장애물 회피</h3>
+<p data-en="A small drone flies in a given direction while avoiding trees. A trained policy uses depth images to generate flight commands.">소형 드론이 나무를 피해 지정된 방향으로 비행합니다. 깊이 영상에서 장애물을 파악하고 학습한 모델로 비행 명령을 생성합니다.</p>
+</article>
+</div>
+</div>
 <small>RESEARCH</small>
 <h2 data-en="Research Areas">연구 분야</h2>
 <div class="overview-layout">
@@ -219,8 +308,8 @@
 <p class="role" data-en="Principal Researcher">책임연구원</p>
 <ul class="interests">
   <li data-en="Visual Perception">시각 인지</li>
-  <li data-en="Semantic Segmentation">의미론적 분할</li>
-  <li data-en="Monocular Depth Estimation">단안 깊이 추정</li>
+  <li data-en="Vision-Language Models">비전-언어 모델</li>
+  <li data-en="Training Dataset Development">학습 데이터셋 구축</li>
 </ul>
 </li>
 <li><img class="portrait" loading="lazy" width="168" height="168" alt="" src="portraits/yunsu-bok.webp"><a data-person="17888469-bff8-4867-a4b2-df47037a3018" href="#publications" data-en="Yunsu Bok">복윤수</a>
@@ -979,6 +1068,11 @@
 </figure>
 <div id="detail-meta"></div>
 </dialog>
+<dialog id="player" aria-labelledby="clip-title" aria-describedby="clip-description">
+<form method="dialog"><h3 id="clip-title"></h3><button autofocus data-en="Close">닫기</button></form>
+<video controls playsinline muted aria-labelledby="clip-title"></video>
+<p id="clip-description"></p>
+</dialog>
 <script src="research.js?v=1"></script>
-<script src="directory.js?v=14"></script>
+<script src="directory.js?v=15"></script>
 </html>

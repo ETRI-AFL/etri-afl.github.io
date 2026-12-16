@@ -189,3 +189,23 @@ const headerSize = new ResizeObserver(() => {
   document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px')
 })
 headerSize.observe(header)
+
+// Only load a flight clip when the visitor opens it.
+const player = document.querySelector('#player')
+const clip = player.querySelector('video')
+for (const button of document.querySelectorAll('[data-clip]')) {
+  button.onclick = () => {
+    const demo = button.closest('.demo')
+    player.querySelector('h3').textContent = demo.querySelector('h3').textContent
+    player.querySelector('p').textContent = demo.querySelector('p').textContent
+    clip.poster = button.querySelector('img').src
+    clip.src = 'demos/' + button.dataset.clip + '.mp4'
+    player.showModal()
+    clip.play().catch(() => { /* Native controls remain available. */ })
+  }
+}
+player.onclose = () => {
+  clip.pause()
+  clip.removeAttribute('src')
+  clip.load()
+}

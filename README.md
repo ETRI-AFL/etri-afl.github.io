@@ -12,7 +12,7 @@ index.html에서 연구자 이름 아래의 `<ul class="interests">`에 대표 �
 
 ## 홈페이지 구조
 
-연구 분야, 구성원과 동문, 연구 성과, 언론보도 순으로 배치합니다. 첫 화면 일러스트는 `forest-flight.svg`이며 대표 이미지는 `lab-overview.webp`입니다. 연구 분야 설명은 `index.html`에, 같은 순서의 개념도는 `research.js`에 있습니다.
+연구 분야, 구성원과 동문, 연구 성과, 언론보도 순으로 배치합니다. 첫 화면은 최적 비행 궤적 시연이며 연구 분야 대표 이미지는 `lab-overview.webp`입니다. 연구 분야 설명은 `index.html`에, 같은 순서의 개념도는 `research.js`에 있습니다.
 
 연구 성과는 분류별 링크의 해시와 같은 ID를 가진 섹션을 표시합니다. 연구자 이름을 클릭하면 해당 연구자의 논문으로 이동합니다. 언론보도는 주제별 `details.press-group`에 정리하고 최신 주제에만 `open` 속성을 둡니다.
 
@@ -35,3 +35,20 @@ ETRI 워드마크는 [ETRI 공식 CI](https://www.etri.re.kr/engcon/sub3/sub3_02
 ## 고대비 모드
 
 상단 테마 메뉴에서 고대비를 선택하면 해당 브라우저에 설정을 저장합니다. 자동 모드에서는 브라우저가 `prefers-contrast: more`를 전달하면 고대비를 우선 적용하고, 그 외에는 시스템의 밝은 테마와 어두운 테마를 따릅니다. 사용자 지정 강제 색상은 브라우저 설정을 따릅니다.
+
+## 보유 기술 시연
+
+`index.html`의 각 `data-clip` 값은 `demos/` 안의 같은 이름을 가진 MP4 영상과 WebP 미리보기에 대응합니다. 재생 버튼을 누르면 `directory.js`에서 영상 파일을 불러옵니다. 영상은 무음이며 한국어와 영어로 설명을 제공합니다.
+
+| 영상 | 자료 |
+| --- | --- |
+| trajectory | 로보월드 발표자료 23쪽 |
+| search | 별도 촬영 편집본의 10~31초 구간 |
+| night | 6쪽 |
+| coaxial | 5쪽 기체 시점 및 지도 |
+| control | 4쪽 관제 화면 |
+| mapping | 20쪽 |
+| terrain | 21쪽 |
+| planning | 22쪽 |
+| navigation | 7쪽 |
+| learning | 8쪽과 24쪽 |
