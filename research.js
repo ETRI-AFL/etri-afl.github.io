@@ -35,6 +35,25 @@
   const target = (x,y) => at(x,y,dot(0,0,17,gold,'none')+dot(0,0,6,gold)+line('M-25 0H-13M13 0H25M0 -25V-13M0 13V25',gold,2))
   const map = repeat(12,i=>line(`M-20 ${88+i*19} C130 ${-70+i*24} 320 ${303+i*10} 620 ${20+i*22}`,'#214359',1.5))
   const scenes = [
+    () => {
+      const rotor = '<ellipse rx="69" ry="19" stroke="#a4c5d9" stroke-width="2" fill="#24465d"/>'+
+        line('M-55 8L55 -8',white,5)+dot(0,0,7,white,'#36536b')
+      const board = '<path d="M-55 0L-28 -15H55L28 0V6H-55Z" fill="#735123" stroke="#ffcb67" stroke-width="2"/>'+
+        line('M-22 -8h22m13 0h15',gold,5)+repeat(5,i=>dot(i*10-33,3,1.4,gold))
+      return line('M263 52V270M337 52V270','#93b4c9',1.5,'4 6')+
+        line('M151 118L449 198M449 118L151 198',white,12)+
+        line('M151 118L449 198M449 118L151 198','#648299',5)+
+        [[151,109],[449,109],[151,189],[449,189]].map(([x,y])=>at(x,y,rotor)).join('')+
+        line('M261 177L210 295H188M339 177L390 295H412',white,7)+
+        '<path d="M226 155L256 130H374V163L344 187H226Z" fill="#3c627a" stroke="#dcf6ff" stroke-width="3"/>'+
+        line('M226 155H344L374 130M344 155V187',white,2)+
+        repeat(7,i=>line('M'+(248+i*11)+' 167v8',white,3))+
+        at(300,51,board)+at(300,94,board)+
+        at(300,235,'<rect x="-45" y="-16" width="90" height="32" rx="10" fill="#0e5266" stroke="#51e4f1" stroke-width="3"/>'+
+          line('M-42 0H42',cyan,5))+
+        at(300,292,'<rect x="-31" y="-23" width="62" height="46" rx="10" stroke="#51e4f1" stroke-width="3" fill="#133a4f"/>'+
+          dot(0,0,16,cyan,'#081e32')+dot(0,0,9,cyan,'#146c82')+dot(4,-4,3,white))
+    },
     () => forest+sight+at(408,258,human,1.25)+line('M390 169H379V188M425 169H437V188M379 245V264H390M425 264H437V245',gold,4),
     () => forest+tree(407,267,1.04)+sight+
       repeat(9,i=>line(`M144 90L${402-i*4} ${163+i*11}`,gold,.85))+

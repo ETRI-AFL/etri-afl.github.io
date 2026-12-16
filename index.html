@@ -23,7 +23,7 @@
   systemTheme.addEventListener('change', applyTheme)
   systemContrast.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=39">
+<link rel="stylesheet" href="style.css?v=40">
 <header><nav>
 <a class="brand" href="#about" aria-label="ETRI-AFL">
 <img class="logo-light" src="etri-afl.svg?v=2" width="326" height="64" alt="ETRI-AFL">
@@ -53,7 +53,7 @@
 <a class="institute" href="https://www.etri.re.kr/" data-en="Electronics and Telecommunications Research Institute">한국전자통신연구원</a>
 <div class="affiliation" data-en="AI Robot &amp; Mobility Research Division, Physical AI Research Laboratory">피지컬AI연구소 / AI로봇·모빌리티연구본부</div>
 <h1 data-en="Autonomous UAV Research Section">자율비행연구실</h1>
-<p data-en="We develop drones that navigate dense forests, share maps and work together to find missing people.">나무 사이를 스스로 비행하고, 지도를 공유하며, 함께 실종자를 찾는 드론을 연구합니다.</p>
+<p data-en="We design and build autonomous drones in-house. They navigate between trees, share maps and work together to find missing people.">자율비행 드론을 직접 설계하고 제작합니다. 여러 드론이 나무 사이를 비행하며 지도를 공유하고 함께 실종자를 찾습니다.</p>
 <div class="hero-links">
 <a href="#research" data-en="Flight demos">보유 기술 보기</a>
 <a href="#publications" data-en="Papers">논문 보기</a>
@@ -165,6 +165,17 @@
 <h3 class="tech-heading" data-en="Core technologies">핵심 요소기술</h3>
 <p class="research-note" data-en="Select a technology to explore a forest search scenario. The diagrams are illustrative.">기술을 선택하면 숲속 수색에서 어떻게 쓰이는지 개념도로 볼 수 있습니다.</p>
 <div class="explorer">
+<article id="tech-airframe">
+<h3 data-en="Drone Design and Fabrication">기체 설계·제작</h3>
+<div class="explanation">
+<h4 data-en="We build drones for flight beneath the forest canopy">숲속 수색에 맞는 드론을 직접 만듭니다</h4>
+<p data-en="We design and build the airframe to carry the sensors needed for a search. We integrate LiDAR, cameras and flight and mission computers, then test the complete drone in the forest.">수색에 필요한 센서의 무게와 배치를 고려해 기체를 설계하고 제작합니다. 라이다와 카메라, 비행 제어 컴퓨터와 임무 컴퓨터를 기체에 통합한 뒤 숲에서 자율비행 성능을 시험합니다.</p>
+<a class="related" href="#technology" data-en="Coaxial Counter-Rotating Drone System">동축반전 드론 시스템</a>
+</div>
+<div class="diagram">
+<div class="legend"><span data-en="LiDAR and camera">라이다·카메라</span><span data-en="Flight and mission computers">비행·임무 컴퓨터</span></div>
+</div>
+</article>
 <article id="tech-1">
 <h3 data-en="Visual Perception">시각 인지</h3>
 <div class="explanation">
@@ -1045,6 +1056,6 @@
 </figure>
 <div id="detail-meta"></div>
 </dialog>
-<script src="research.js?v=1"></script>
+<script src="research.js?v=2"></script>
 <script src="directory.js?v=19"></script>
 </html>

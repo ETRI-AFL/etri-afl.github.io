@@ -160,7 +160,7 @@ select,#reset{font-size:14px;padding:7px}
 .coverage details[open] summary span:first-child{display:none}
 
 .research-note{font-size:16px;margin:10px 0 22px}
-.tech-controls{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tech-controls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
 .tech-controls button{font:inherit;font-size:15px;font-weight:bold;line-height:1.35;min-height:48px;border-color:var(--line);padding:8px;background:var(--panel)}
 .tech-controls button:hover{background:var(--hover)}
 .tech-controls button[aria-pressed=true]{background:var(--accent);color:var(--page);border-color:var(--accent)}
@@ -183,6 +183,7 @@ select,#reset{font-size:14px;padding:7px}
 }
 @media(max-width:640px){
   .tech-controls{grid-template-columns:repeat(2,1fr);gap:6px}
+  .tech-controls button:first-child{grid-column:1/-1}
   .tech-controls button{font-size:14px;min-height:42px;padding:6px}
   .legend{gap:4px 12px;font-size:12px;padding:10px 6px}
 }
