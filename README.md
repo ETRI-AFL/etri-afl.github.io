@@ -1,5 +1,9 @@
 # ETRI 자율비행연구실
 
+피지컬AI연구소 / AI로봇·모빌리티연구본부 / 자율비행연구실
+
+Autonomous UAV Research Section, AI Robot & Mobility Research Division, Physical AI Research Laboratory
+
 [홈페이지](https://etri-afl.github.io/) · [ETRI KSP 연구실 검색](https://ksp.etri.re.kr/ksp/search?dataCd=&keywords=자율비행연구실)
 
 연구 성과와 연구진은 index.html에 직접 기록합니다. 2026년 12월 15일 기준 연구실명 검색 결과 전체와 ETRI 기술이전 사이트의 기술 3건을 수록했습니다. 검색 결과에 포함된 과거 참여자와 공동 연구자의 실적도 표시합니다. 개인별 입실일은 공개되지 않았습니다.
@@ -12,7 +16,7 @@ index.html에서 연구자 이름 아래의 `<ul class="interests">`에 대표 �
 
 ## 홈페이지 구조
 
-연구 분야, 구성원과 동문, 연구 성과, 언론보도 순으로 배치합니다. 첫 화면은 최적 비행 궤적 시연이며 연구 분야 대표 이미지는 `lab-overview.webp`입니다. 연구 분야 설명은 `index.html`에, 같은 순서의 개념도는 `research.js`에 있습니다.
+연구 분야, 구성원, 연구 성과, 언론보도 순으로 배치합니다. 첫 화면은 최적 비행 궤적 시연이며 연구 분야 대표 이미지는 `lab-overview.webp`입니다. 연구 분야 설명은 `index.html`에, 같은 순서의 개념도는 `research.js`에 있습니다.
 
 연구 성과는 분류별 링크의 해시와 같은 ID를 가진 섹션을 표시합니다. 연구자 이름을 클릭하면 해당 연구자의 논문으로 이동합니다. 언론보도는 주제별 `details.press-group`에 정리하고 최신 주제에만 `open` 속성을 둡니다.
 

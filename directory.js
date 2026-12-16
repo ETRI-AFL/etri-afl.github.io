@@ -58,7 +58,7 @@ function updateProjects() {
 toggle.onclick = () => {
   const lang = document.documentElement.lang === 'ko' ? 'en' : 'ko'
   document.documentElement.lang = lang
-  document.title = 'ETRI-AFL · ' + (lang === 'ko' ? '자율비행연구실' : 'Autonomous Flight Laboratory')
+  document.title = 'ETRI-AFL · ' + document.querySelector('h1').dataset[lang]
   for (const image of thumbnails) image.alt = lang === 'ko' ? image.dataset.altKo : image.dataset.altEn
   query.placeholder = lang === 'ko' ? '논문 제목 또는 저자 검색' : 'Search by title or author'
   toggle.textContent = lang === 'ko' ? 'EN' : '한국어'
