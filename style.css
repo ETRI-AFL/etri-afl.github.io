@@ -80,6 +80,9 @@ main>section:not(.intro){position:relative;padding:76px 0;border-bottom:1px soli
 [data-theme="contrast"] .affiliation{color:var(--ink);font-size:1rem}
 .intro h1{color:#fff;font-size:clamp(44px,4.7vw,74px);line-height:1.1;letter-spacing:-.055em;margin:18px 0 22px;max-width:55%}
 :lang(en).intro h1{font-size:clamp(40px,4.1vw,66px)}
+.hero-text h1:has(+ .hero-tagline){margin-bottom:10px}
+.hero-tagline{color:#85f2de;font-size:clamp(1rem,1.45vw,1.25rem);line-height:1.4;font-weight:600;letter-spacing:.015em}
+[data-theme="contrast"] .hero-tagline{color:var(--accent)}
 .intro p{color:#dbeef5;font-size:clamp(17px,1.4vw,21px);line-height:1.75;max-width:min(46%,490px);text-wrap:balance}
 .hero-links{display:flex;gap:12px;margin-top:32px}
 .hero-links a{display:inline-block;padding:12px 23px;border-radius:7px;font-size:15px;font-weight:700;color:white;border:1px solid #94b1bd}
