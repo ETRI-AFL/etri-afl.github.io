@@ -31,3 +31,7 @@ ETRI 워드마크는 [ETRI 공식 CI](https://www.etri.re.kr/engcon/sub3/sub3_02
 논문의 `button.record` 안에 있는 `img.paper-figure`를 참고하세요. `figures/thumb/논문번호.webp`에 목록용 축소본을, `figures/논문번호.webp`에 상세창용 그림을 같은 이름으로 저장합니다. `alt`와 `data-alt-en`에는 그림 번호와 국문·영문 설명을, `data-credit`에는 원문 식별자와 이용 조건을 기재합니다. 그림이 없는 논문은 이미지 태그 없이 표시합니다.
 
 그림은 각 논문에 실린 도판을 사용합니다. 73825, 73826, 72584는 연구실 보유 원고에서, 61674는 [ISGNSS 2019 발표 논문](https://ipnt.or.kr/bbs/board.php?bo_table=2019proc&wr_id=11)에서, 나머지는 ETRI KSP에 등록된 논문 원문에서 가져왔습니다. 각 그림의 저자와 발행 정보는 해당 논문의 상세창에 표시됩니다.
+
+## 고대비 모드
+
+상단 테마 메뉴에서 고대비를 선택하면 해당 브라우저에 설정을 저장합니다. 자동 모드에서는 브라우저가 `prefers-contrast: more`를 전달하면 고대비를 우선 적용하고, 그 외에는 시스템의 밝은 테마와 어두운 테마를 따릅니다. 사용자 지정 강제 색상은 브라우저 설정을 따릅니다.

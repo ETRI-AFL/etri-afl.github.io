@@ -182,3 +182,10 @@ for (const row of records.values()) row.onclick = () => openRecord(row)
 for (const button of document.querySelectorAll('.related')) {
   button.onclick = () => openRecord(records.get(button.dataset.record))
 }
+
+// Keep the output tabs and keyboard targets clear of the header as text scales.
+const header = document.querySelector('header')
+const headerSize = new ResizeObserver(() => {
+  document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px')
+})
+headerSize.observe(header)

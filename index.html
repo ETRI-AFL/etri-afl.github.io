@@ -9,19 +9,21 @@
 <script>
   // Apply the stored preference before rendering the first frame.
   const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
+  const systemContrast = window.matchMedia('(prefers-contrast: more)')
   let themeMode = 'auto'
   try {
     const saved = localStorage.getItem('afl-theme')
-    if (saved === 'dark' || saved === 'light') themeMode = saved
+    if (['dark', 'light', 'contrast'].includes(saved)) themeMode = saved
   } catch {}
   function applyTheme() {
-    document.documentElement.dataset.theme = themeMode === 'auto'
-      ? (systemTheme.matches ? 'dark' : 'light') : themeMode
+    const automatic = systemContrast.matches ? 'contrast' : (systemTheme.matches ? 'dark' : 'light')
+    document.documentElement.dataset.theme = themeMode === 'auto' ? automatic : themeMode
   }
   applyTheme()
   systemTheme.addEventListener('change', applyTheme)
+  systemContrast.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=29">
+<link rel="stylesheet" href="style.css?v=30">
 <header><nav>
 <a class="brand" href="#about" aria-label="ETRI-AFL">
 <img class="logo-light" src="etri-afl.svg?v=2" width="326" height="64" alt="ETRI-AFL">
@@ -39,6 +41,7 @@
 <option value="auto" data-en="◐ System">◐ 자동</option>
 <option value="light" data-en="☀ Light">☀ 화이트</option>
 <option value="dark" data-en="☾ Dark">☾ 다크</option>
+<option value="contrast" data-en="High contrast">고대비</option>
 </select>
 <button type="button">EN</button>
 </div>
@@ -971,5 +974,5 @@
 <div id="detail-meta"></div>
 </dialog>
 <script src="research.js?v=1"></script>
-<script src="directory.js?v=12"></script>
+<script src="directory.js?v=13"></script>
 </html>
