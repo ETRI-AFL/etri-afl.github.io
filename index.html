@@ -23,7 +23,7 @@
   systemTheme.addEventListener('change', applyTheme)
   systemContrast.addEventListener('change', applyTheme)
 </script>
-<link rel="stylesheet" href="style.css?v=36">
+<link rel="stylesheet" href="style.css?v=37">
 <header><nav>
 <a class="brand" href="#about" aria-label="ETRI-AFL">
 <img class="logo-light" src="etri-afl.svg?v=2" width="326" height="64" alt="ETRI-AFL">
@@ -100,8 +100,10 @@
 <img src="demos/coaxial.webp" loading="lazy" alt="">
 <span aria-hidden="true">00:40</span>
 </button>
-<span class="demo-speed" id="speed-coaxial" data-en="Flight 4× · Map 1×">비행 4배속 · 지도 1배속</span>
+<div class="demo-heading">
 <h3 id="title-coaxial" data-en="3D mapping with a coaxial drone">동축반전 드론의 3D 지도 구축</h3>
+<span class="demo-speed" id="speed-coaxial" data-en="Flight 4× · Map 1×">비행 4배속 · 지도 1배속</span>
+</div>
 <p data-en="A coaxial drone flies between trees. The following 3D point cloud reveals tree trunks and the forest floor.">동축반전 드론이 나무 사이를 비행합니다. 이어지는 3차원 지도에서는 나무줄기와 지면이 점으로 나타납니다.</p>
 </article>
 <article class="demo">
@@ -109,8 +111,10 @@
 <img src="demos/control.webp" loading="lazy" alt="">
 <span aria-hidden="true">00:40</span>
 </button>
-<span class="demo-speed" id="speed-control" data-en="8× speed">8배속</span>
+<div class="demo-heading">
 <h3 id="title-control" data-en="Multi-drone search coordination">다중 드론 수색 관제</h3>
+<span class="demo-speed" id="speed-control" data-en="8× speed">8배속</span>
+</div>
 <p data-en="The control station shows assigned search zones, coverage and live camera feeds so operators can monitor the mission.">수색 구역을 기체별로 나누고 비행 진행 상황을 확인합니다. 관제 화면에 수색 범위와 실시간 영상이 함께 표시됩니다.</p>
 </article>
 <article class="demo">
@@ -118,8 +122,10 @@
 <img src="demos/terrain.webp" loading="lazy" alt="">
 <span aria-hidden="true">00:38</span>
 </button>
-<span class="demo-speed" id="speed-terrain" data-en="8× speed">8배속</span>
+<div class="demo-heading">
 <h3 id="title-terrain" data-en="LiDAR terrain estimation">라이다 기반 지형 추정</h3>
+<span class="demo-speed" id="speed-terrain" data-en="8× speed">8배속</span>
+</div>
 <p data-en="LiDAR measurements reveal the height of the forest floor. The color map beside the flight footage shows elevation changes.">라이다로 측정한 점에서 지면을 찾아 높이를 추정합니다. 숲속 영상 옆의 색상 지도에서 지형의 높낮이를 볼 수 있습니다.</p>
 </article>
 <article class="demo">
